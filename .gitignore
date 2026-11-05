@@ -1,41 +1,30 @@
-# Corpus brut trop volumineux pour GitHub (>100 Mo) — voir README pour le
-# retélécharger. Le dépôt amont l'a renommé `corpus.csv` ; l'ancien nom reste
-# accepté par les scripts pour les copies déjà téléchargées.
-corpus.csv
-RapFr.csv
+# Corpus trop volumineux pour GitHub (> 100 Mo par fichier) : le notebook
+# télécharge LRFAF s'il manque, et reconstruit les deux corpus sans featurings.
+donnees/corpus.csv
+donnees/RapFr.csv
+donnees/corpus_sans_invites.csv
+donnees/corpus_sans_feats.csv
 
-# Corpus reconstruits sans featurings (20_corpus_sans_invites.py) : même volume
-# que l'original, et entièrement régénérables depuis la collecte.
-corpus_sans_invites.csv
-corpus_sans_feats.csv
+# Comptes par chanson, régénérables (§ 3.1 et 5.3 du notebook)
+donnees/cache/
 
-# Environnement Python local
+# Collectes Genius brutes (§ 3.3 et 5.1 du notebook)
+donnees/genius/
+
+# Sorties brutes de diagnostic : régénérées par le notebook, jamais relues par
+# l'article. Volumineuses, donc non versionnées.
+donnees/resultats/02_2_rangs_par_variante.csv
+donnees/resultats/04_1_classements_bruts_ziak.csv
+donnees/resultats/06_4_voisinage_ziak.csv
+donnees/resultats/09_2_controle_archive.csv
+donnees/resultats/09_3_controle_interne.csv
+donnees/resultats/10_3_seuils_petite_taille.csv
+
+# Environnement Python et Jupyter
 .venv/
 __pycache__/
-*.pyc
-
-# Checkpoints Jupyter
 .ipynb_checkpoints/
 
-# Caches stylométriques régénérables (stylo_features.py), une par variante
-.cache_stylo/
-.cache_stylo_sans_invites/
-.cache_stylo_sans_feats/
-
-# Lexiques et données brutes Genius (régénérables via collecte_genius.py)
-.cache_lex/
-
-# macOS
+# macOS, et fichiers de verrouillage Word créés tant que le document est ouvert
 .DS_Store
-
-# Fichiers de verrouillage Word, créés tant que le document est ouvert
 ~$*
-
-# Sorties brutes de diagnostic : régénérées par les scripts, jamais relues
-# ni par l'article ni par le notebook. Volumineuses, donc non versionnées.
-export/02_2_rangs_par_variante.csv
-export/04_1_classements_bruts_ziak.csv
-export/06_4_voisinage_ziak.csv
-export/09_2_controle_archive.csv
-export/09_3_controle_interne.csv
-export/10_3_seuils_petite_taille.csv
