@@ -284,6 +284,31 @@ qui ne sont pas producteurs**.
 - **WZRD** résiste aussi, mais repose sur un seul bloc de texte.
 - **Peter Punk** reste à documenter (livret de l'album, SACEM).
 
+## Option 2 des featurings (corpus français, 3 décembre 2026)
+
+Option 1 (référence) : tout titre avec un invité identifié est retiré.
+Option 2 (`--corpus fr2`, `resultats/fr2/`) : on part de `corpus_sans_invites.csv`, on garde
+ces titres et on n'en retire que les couplets des invités (`texte_selon_option(..., "parties")`).
+Le nettoyage est le même, et les artistes sont restreints à ceux de l'option 1, pour que seule
+la règle des featurings change. Résultat : 6 434 blocs au lieu de 5 300, et 308 témoins.
+
+| Comparaison | Mots outils sans pronoms, option 1 | option 2 | p placebo (option 2) |
+|---|---|---|---|
+| Maître Gims → Gims | −0,48 | −0,13 | 0,88 |
+| Dinos Punchlinovic → Dinos | −0,71 | −0,75 | 0,99 |
+| Joke → Ateyaba | −0,01 | 0,23 | 0,30 |
+| Disiz la Peste → Peter Punk | 0,50 | **0,75** | 0,04 |
+| Peter Punk → Disiz | **1,35** | **1,12** | 0,01 |
+
+95ᵉ centile des placebos (option 2) : 0,63 ; caractères inchangés (0,46).
+- Les conclusions ne changent pas. Les changements de nom restent nuls, et Peter Punk se
+  renforce : il dépasse maintenant le seuil dans les deux sens. Son album, sans invités, reste
+  un seul bloc.
+- Le registre n'explique toujours rien chez les témoins (R² = 0,00 avec les quatre mesures).
+- Attribution par chanson (305 candidats) : quasi identique à l'option 1 (période suivante :
+  17 % pour 1 chanson, 54 % pour 8). Gims devient encore moins reconnaissable dans sa
+  propre période (rang 112 au lieu de 39).
+
 ## Conclusion provisoire (deux corpus)
 
 Changer de nom ne change pas l'écriture. Un personnage joué dans l'univers

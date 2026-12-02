@@ -48,15 +48,16 @@ def registre(paroles: str) -> tuple[float, float]:
 
 
 def charger(corpus: str) -> pd.DataFrame:
-    P.LANGUE = corpus
+    P.LANGUE = "en" if corpus == "en" else "fr"
     if corpus == "en":
         P.CAS = pd.read_csv(ICI / "cas_en.csv", comment="#")
         d = P.preparer_en(P.charger_en())
         brut = d.lyrics
     else:
         P.CAS = pd.read_csv(ICI / "cas.csv", comment="#")
-        d = P.preparer(P.charger_corpus(False))
-        src = pd.read_csv(P.ROOT / "donnees/corpus_sans_feats.csv", usecols=["url", "lyrics"]).drop_duplicates("url")
+        d = P.preparer(P.charger_fr(corpus))
+        source = "corpus_sans_invites.csv" if corpus == "fr2" else "corpus_sans_feats.csv"
+        src = pd.read_csv(P.ROOT / "donnees" / source, usecols=["url", "lyrics"]).drop_duplicates("url")
         brut = d.url.map(src.set_index("url").lyrics)
     r = [registre(t) for t in brut]
     d["rep"] = [x[0] for x in r]
@@ -72,7 +73,7 @@ def charger(corpus: str) -> pd.DataFrame:
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--corpus", choices=["fr", "en"], default="fr")
+    ap = argparse.ArgumentParser(); ap.add_argument("--corpus", choices=["fr", "fr2", "en"], default="fr")
     corpus = ap.parse_args().corpus
     res = ICI / "resultats" / corpus; fig = ICI / "figures" / corpus
     d = charger(corpus)

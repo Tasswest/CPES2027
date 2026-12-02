@@ -99,6 +99,61 @@ def charger_corpus(recalculer: bool) -> pd.DataFrame:
     return d
 
 
+def charger_corpus_option2(recalculer: bool) -> pd.DataFrame:
+    """Option 2 des featurings : seuls les passages des invités sont retirés.
+
+    Même nettoyage que l'option 1 (notices Genius, balises, noms masqués), mais en
+    partant du corpus qui garde les titres avec invités, et avec
+    texte_selon_option(..., "parties"). Les artistes sont ceux de l'option 1, pour
+    que seule la façon de traiter les featurings diffère.
+    """
+    import hashlib
+    import json as js
+    chemin = CACHE / "corpus_option2.parquet"
+    if chemin.exists() and not recalculer:
+        return pd.read_parquet(chemin)
+    import validation_alias_donnees as vad
+    from ziak_integrite import alias_artiste
+    for artiste, noms in NOMS_A_MASQUER.items():
+        vad.ALIASES[artiste] = noms
+    funcs, _ = vad.cleaning_functions()
+    ns = vad.raw_namespace()
+    artistes = set(charger_corpus(False).artist)
+    d = pd.read_csv(ROOT / "donnees/corpus_sans_invites.csv", usecols=["artist", "title", "year", "lyrics", "url"])
+    d = d.dropna(subset=["artist", "lyrics", "year"])
+    d = d[d.artist.isin(artistes)].copy()
+    urls, brut = set(d.url), {}
+    with (ROOT / "donnees/genius/corpus_balises.jsonl").open() as f:
+        for ligne in f:
+            r = js.loads(ligne)
+            if r.get("url") in urls:
+                brut[r["url"]] = r.get("lyrics_raw", "")
+    textes = []
+    for r in d.itertuples():
+        page = brut.get(r.url, "")
+        t = vad.strip_editorial_header(page) if page else ""
+        valide = any(ns["est_balise_de_section"](l) for l in t.splitlines())
+        alias = alias_artiste(r.artist) | set(vad.ALIASES.get(r.artist, []))
+        garde, _ = ns["texte_selon_option"](t, alias, "parties") if valide else (None, {})
+        corps = funcs["clean_lyrics"](ns["lg_clean"](garde)) if garde is not None else ""
+        textes.append(vad.mask_self_names(corps, r.artist, funcs["clean_lyrics"]))
+    d["text"] = textes
+    d["n_tokens"] = d.text.map(lambda t: len(funcs["tokenize"](t)))
+    d = d[d.n_tokens >= 100].copy()
+    d["song_hash"] = d.text.map(lambda t: hashlib.sha256(t.encode()).hexdigest())
+    d = d[d.groupby("song_hash").artist.transform("nunique") == 1]
+    d = d.sort_values(["artist", "title", "url"], kind="stable").drop_duplicates(["artist", "song_hash"])
+    d["year"] = d.year.astype(int)
+    d = d[~d.title.str.contains(r"\b(?:remix|live|instrumental|karaok[eé])\b", case=False, regex=True)]
+    d = d.drop(columns="lyrics").reset_index(drop=True)
+    d.to_parquet(chemin, index=False)
+    return d
+
+
+def charger_fr(corpus: str, recalculer: bool = False) -> pd.DataFrame:
+    return charger_corpus_option2(recalculer) if corpus == "fr2" else charger_corpus(recalculer)
+
+
 def phase_de(row, cas_artiste: pd.DataFrame):
     for c in cas_artiste.itertuples():
         titres = [t.strip().lower() for t in str(c.titres).split("|")] if isinstance(c.titres, str) else []
@@ -394,18 +449,18 @@ def rang_attribution(b, D, idx_requete, idx_reference_vraie, artiste):
 def main():
     global RES, FIG, CAS
     ap = argparse.ArgumentParser(); ap.add_argument("--recalculer", action="store_true")
-    ap.add_argument("--corpus", choices=["fr", "en"], default="fr")
+    ap.add_argument("--corpus", choices=["fr", "fr2", "en"], default="fr")
     args = ap.parse_args()
     RES = ICI / "resultats" / args.corpus; FIG = ICI / "figures" / args.corpus
     RES.mkdir(parents=True, exist_ok=True); FIG.mkdir(parents=True, exist_ok=True)
 
     global LANGUE
-    LANGUE = args.corpus
+    LANGUE = "en" if args.corpus == "en" else "fr"
     if args.corpus == "en":
         CAS = pd.read_csv(ICI / "cas_en.csv", comment="#")
         d = preparer_en(charger_en())
     else:
-        d = preparer(charger_corpus(args.recalculer))
+        d = preparer(charger_fr(args.corpus, args.recalculer))
     b = blocs(d)
     b.drop(columns="texte").to_csv(RES / "01_blocs.csv", index=False)
     vol = (b.groupby(["artist", "phase"]).agg(n_blocs=("annee", "size"), tokens=("n_tokens", "sum"),
