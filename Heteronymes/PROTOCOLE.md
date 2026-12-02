@@ -1,0 +1,314 @@
+# Pseudonymes et hétéronymes : un changement de nom change-t-il le style ?
+
+Lancement du projet le 2 décembre 2026. Ce dossier est indépendant de l'enquête Ziak.
+Il réutilise le corpus strict sans featurings, et le nettoyage de la validation
+d'alias : notices Genius retirées, invités exclus, noms d'artiste neutralisés.
+
+## Question
+
+Quand un artiste change de pseudonyme, son style textuel change-t-il davantage
+que ce que produit le simple passage du temps ? Si oui, de combien, sur une échelle
+allant de « même artiste » à « autre artiste » ?
+
+Hypothèse : l'effet croît avec la profondeur du changement d'identité.
+1. Changement cosmétique du nom (Maître Gims → Gims).
+2. Nouvelle persona successive (Disiz la Peste → Disiz Peter Punk → Disiz).
+3. Hétéronyme simultané, à la Pessoa (MF DOOM / Viktor Vaughn).
+
+Référence : Skorinkin & Orekhov (2023), *Digital Scholarship in the Humanities*
+38(3). Selon eux, chez Pessoa, les hétéronymes sont aussi éloignés entre eux sous
+Delta que des auteurs distincts, alors que de simples pseudonymes ne le sont pas.
+
+## Cas recensés
+
+| Artiste | Phases | Type | Statut |
+|---|---|---|---|
+| Gims | Maître Gims (2005–2018) → Gims (2019–) | 1 | retenu |
+| Dinos | Dinos Punchlinovic (2011–2016) → Dinos (2018–) | 1 | retenu ; date non sourcée, 2017 écartée |
+| Ateyaba | Joke (2009–2017) → Ateyaba (2018–) | 2 | retenu |
+| Disiz | Disiz la Peste (–2009) → Peter Punk (album 2010) → Disiz (2012–) | 2 | retenu ; Peter Punk = 1 seul bloc |
+| Black M | Black Mesrimes → Black M | 1 | exclu : presque rien avant, en solo |
+| Gazo | Bramsou → Gazo | 1 | exclu : 2 titres avant 2020 |
+| Stavo (13 Block) | DeTess → Deusté → Stavo | 1 | exclu : groupe, pas de corpus solo |
+| Fuzati | Klub des Loosers / Fuzati | 3 | exclu : aucun titre solo dans le corpus strict |
+| Sofiane / Fianso | deux noms utilisés en parallèle | – | exclu : pas une rupture datée |
+| Fatal Bazooka (M. Youn) | persona comique | 3 | exclu : pas de corpus sous le vrai nom |
+| Lorenzo / Mister V | deux personnes distinctes (cousins) | – | écarté |
+
+Sources de vérification : CNews (2024), intrld.com, Wikipedia (Disiz, Dinos), Wikimonde, BnF (Fianso).
+Le détail des phases est dans `cas.csv`.
+
+**Le corpus français ne fournit que 4 cas exploitables.** C'est suffisant pour
+le pilote, pas pour une conclusion. Pour atteindre 15 à 25 cas, il faut un
+corpus anglophone (voir la suite).
+
+## Méthode (`pilote.py`)
+
+1. **Blocs** : chaque phase est découpée en blocs chronologiques de chansons entières
+   d'au moins 1 500 tokens. Un bloc ne traverse jamais un changement de nom.
+2. **Deux méthodes classiques** : Cosine Delta sur 2 000 trigrammes de caractères,
+   et Delta de Burrows sur les 300 mots les plus fréquents.
+3. **Dérive temporelle** : pente « distance en fonction de l'écart en années »,
+   estimée sur 305 artistes témoins (effets fixes par artiste).
+4. **Effet du pseudonyme** : distance moyenne des paires de blocs qui traversent le
+   changement, moins la distance attendue pour cet artiste au même écart temporel.
+   Résultat ramené sur une échelle : 0 = deux blocs du même artiste à la même
+   époque ; 1 = deux artistes différents contemporains (± 2 ans).
+5. **Placebo** : même calcul chez chaque témoin, avec une coupure arbitraire au milieu de
+   sa carrière. Le résultat donne la distribution de l'effet sans changement de nom.
+6. **Attribution classique** : on vérifie si les blocs postérieurs au changement
+   retrouvent l'artiste parmi 306 candidats. La comparaison se fait (a) avec des
+   témoins au même écart temporel, (b) avec le même artiste sans traverser le changement.
+
+## Résultats du pilote français (`resultats/fr/`, `figures/fr/01_effet_pseudonyme.png`)
+
+- **Aucun changement de nom ne se distingue des coupures arbitraires.** Sur
+  l'échelle 0–1, les effets vont de −0,26 à +0,36. Toutes les valeurs p placebo
+  sont ≥ 0,15. Gims, Dinos et Ateyaba sont proches de 0 avec les deux méthodes.
+- **Peter Punk est le seul signal orienté dans le sens attendu.** Il est plus
+  éloigné de ses deux voisins qu'eux ne le sont entre eux, une fois le temps
+  pris en compte (Burrows : +0,24 et +0,36 ; caractères : +0,09). Mais il repose
+  sur un seul bloc, et la persona est confondue avec le passage au rock.
+- **Les méthodes classiques perdent souvent l'artiste après le changement.** Rang
+  médian 13 à 34 en caractères, contre 5 à 7 pour les témoins au même écart. Mais
+  elles le perdent aussi *sans* changement de nom chez Gims et Disiz (rang 16 à
+  41 dans une même phase). La difficulté tient donc à la variabilité de ces
+  artistes, pas au pseudonyme. C'est précisément le biais qu'une étude naïve
+  « avant / après » attribuerait à tort au changement de nom.
+
+Conclusion provisoire : un changement de nom cosmétique ou successif ne laisse
+pas, dans ce corpus, de trace stylométrique séparable de la dérive temporelle.
+Seul un vrai changement de persona et de genre (Peter Punk) pointe dans ce sens.
+
+## Limites (corpus français)
+
+- 4 cas, dont un avec une phase d'un seul bloc ; aucune valeur p n'est confirmatoire.
+- Dates de rupture parfois approximatives (Dinos).
+- Persona, genre musical, producteurs et éventuelles plumes extérieures ne sont pas séparables.
+- Paramètres du pilote (1 500 tokens, 2 000 / 300 traits) fixés sans recherche de sensibilité.
+
+## Cas anglophones (`cas_anglophones.csv`)
+
+16 cas recensés le 2 décembre 2026 : 7 hétéronymes simultanés (type 3), 3 personas
+successives, 6 changements de nom. Le type 3, absent du corpus français, est le
+mieux couvert : MF DOOM / Viktor Vaughn, Kool Keith / Dr. Octagon / Dr. Dooom /
+Black Elvis, RZA / Bobby Digital, Mac Miller / Delusional Thomas. Snoop Lion et
+WZRD (Kid Cudi) reproduisent le schéma de Peter Punk : persona et virage de
+genre. Puff Daddy est exclu, car l'écriture par des tiers est documentée.
+
+### Données
+
+Source retenue le 2 décembre 2026 : [theelderemo/genius-lyrics-cleaned](https://huggingface.co/datasets/theelderemo/genius-lyrics-cleaned)
+(Hugging Face, licence MIT, 2,56 Go). C'est un dérivé anglais, nettoyé, du jeu Kaggle de carlosgdcj.
+`collecte_anglophone.py` télécharge les 10 fichiers un par un et ne garde que le
+rap et les pages des cas. Il les enregistre dans `cache/anglophone/` (non versionné),
+avec leurs empreintes SHA-256 dans `provenance.json`.
+
+**Limite propre à cette version** : la liste des invités a été supprimée, et
+les balises de section ont perdu le nom des interprètes. Contrairement au corpus
+français, les featurings ne sont donc pas exclus. Des couplets d'invités diluent
+le style de chaque artiste, ce qui tire les distances vers le haut, de la même
+façon pour les cas et pour les témoins.
+
+Phases (`cas_en.csv`) : une persona = sa propre page Genius. Exceptions : Bobby
+Digital (années des albums sur la page RZA), K.Dot (≤ 2008, 2009 écartée), Common
+Sense (≤ 1994), Snoop Doggy Dogg (≤ 1997), mgk (≥ 2020). Absents du jeu ou non
+séparables : Black Elvis, Mos Def / Yasiin Bey ; Kanye / Ye exclu. Témoins :
+les 150 pages rap solo les plus fournies (≥ 60 titres, ≥ 6 ans de carrière),
+hors groupes et hors personas connues. 15 367 blocs en tout.
+
+### Résultats du pilote anglophone (`resultats/en/`, `figures/en/`)
+
+Effet sur l'échelle 0 (même artiste, même époque) à 1 (autre artiste), au-delà
+de la dérive temporelle ; p = rang parmi 150 coupures arbitraires de témoins.
+
+| Cas | Type | Caractères | Burrows (mots) | Blocs de la persona |
+|---|---|---|---|---|
+| Snoop Doggy Dogg → Snoop Dogg | 1 | −0,20 | −0,35 | 96 |
+| K.Dot → Kendrick Lamar | 1 | 0,02 | −0,21 | 61 |
+| Common Sense → Common | 1 | 0,23 | −0,50 | 58 |
+| Machine Gun Kelly → mgk (pop-punk) | 1–2 | 0,33 (p = 0,08) | 0,27 | 9 |
+| Snoop Dogg → Snoop Lion (reggae) | 2 | 0,35 (p = 0,07) | **1,80 (p = 0,007)** | 3 |
+| Snoop Lion → Snoop Dogg (retour) | 2 | −0,03 | **1,29 (p = 0,007)** | 3 |
+| Kid Cudi → WZRD (rock) | 2 | −0,16 | **1,70 (p = 0,007)** | 1 |
+| MF DOOM / Viktor Vaughn | 3 | 0,20 | −0,14 | 7 |
+| RZA / Bobby Digital | 3 | −0,02 | 0,13 | 18 |
+| Kool Keith / Dr. Octagon | 3 | −0,03 | **0,77 (p = 0,013)** | 11 |
+| Kool Keith / Dr. Dooom | 3 | −0,25 | 0,13 | 9 |
+| Dr. Octagon / Dr. Dooom | 3 | **0,50 (p = 0,033)** | 0,30 | 9 / 11 |
+| Del / Deltron 3030 | 3 | 0,14 | **1,40 (p = 0,007)** | 9 |
+| Mac Miller / Delusional Thomas | 3 | 0,37 (p = 0,07) | −0,19 | 2 |
+
+Placebos (coupures arbitraires) : médiane 0,06 (caractères) et 0,05 (Burrows) ;
+95ᵉ centile 0,38 et 0,34.
+
+Lecture :
+- **Un changement de nom seul ne change rien** (type 1, trois cas, les deux
+  méthodes) : on retrouve le résultat français sur Gims, Dinos et Ateyaba.
+- **Les effets forts apparaissent quand le projet change de genre musical** :
+  Snoop Lion (reggae), WZRD (rock), et dans une moindre mesure mgk (pop-punk)
+  et Peter Punk en français. Ils se voient surtout avec Burrows. La section
+  suivante vérifie si c'est le genre lui-même qui les produit : en bonne partie, non.
+- **Les hétéronymes simultanés sont partagés** : deux cas ne s'éloignent pas
+  (MF DOOM / Viktor Vaughn, RZA / Bobby Digital), deux le font avec Burrows
+  (Dr. Octagon, Deltron 3030). Rien n'est stable d'une méthode à l'autre.
+- **L'attribution classique retrouve presque toujours l'auteur derrière un hétéronyme.**
+  Rang médian de l'artiste parmi 151 candidats (caractères / Burrows) : Viktor
+  Vaughn → MF DOOM 1 / 2 ; Dr. Dooom → Kool Keith 1 / 1 ; Dr. Octagon 3 / 1 ;
+  Bobby Digital → RZA 2,5 / 4 ; Deltron 3030 → Del 8 / 5. L'auteur est perdu
+  dans trois cas : Delusional Thomas (35,5 / 30, voix et écriture volontairement
+  déformées), Snoop Lion (61 / 21) et mgk (25 / 42). Les deux derniers
+  correspondent à un changement de genre. Pour les simples changements de nom,
+  le rang se dégrade surtout avec l'écart temporel. K.Dot → Kendrick (20 / 13) et
+  Common Sense → Common (30,5 / 9) sont plus difficiles que les témoins au même
+  écart en caractères (4 et 3), mais pas avec Burrows (10 et 9).
+- **Prudence statistique** : 34 comparaisons et une résolution de 1/151. Aucun
+  effet ne survit à une correction de Bonferroni (seuil 0,0015). Les phases à 1
+  ou 3 blocs (WZRD, Snoop Lion, Delusional Thomas) sont fragiles.
+
+## Persona ou genre ? (`separation_genre.py`, 2 décembre 2026)
+
+Deux explications « techniques » pourraient produire les effets de Snoop Lion,
+WZRD, mgk, Deltron ou Peter Punk sans que la persona y soit pour rien : le
+passage du rap au chant, et le vocabulaire thématique d'un projet (jah, peace,
+etc.). Chacune est testée séparément.
+
+**1. Le registre chanté.** Pour chaque chanson, deux mesures tirées des paroles
+brutes : la part des lignes répétées (refrains) et le nombre de mots par ligne.
+Score = z(répétition) − z(mots par ligne). Les étiquettes Genius ne servent pas,
+car la page Snoop Lion est étiquetée « rap ». Les personas chantées répètent
+bien davantage leurs lignes : WZRD 0,58, mgk 0,39, Snoop Lion 0,36, Peter Punk
+0,40, contre 0,21 à 0,37 sous le nom habituel. Chez chaque témoin, on coupe
+ensuite la carrière en une moitié plus chantée et une moitié plus rappée, puis
+on mesure l'effet entre ces deux moitiés.
+
+**Résultat : chanter davantage ne déplace pas le style d'un artiste ordinaire.**
+La pente « effet ~ écart de registre » est quasi nulle (R² ≤ 0,05, quelles que
+soient la méthode et la langue). Pourtant, les écarts de registre des témoins
+(médiane 1,7 à 2,0) dépassent ceux des cas (au plus 1,15). Le registre n'explique
+donc ni Snoop Lion, ni WZRD, ni Deltron, ni Dr. Octagon. L'effet attendu du seul
+registre y reste inférieur à 0,1 (`07_effet_net_registre.csv`,
+`figures/*/02_persona_ou_registre.png`).
+
+**2. Le thème.** On refait le calcul avec un Delta de Burrows limité à une liste
+fermée de mots outils (pronoms, déterminants, prépositions, auxiliaires,
+négation ; listée dans `pilote.py`). Les mots qui portent le thème n'entrent
+plus en compte.
+
+| Comparaison | Type | Mots outils | sans pronoms | p placebo (sans pronoms) | Remarque |
+|---|---|---|---|---|---|
+| Snoop Doggy Dogg → Snoop Dogg · K.Dot → Kendrick · Common Sense → Common | 1 | 0,06 · −0,07 · −0,53 | 0,08 · −0,10 · −0,39 | ≥ 0,4 | nul |
+| Gims · Dinos · Ateyaba (fr) | 1–2 | −0,50 · −0,49 · −0,09 | −0,48 · −0,72 · −0,01 | ≥ 0,7 | nul |
+| Kid Cudi → WZRD | 2 | **1,43** | **1,78** | 0,007 | 1 bloc |
+| Snoop Dogg → Snoop Lion | 2 | **1,13** | **1,11** | 0,007 | 3 blocs |
+| Snoop Lion → Snoop Dogg (retour) | 2 | **0,77** | **0,54** | 0,020 | le retour efface l'écart |
+| Machine Gun Kelly → mgk | 1–2 | **0,64** | **0,39** | 0,020 | moitié due aux pronoms |
+| Peter Punk → Disiz (fr) | 2 | **1,33** | **1,35** | 0,010 | 1 bloc |
+| Del → Deltron 3030 | 3 | **1,28** | **1,70** | 0,007 | |
+| Kool Keith → Dr. Octagon | 3 | **0,91** | **1,38** | 0,007 | |
+| Kool Keith → Dr. Dooom | 3 | −0,25 | 0,03 | 0,59 | |
+| MF DOOM → Viktor Vaughn | 3 | −0,29 | −0,46 | 1,00 | |
+| RZA → Bobby Digital | 3 | 0,00 | 0,01 | 0,67 | |
+| Mac Miller → Delusional Thomas | 3 | −0,35 | −0,65 | 1,00 | perdu en attribution |
+
+**Sans les pronoms** (pronoms personnels et possessifs retirés de la liste,
+quatrième méthode `burrows_outils_sans_pronoms`) :
+- les effets des projets-personas **restent ou augmentent** : WZRD 1,78, Deltron
+  1,70, Dr. Octagon 1,38, Peter Punk 1,35, Snoop Lion 1,11 face au Snoop Dogg
+  des années 1998–2011. Ils ne tiennent donc pas à qui l'on s'adresse dans la chanson ;
+- deux effets baissent : mgk (0,64 → 0,39) et Snoop Lion face à Snoop Doggy
+  Dogg (0,85 → 0,48). Une partie de ces écarts venait des pronoms, mais il en
+  reste au-delà du seuil des placebos (0,32) ;
+- les changements de nom seuls et les personnages restent nuls ;
+- le registre chanté n'explique toujours rien chez les témoins (R² ≤ 0,06).
+
+**Lecture.**
+- Les effets forts **survivent** au retrait du thème et ne s'expliquent pas par
+  le registre. Ils touchent la façon d'écrire elle-même : la répartition des
+  pronoms, des articles, de la négation.
+- La frontière ne passe donc pas entre « nom » et « hétéronyme », mais entre
+  deux sortes de personas. Les **projets-personas** ont leur propre son et leur
+  univers (Snoop Lion, WZRD, Deltron 3030, Dr. Octagon, Peter Punk, mgk) et
+  déplacent l'écriture de 0,6 à 1,4, soit à peu près la distance entre deux
+  artistes. Les **personas-personnages** sont incarnées par le même rappeur dans son
+  propre univers (Viktor Vaughn, Bobby Digital, Dr. Dooom) et ne la déplacent pas.
+- Delusional Thomas est un cas à part. Aucun effet n'apparaît sur les mots
+  outils, mais l'attribution perd Mac Miller. Le déguisement est lexical, pas grammatical.
+- Le retour de Snoop Dogg à son nom (2014 et après) le ramène près de son style
+  antérieur : la persona était réversible.
+
+**Ce qui n'est pas exclu.**
+- Les pronoms : contrôlés. Retirés, ils n'expliquent qu'une partie de mgk et de
+  Snoop Lion face à Snoop Doggy Dogg (voir ci-dessus).
+- Les co-auteurs : relevés ci-dessous. Ils séparent les projets-personas en deux
+  groupes. Les featurings ne sont toujours pas exclus du corpus anglophone.
+- Phases d'un à trois blocs (WZRD, Peter Punk, Snoop Lion, Delusional Thomas).
+- 17 comparaisons × 4 méthodes, résolution de 1/151 : aucun résultat isolé
+  n'est confirmatoire. La convergence est plus solide que chaque valeur p prise
+  à part. Avec les mots outils, les cinq projets-personas anglophones dépassent
+  le 95ᵉ centile des placebos (0,33). Peter Punk ne le dépasse que face au
+  Disiz d'après (1,33 > 0,70), pas face à Disiz la Peste (0,43). Aucun
+  changement de nom seul ne le dépasse. Il en va de même sans les pronoms
+  (seuils de 0,32 en anglais et de 0,69 en français).
+
+## Co-auteurs crédités (`credits_albums.csv`, 2 décembre 2026)
+
+Les crédits « Writer(s) » ont été relevés sur Wikipédia pour chaque album de
+persona, et pour un album de référence sous le nom habituel. Un crédit d'auteur
+ne sépare pas paroles et musique : un producteur y figure souvent pour la
+seule composition. Ce qui compte, c'est la présence d'**autrices et auteurs
+qui ne sont pas producteurs**.
+
+| Persona | Crédits | Lecture |
+|---|---|---|
+| Deltron 3030 (2000, 2013) | Del + Dan the Automator (producteur), Kid Koala en 2013 ; Del crédité « lyricist » | paroles de Del |
+| Dr. Octagon (1996, 2018) | Kool Keith + Dan the Automator (producteur) | paroles de Kool Keith |
+| WZRD (2012) | « WZRD » = Kid Cudi + Dot da Genius, son producteur habituel | même équipe que sous le nom Kid Cudi |
+| Snoop Lion, *Reincarnated* (2013) | 5 à 14 auteurs par titre : Diplo, Rechtshaid, Angela Hunte (8 titres), Bain, Henry, Hershey ; un titre écrit par Diane Warren seule | **écriture collective** |
+| mgk, *Tickets to My Downfall* (2020) | Nick Long et Travis Barker sur presque tous les titres | **nouvelle équipe d'écriture**. *Hotel Diablo* (2019) était déjà co-écrit, mais avec une autre équipe (B. Allen, S. Basil) |
+| Peter Punk, *Dans le ventre du crocodile* (2010) | aucun crédit sur Wikipédia | inconnu |
+| Viktor Vaughn (sans effet) | MF DOOM + ses producteurs | même schéma que Deltron et Dr. Octagon, mais sans effet |
+
+**Conséquences.**
+- **Snoop Lion n'est plus un cas de persona.** Son écart de style peut venir
+  simplement d'autres plumes. Le retour vers le style antérieur après 2014
+  s'explique aussi bien par le retour à son écriture habituelle.
+- **mgk** est dans le même cas : l'écart (0,39 sans pronoms) coïncide avec un
+  changement d'équipe d'écriture.
+- **Deltron 3030 et Dr. Octagon résistent.** L'auteur des paroles reste le même,
+  et le seul co-auteur crédité est le producteur. Viktor Vaughn a la même
+  structure de crédits sans aucun effet : le crédit du producteur n'explique donc
+  rien à lui seul. Il reste une coïncidence à noter : les deux personas qui
+  s'éloignent ont le même producteur, Dan the Automator, qui conçoit ces
+  projets comme des univers (science-fiction, médecin extraterrestre).
+- **WZRD** résiste aussi, mais repose sur un seul bloc de texte.
+- **Peter Punk** reste à documenter (livret de l'album, SACEM).
+
+## Conclusion provisoire (deux corpus)
+
+Changer de nom ne change pas l'écriture. Un personnage joué dans l'univers
+habituel de l'artiste ne la change pas non plus (Viktor Vaughn, Bobby Digital,
+Dr. Dooom). Les deux cas les plus nets, où l'auteur des paroles est
+documenté comme inchangé, sont des projets-univers conçus avec un producteur :
+Deltron 3030 et Dr. Octagon. Là, l'écriture se déplace d'une distance proche
+de celle qui sépare deux artistes. L'écart ne se réduit ni au chant, ni au
+vocabulaire du thème, ni aux pronoms. Les autres écarts forts (Snoop Lion, mgk)
+s'expliquent au moins autant par l'arrivée d'autres plumes que par la persona.
+
+L'échelle de Skorinkin et Orekhov se retrouve donc, mais sur deux cas
+seulement. Son critère n'est pas le nom : c'est l'autonomie du projet, dans un
+univers qui n'est pas celui de l'artiste. Pour l'étude, cela impose une règle :
+relever les crédits avant d'attribuer un écart de style à une persona.
+
+## Suite proposée
+
+1. **Plus de projets-univers dont l'auteur est documenté** : seuls deux cas nets
+   (Deltron 3030, Dr. Octagon) portent la conclusion. Chercher d'autres projets
+   conçus avec un producteur (par exemple d'autres albums de Dan the Automator)
+   et documenter Peter Punk (livret, SACEM).
+2. **Expérience contrôlée « même artiste, texte modifié »** : réécrire des
+   textes connus (substitutions lexicales, réécriture « dans le style de » par
+   un LLM), puis mesurer à partir de quel degré de modification les méthodes
+   perdent l'auteur. C'est l'étalonnage avant les cas réels.
+3. **Sensibilité** : blocs de 1 000 et 3 000 tokens, n-grammes de mots, petites phases (Peter Punk, WZRD, Snoop Lion) en blocs plus courts.
+4. Passage en notebook, comme l'étude Ziak, une fois le protocole stabilisé.

@@ -1,0 +1,8 @@
+{
+ "T_MIN": 1500,
+ "N_CHAR": 2000,
+ "N_MOTS": 300,
+ "ECART_EPOQUE": 2,
+ "n_artistes_temoins": 150,
+ "n_blocs": 15367
+}
