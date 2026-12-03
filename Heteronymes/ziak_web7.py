@@ -51,9 +51,13 @@ OUT = ICI / "resultats" / "ziak_web7"
 
 
 def charger():
-    import validation_alias_donnees as vad
     P.LANGUE = "fr"
     P.CAS = pd.read_csv(ICI / "cas.csv", comment="#")
+    if P.MODE_COMPTES:                       # caractéristiques publiées : blocs déjà formés
+        import json
+        meta = json.loads((P.CARACT / "metadonnees.json").read_text())
+        return P.lire_comptes("ziak"), meta["ziak_titres_web7_retires"]
+    import validation_alias_donnees as vad
     base = P.preparer(P.charger_corpus(False))
     sup = vad.supplementary()
     sup = sup[sup.artist.isin(["Ziak", "web7"])].copy()

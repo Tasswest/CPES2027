@@ -483,8 +483,9 @@ BLOCS = [
           "collecte_anglophone.py télécharge les dix fichiers et vérifie leur empreinte SHA-256, consignée dans "
           "provenance.json, puis applique les filtres décrits plus haut. Le corpus français dépend des archives LRFAF "
           "et de Genius. Environnement : Python 3.9, NumPy 1.26.4, pandas 2.3.3, scikit-learn 1.3.0, SciPy 1.13.1. "
-          "Une archive pérenne du code avec un identifiant DOI, et la publication des fréquences de mots outils par "
-          "bloc (qui suffisent à refaire la mesure principale sans les paroles), restent à faire."),
+          "Les comptes par bloc (suites de caractères, mots fréquents, mots outils) sont publiés dans "
+          "caracteristiques/ : ils redonnent les résultats des analyses principales et du test Ziak / web7 à §10^{-13}§ près, "
+          "sans les paroles (mode d'emploi : README.md). Une archive pérenne avec un identifiant DOI reste à créer."),
 
     ("h", "Conclusion"),
     ("p", "Une chanson ne suffit pas à reconnaître son auteur, et le temps brouille la piste. Les changements de nom "

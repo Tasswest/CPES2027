@@ -44,6 +44,9 @@ N_THEMES = 2
 
 def charger(corpus):
     P.LANGUE = "en" if corpus == "en" else "fr"
+    if P.MODE_COMPTES:                       # caractéristiques publiées : blocs avec leur registre
+        P.CAS = pd.read_csv(ICI / ("cas_en.csv" if corpus == "en" else "cas.csv"), comment="#")
+        return P.lire_comptes(corpus)
     if corpus == "en":
         P.CAS = pd.read_csv(ICI / "cas_en.csv", comment="#")
         d = P.preparer_en(P.charger_en())
@@ -62,6 +65,8 @@ def charger(corpus):
 
 def blocs_avec_registre(d):
     """P.blocs, plus le registre moyen de chaque bloc (pondéré par les mots)."""
+    if P.est_table_de_blocs(d):
+        return d
     b = P.blocs(d)
     reg = []
     for (_, _), g in d.sort_values(["artist", "year", "title"]).groupby(["artist", "phase"], sort=False):
@@ -262,6 +267,9 @@ def main():
         dl, att = deltron(b, reps, para, y)
         dl.to_csv(out / "12_deltron_detail.csv", index=False); att.to_csv(out / "12_deltron_attribution.csv", index=False)
         print(dl.round(3).to_string()); print(att.to_string())
+        if P.MODE_COMPTES:
+            print("pseudo-hétéronymie : demande les chansons séparément, non disponible en mode caractéristiques")
+            return
         ps = pseudo(d, rng)
         ps.to_csv(out / "11_pseudo_heteronymes.csv", index=False)
         print(ps.groupby("decoupage").effet.describe(percentiles=[.5, .9, .95, .99]).round(3))

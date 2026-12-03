@@ -36,6 +36,11 @@ RES = ICI / "resultats" / "fr"      # redéfinis dans main() selon le corpus
 FIG = ICI / "figures" / "fr"
 sys.path.insert(0, str(ROOT))
 
+# Mode « caractéristiques » : HETERONYMES_COMPTES=1 fait lire aux scripts les comptes par bloc publiés
+# dans Heteronymes/caracteristiques/ au lieu des paroles (qui ne sont pas redistribuées).
+MODE_COMPTES = __import__("os").environ.get("HETERONYMES_COMPTES") == "1"
+CARACT = ICI / "caracteristiques"
+
 T_MIN = 1500          # tokens minimum par bloc (chansons entières)
 N_CHAR = 2000         # trigrammes de caractères retenus
 N_MOTS = 300          # mots les plus fréquents (Delta de Burrows)
@@ -85,6 +90,22 @@ EXCLUS_TEMOINS = ["Ziak", "web7", "Mikeysem", "Lorenzo", "Mister V", "Sofiane", 
 # 1. Corpus : même nettoyage que la validation d'alias (notices Genius retirées,
 #    invités exclus, noms propres neutralisés), écrit dans le dossier de l'étude.
 # --------------------------------------------------------------------------
+def fichier_comptes(nom: str) -> Path:
+    return CARACT / f"blocs_{nom}_T{T_MIN}.parquet"
+
+
+def lire_comptes(nom: str) -> pd.DataFrame:
+    """Blocs publiés (métadonnées et comptes), tels que blocs() les aurait produits."""
+    f = fichier_comptes(nom)
+    if not f.exists():
+        raise SystemExit(f"{f} absent : ce calcul n'est pas disponible en mode caractéristiques.")
+    return pd.read_parquet(f)
+
+
+def est_table_de_blocs(d: pd.DataFrame) -> bool:
+    return "n_mots" in d.columns and "annee" in d.columns
+
+
 def charger_corpus(recalculer: bool) -> pd.DataFrame:
     chemin = CACHE / "corpus.parquet"
     if chemin.exists() and not recalculer:
@@ -151,6 +172,8 @@ def charger_corpus_option2(recalculer: bool) -> pd.DataFrame:
 
 
 def charger_fr(corpus: str, recalculer: bool = False) -> pd.DataFrame:
+    if MODE_COMPTES:
+        return lire_comptes(corpus)
     return charger_corpus_option2(recalculer) if corpus == "fr2" else charger_corpus(recalculer)
 
 
@@ -168,6 +191,8 @@ def phase_de(row, cas_artiste: pd.DataFrame):
 
 
 def preparer(d: pd.DataFrame) -> pd.DataFrame:
+    if est_table_de_blocs(d):
+        return d
     from ziak_integrite import GROUPES, norme
     exclus = {norme(x) for x in [*GROUPES, *GROUPES_SUPPL, *EXCLUS_TEMOINS]}
     d = d[~d.artist.map(norme).isin(exclus)].copy()
@@ -216,6 +241,8 @@ def masquer(t: str, noms) -> str:
 
 
 def charger_en() -> pd.DataFrame:
+    if MODE_COMPTES:
+        return lire_comptes("en")
     import glob, hashlib, re
     from ziak_integrite import norme
     fichiers = sorted(glob.glob(str(CACHE / "anglophone" / "rap_*.parquet")))
@@ -263,6 +290,8 @@ def charger_en() -> pd.DataFrame:
 
 
 def preparer_en(d: pd.DataFrame) -> pd.DataFrame:
+    if est_table_de_blocs(d):
+        return d
     from ziak_integrite import norme
     d["phase"] = "unique"
     for artiste, g in CAS.groupby("artiste"):
@@ -280,6 +309,8 @@ def preparer_en(d: pd.DataFrame) -> pd.DataFrame:
 # 2. Blocs chronologiques de chansons entières
 # --------------------------------------------------------------------------
 def blocs(d: pd.DataFrame) -> pd.DataFrame:
+    if est_table_de_blocs(d):
+        return d
     lignes = []
     for (artiste, phase), g in d.sort_values(["artist", "year", "title"]).groupby(["artist", "phase"], sort=False):
         textes, annees, n = [], [], 0
@@ -334,19 +365,42 @@ PRONOMS = {
 LANGUE = "fr"
 
 
-def representations(b: pd.DataFrame) -> dict[str, tuple[np.ndarray, str]]:
-    """Profils standardisés des blocs pour chaque mesure : (matrice, type de distance)."""
+def comptes(b: pd.DataFrame) -> dict:
+    """Comptes bruts par bloc : {"c3"|"mf"|"mo": (noms, matrice)}, et "n_mots".
+
+    Lus dans la table si elle vient des caractéristiques publiées, sinon calculés sur les textes.
+    """
+    if "texte" not in b.columns:
+        out = {}
+        for p in ("c3", "mf", "mo"):
+            cols = [c for c in b.columns if c.startswith(p + ":")]
+            out[p] = ([c[len(p) + 1:] for c in cols], b[cols].to_numpy(np.float64))
+        out["n_mots"] = b["n_mots"].to_numpy(np.float64)
+        return out
     out = {}
     cv = CountVectorizer(analyzer="char", ngram_range=(3, 3), max_features=N_CHAR, dtype=np.float64)
-    Z = zscores(cv.fit_transform(b.texte).toarray())
-    out["cosine_delta_car3"] = (Z / np.linalg.norm(Z, axis=1, keepdims=True), "cosinus")
+    X = cv.fit_transform(b.texte).toarray()
+    out["c3"] = (list(cv.get_feature_names_out()), X)
     cv = CountVectorizer(token_pattern=r"(?u)\b\w+\b|'", max_features=N_MOTS, dtype=np.float64)
-    out["burrows_delta_mots"] = (zscores(cv.fit_transform(b.texte).toarray()), "manhattan")
-    # même Delta, restreint aux mots outils : le thème (jah, love, weed...) ne compte plus
+    X = cv.fit_transform(b.texte).toarray()
+    out["mf"] = (list(cv.get_feature_names_out()), X)
     voc = sorted(set(MOTS_OUTILS[LANGUE]))
     cv = CountVectorizer(token_pattern=r"(?u)\b[\w']+\b", vocabulary=voc, dtype=np.float64)
-    X = cv.fit_transform(b.texte).toarray()
-    tot = np.array([len(t.split()) for t in b.texte], dtype=float)[:, None]
+    out["mo"] = (voc, cv.fit_transform(b.texte).toarray())
+    out["n_mots"] = np.array([len(t.split()) for t in b.texte], dtype=float)
+    return out
+
+
+def representations(b: pd.DataFrame) -> dict[str, tuple[np.ndarray, str]]:
+    """Profils standardisés des blocs pour chaque mesure : (matrice, type de distance)."""
+    c = comptes(b)
+    out = {}
+    Z = zscores(c["c3"][1])
+    out["cosine_delta_car3"] = (Z / np.linalg.norm(Z, axis=1, keepdims=True), "cosinus")
+    out["burrows_delta_mots"] = (zscores(c["mf"][1]), "manhattan")
+    # même Delta, restreint aux mots outils : le thème (jah, love, weed...) ne compte plus
+    voc, X = c["mo"]
+    tot = c["n_mots"][:, None]
     for nom, garde in [("burrows_mots_outils", np.ones(len(voc), bool)),
                        ("burrows_outils_sans_pronoms", np.array([w not in PRONOMS[LANGUE] for w in voc]))]:
         Xg = X[:, garde]

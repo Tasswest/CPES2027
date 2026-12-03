@@ -32,6 +32,9 @@ ICI = Path(__file__).resolve().parent
 SORTIE = ICI / "cache" / "anglophone"
 DEPOT = "theelderemo/genius-lyrics-cleaned"
 N_FICHIERS = 10
+# empreintes SHA-256 des fichiers utilisés pour l'étude (novembre-décembre 2026)
+REFERENCE = ({f["fichier"]: f["sha256"] for f in json.loads((ICI / "provenance_anglophone.json").read_text())["fichiers"]}
+             if (ICI / "provenance_anglophone.json").exists() else {})
 
 
 def norme(nom: str) -> str:
@@ -65,6 +68,10 @@ def main():
             with urllib.request.urlopen(url, timeout=120) as r, open(brut, "wb") as f:
                 shutil.copyfileobj(r, f, length=1 << 20)
             sha = hashlib.sha256(brut.read_bytes()).hexdigest()
+            attendu = REFERENCE.get(nom)
+            if attendu and sha != attendu:
+                print(f"! {nom} : empreinte différente de celle de l'étude ({ICI / 'provenance_anglophone.json'}) ; "
+                      "le jeu de données a été modifié depuis, les résultats peuvent différer.", flush=True)
             t = pq.read_table(brut).to_pandas()
             garde = (t.tag == "rap") | t.artist.map(norme).isin(cibles)
             t[garde].to_parquet(dest_final, index=False)
