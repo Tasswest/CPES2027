@@ -103,10 +103,11 @@ def document() -> str:
         elif b[0] == "p":
             L.append(tex(b[1]) + "\n\n")
         elif b[0] == "table":
-            _, entetes, lignes, note = b
+            _, entetes, lignes, note, *option = b
             n = len(entetes)
-            spec = "l" + "Y" * (n - 1) if entetes[0] == "" else ">{\\raggedright\\arraybackslash}p{3.3cm}Y>{\\raggedright\\arraybackslash}p{3.1cm}"
-            L.append("\\begin{table}[htbp]\n\\centering\\small\n\\caption{" + tex(legende(note)) + "}\n"
+            spec = option[0] if option else ("l" + "Y" * (n - 1) if entetes[0] == "" else ">{\\raggedright\\arraybackslash}p{3.3cm}Y>{\\raggedright\\arraybackslash}p{3.1cm}")
+            taille = "\\footnotesize\\setlength{\\tabcolsep}{3.5pt}" if n > 4 else "\\small"
+            L.append("\\begin{table}[htbp]\n\\centering" + taille + "\n\\caption{" + tex(legende(note)) + "}\n"
                      "\\begin{tabularx}{\\linewidth}{" + spec + "}\n\\toprule\n"
                      + " & ".join("\\textbf{" + tex(e) + "}" if e else "" for e in entetes) + " \\\\\n\\midrule\n"
                      + "".join(" & ".join(tex(v) for v in l) + " \\\\\n" for l in lignes)

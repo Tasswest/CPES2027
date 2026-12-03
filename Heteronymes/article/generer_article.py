@@ -65,7 +65,7 @@ def word():
         elif b[0] == "p":
             para(b[1])
         elif b[0] == "table":
-            _, entetes, lignes, note = b
+            _, entetes, lignes, note = b[:4]
             tab = doc.add_table(rows=1, cols=len(entetes)); tab.style = "Light List Accent 1"
             for c, e in zip(tab.rows[0].cells, entetes):
                 c.text = e

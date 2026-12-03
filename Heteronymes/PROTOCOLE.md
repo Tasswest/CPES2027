@@ -309,21 +309,49 @@ la règle des featurings change. Résultat : 6 434 blocs au lieu de 5 300, et 30
   17 % pour 1 chanson, 54 % pour 8). Gims devient encore moins reconnaissable dans sa
   propre période (rang 112 au lieu de 39).
 
-## Conclusion provisoire (deux corpus)
+## Analyse de robustesse après relecture (`robustesse.py`, 3 décembre 2026)
 
-Changer de nom ne change pas l'écriture. Un personnage joué dans l'univers
-habituel de l'artiste ne la change pas non plus (Viktor Vaughn, Bobby Digital,
-Dr. Dooom). Les deux cas les plus nets, où l'auteur des paroles est
-documenté comme inchangé, sont des projets-univers conçus avec un producteur :
-Deltron 3030 et Dr. Octagon. Là, l'écriture se déplace d'une distance proche
-de celle qui sépare deux artistes. L'écart ne se réduit ni au chant, ni au
-vocabulaire du thème, ni aux pronoms. Les autres écarts forts (Snoop Lion, mgk)
-s'expliquent au moins autant par l'arrivée d'autres plumes que par la persona.
+La relecture du manuscrit a relevé cinq problèmes. Vérification faite dans le code :
+1. **Multiplicité** : fondé. 92 tests et un p minimal de 1/151 ; rien ne survivait à une correction.
+2. **Placebos non appariés** : fondé, et c'est le point décisif. Les placebos coupaient chaque
+   témoin en deux moitiés de carrière (des dizaines de blocs), alors que WZRD et Peter Punk n'ont
+   qu'un bloc. La statistique d'une petite phase est bien plus variable : la significativité était gonflée.
+3. **Dépendance des paires** : en partie seulement. L'inférence se faisait déjà par artiste, mais
+   sans intervalle d'incertitude.
+4. **Dérive** : fondé. La dérive était linéaire, avec une pente commune et un intercept par artiste.
+5. **Absence de preuve ≠ preuve d'absence** : fondé.
 
-L'échelle de Skorinkin et Orekhov se retrouve donc, mais sur deux cas
-seulement. Son critère n'est pas le nom : c'est l'autonomie du projet, dans un
-univers qui n'est pas celui de l'artiste. Pour l'étude, cela impose une règle :
-relever les crédits avant d'attribuer un écart de style à une persona.
+Réponse (`resultats/*/09_robustesse.csv`, placebos dans `09_placebos_apparies.csv.gz`) :
+- **comparaison locale** : au plus 6 blocs de chaque côté, au plus près de la transition ;
+- **placebos appariés** : jusqu'à 4 000 fenêtres de même structure chez les témoins (contiguës et
+  d'écart voisin pour un changement successif ; répartition aléatoire dans une fenêtre pour un
+  hétéronyme simultané) ;
+- **multiplicité** : max-T sur les 4 mesures, puis Holm sur les comparaisons de chaque corpus ;
+- **incertitude** : IC à 95 % par bootstrap des blocs dans chaque phase (seulement si les deux phases
+  ont au moins 3 blocs) ;
+- **équivalence** : IC à 90 % contenu dans [−0,5 ; 0,5] ;
+- **dérive** : variantes logarithmique, pente propre à l'artiste, sans correction.
+
+Résultats :
+- **Un seul écart survit : Deltron 3030** (1,54, IC [0,59 ; 2,84], p Holm = 0,003). Les 4 mesures
+  et les 4 dérives concordent (1,45 à 1,60).
+- **Suggestifs, non significatifs après correction** : Dr. Octagon (p max-T 0,006 → Holm 0,07),
+  Dr. Dooom (0,009 → 0,10), Snoop Lion → Snoop Dogg revenu (0,009 → 0,10).
+- **Changements de nom** : aucun écart détecté. Un seul est équivalent à zéro (Snoop Doggy Dogg →
+  Snoop Dogg) ; les autres sont indéterminés, avec des IC jusqu'à 1,46.
+- **Non informatifs** (phase de moins de 3 blocs) : WZRD, Peter Punk (dans les deux sens), Delusional
+  Thomas. Pour eux, le 95ᵉ centile des placebos vaut 1,6 à 2,4.
+- L'option 2 du corpus français ne change rien.
+
+Les résultats « globaux » des sections précédentes (WZRD 1,78, Dr. Octagon 1,38, Peter Punk 1,35…)
+sont donc à lire comme exploratoires. L'analyse appariée ne les confirme pas.
+
+## Conclusion provisoire (révisée le 3 décembre 2026)
+
+Une chanson ne suffit pas à reconnaître son auteur. Les changements de nom étudiés ne présentent pas
+d'écart détectable, sans qu'on puisse exclure des écarts modérés (sauf Snoop Doggy Dogg, équivalent à
+zéro). Un seul projet-persona, Deltron 3030, déplace nettement l'écriture, et son parolier est le
+même. La conclusion des sections précédentes sur « l'autonomie du projet » ne repose que sur ce seul cas.
 
 ## Suite proposée
 
