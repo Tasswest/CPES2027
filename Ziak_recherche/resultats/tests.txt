@@ -1,0 +1,35 @@
+test_kde_equivalence_code_publie_et_queues (test_comparaison.TestVerification) ... ok
+test_paires_sans_fuite_entre_ensembles (test_comparaison.TestVerification) ... ok
+test_roc_ex_aequo (test_comparaison.TestVerification) ... ok
+test_roc_parfaite_et_inverse (test_comparaison.TestVerification) ... ok
+test_separation_parfaite_et_ex_aequo (test_discrimination_cible.DiscriminationTests) ... ok
+test_seuil_ne_confond_pas_majorite_negative_et_detection_parfaite (test_discrimination_cible.DiscriminationTests) ... ok
+test_une_chanson_et_un_artiste_negatif_ne_traversent_pas_les_plis (test_discrimination_cible.DiscriminationTests) ... ok
+test_calibration_respecte_le_volume (test_enquete.TestEnquete) ... ok
+test_les_controles_et_ziak_sont_separes (test_enquete.TestEnquete) ... ok
+test_pas_de_fuite_temporelle_ou_doublon (test_enquete.TestEnquete) ... ok
+test_resultats_et_sources_correspondent_au_manifeste (test_enquete.TestEnquete) ... ok
+test_temoins_textuels_sont_anterieurs (test_enquete.TestEnquete) ... ok
+test_couplet_dune_voix_inconnue_exclut_tout_le_morceau (test_integrite.NettoyageTests) ... ok
+test_featuring_annonce_sans_balises (test_integrite.NettoyageTests) ... ok
+test_invite_recurrent_ne_devient_pas_membre (test_integrite.NettoyageTests) ... ok
+test_membres_explicites_du_groupe (test_integrite.NettoyageTests) ... ok
+test_numeros_ne_sont_pas_des_interpretes (test_integrite.NettoyageTests) ... ok
+test_sample_non_attribue_separe_du_featuring (test_integrite.NettoyageTests) ... ok
+test_sortie_modifiee_ou_manquante_invalide_etape (test_integrite.NettoyageTests) ... ok
+test_tag_ne_supprime_pas_un_morceau_solo (test_integrite.NettoyageTests) ... ok
+test_variantes_conservees_et_doublons_ambigus_exclus (test_integrite.NettoyageTests) ... ok
+test_album_traversant_rupture_exclu_des_deux_cotes (test_validation_alias.TestValidationAlias) ... ok
+test_chansons_entieres_disjointes_et_reliquat_rejete (test_validation_alias.TestValidationAlias) ... ok
+test_concordance_trois_blocs_obligatoire (test_validation_alias.TestValidationAlias) ... ok
+test_credit_producteur_et_header_singulier_ne_sont_pas_invites (test_validation_alias.TestValidationAlias) ... ok
+test_fenetres_couvrent_tout_sans_surponderer_recouvrement (test_validation_alias.TestValidationAlias) ... ok
+test_nom_neutralise_sans_supprimer_sous_chaines (test_validation_alias.TestValidationAlias) ... ok
+test_notice_editoriale_exclue_et_intro_chantee_preservee (test_validation_alias.TestValidationAlias) ... ok
+test_resolution_calibration_et_ex_aequo_conservateurs (test_validation_alias.TestValidationAlias) ... ok
+test_scratch_est_retire_sans_exclure_chanson (test_validation_alias.TestValidationAlias) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.244s
+
+OK

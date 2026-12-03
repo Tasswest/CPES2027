@@ -1,0 +1,121 @@
+artist,cut,n_ref,mots_ref,n_blocs,mots_requete,familles_disjointes,albums_disjoints
+3010,2019,14,6661,3,"[3119, 3177, 3183]",True,True
+404Billy,2020,15,6413,3,"[3127, 3066, 3242]",True,True
+A2H,2018,13,6250,3,"[3131, 3370, 3348]",True,True
+Akhenaton,2006,10,6588,3,"[3237, 3376, 3188]",True,True
+Aladin 135,2016,11,6577,3,"[3052, 3005, 3379]",True,True
+Alkpote,2017,14,6398,3,"[3027, 3123, 3774]",True,True
+Alonzo,2018,10,6200,1,[3424],True,True
+Beeby,2017,13,6233,2,"[3088, 3432]",True,True
+Black M,2017,10,6706,3,"[3033, 3428, 3399]",True,True
+Booba,2012,12,6508,3,"[3083, 3447, 3031]",True,True
+Busta Flex,2009,10,6241,1,[3386],True,True
+Caballero,2014,8,7254,2,"[3252, 3332]",True,True
+D. Ace,2019,12,6061,3,"[3263, 3375, 3316]",True,True
+Dabs,2020,12,6297,3,"[3265, 3202, 3044]",True,True
+Dadju,2019,13,6315,2,"[3331, 3195]",True,True
+Damso,2018,12,6160,2,"[3165, 3408]",True,True
+Davodka,2019,11,6174,3,"[3123, 3557, 3349]",True,True
+Deen Burbigo,2017,11,6739,3,"[3443, 3097, 3096]",True,True
+Demi Portion,2016,11,6360,3,"[3206, 3282, 3081]",True,True
+Despo Rutti,2016,12,6358,2,"[3496, 4061]",True,True
+Diam’s,2004,9,6139,3,"[3008, 3131, 3360]",True,True
+Dinos,2019,10,6264,3,"[3321, 3156, 3094]",True,True
+Dooz Kawa,2014,11,6360,3,"[3405, 3637, 3558]",True,True
+Dosseh,2016,11,6547,3,"[3160, 3265, 3379]",True,True
+Elams,2017,12,6381,2,"[3289, 3076]",True,True
+Fababy,2015,11,6588,1,[3325],True,True
+Franglish,2020,14,6311,3,"[3181, 3114, 3179]",True,True
+Freeze Corleone,2017,14,6345,3,"[3066, 3464, 3239]",True,True
+Furax Barbarossa,2019,9,6757,3,"[3125, 3041, 3015]",True,True
+GLK,2020,12,6155,2,"[3440, 3306]",True,True
+Georgio,2017,11,6024,3,"[3448, 3469, 3451]",True,True
+Gradur,2016,11,6304,2,"[3134, 3419]",True,True
+Grand Corps Malade,2012,10,6623,2,"[3361, 3320]",True,True
+Grems,2017,19,6486,3,"[3350, 3204, 3238]",True,True
+Guizmo,2017,10,6375,3,"[3594, 3121, 3002]",True,True
+Hamza,2017,13,6157,3,"[3221, 3150, 3017]",True,True
+Hatik,2020,13,6263,1,[3007],True,True
+Hayce Lemsi,2017,11,6319,3,"[3464, 3453, 3694]",True,True
+Hippocampe Fou,2016,17,6059,2,"[3001, 3425]",True,True
+Hooss,2018,12,6184,1,[3076],True,True
+Hornet La Frappe,2019,11,6081,3,"[3197, 3085, 3196]",True,True
+Hugo TSR,2016,11,6479,3,"[3652, 3564, 3309]",True,True
+Hyacinthe,2020,20,6203,2,"[3172, 3014]",True,True
+Jarod,2017,10,6481,1,[3216],True,True
+Jok’Air,2020,11,6269,2,"[3595, 3549]",True,True
+Jorrdee,2017,16,6169,1,[3015],True,True
+Josman,2019,9,6490,3,"[3067, 3438, 3792]",True,True
+JuL,2018,6,6244,1,[3086],True,True
+KIK,2020,11,6237,2,"[3855, 3340]",True,True
+Kaaris,2016,11,6748,3,"[3401, 3428, 3448]",True,True
+Kalash Criminel,2019,14,6224,2,"[3269, 3404]",True,True
+Kamikaz,2017,10,6853,3,"[3782, 3774, 3705]",True,True
+Kekra,2018,11,6028,3,"[3541, 3281, 3378]",True,True
+Keny Arkana,2011,9,6277,3,"[3228, 3257, 3479]",True,True
+Kery James,2012,8,6110,3,"[3242, 3462, 3899]",True,True
+Koba LaD,2020,10,6469,1,[3276],True,True
+Kofs,2019,11,6097,3,"[3461, 3104, 3508]",True,True
+Krisy,2017,14,6231,1,[3666],True,True
+La Fouine,2013,9,6271,2,"[3505, 3121]",True,True
+Lacraps,2017,10,6248,1,[3396],True,True
+Lacrim,2017,11,6046,3,"[3233, 3136, 3387]",True,True
+Lartiste,2017,12,6222,3,"[3179, 3134, 3391]",True,True
+Lefa,2019,11,6153,3,"[3245, 3004, 3474]",True,True
+Leto,2020,10,6254,3,"[3363, 3440, 3394]",True,True
+Lomepal,2017,12,6499,3,"[3360, 3182, 3413]",True,True
+Lonepsi,2018,15,6141,3,"[3271, 3116, 3271]",True,True
+Lord Esperanza,2018,14,6420,3,"[3283, 3116, 3189]",True,True
+Lucio Bukowski,2017,14,6720,0,[],True,True
+Luv Resval,2020,15,6114,0,[],True,True
+L’Algérino,2015,9,6418,2,"[3307, 3076]",True,True
+MC Solaar,2001,16,6183,2,"[3567, 3108]",True,True
+Mac Tyer,2014,12,6728,3,"[3521, 3302, 3461]",True,True
+Maes,2020,15,6186,2,"[3228, 3239]",True,True
+Maska,2018,12,6510,3,"[3049, 3154, 3371]",True,True
+Mister You,2016,8,6745,3,"[3006, 3388, 3248]",True,True
+Moha La Squale,2018,12,6026,3,"[3017, 3718, 3482]",True,True
+Mysa,2009,7,6570,3,"[3506, 3940, 3374]",True,True
+Médine,2017,9,6017,3,"[3405, 3302, 3248]",True,True
+Naps,2020,14,6078,2,"[3093, 3461]",True,True
+Naza,2019,14,6273,2,"[3166, 3088]",True,True
+Nekfeu,2016,7,6313,3,"[3230, 3026, 3227]",True,True
+Nessbeal,2009,9,6392,3,"[3095, 3011, 3225]",True,True
+Ninho,2019,11,6387,3,"[3558, 3229, 3068]",True,True
+Niro,2017,9,6133,3,"[3566, 3086, 3126]",True,True
+Niska,2019,13,6334,3,"[3187, 3070, 3799]",True,True
+Ol’ Kainry,2011,10,6627,1,[3332],True,True
+OrelSan,2017,9,6590,3,"[3218, 3413, 3733]",True,True
+Oxmo Puccino,2006,11,6658,3,"[3077, 3170, 3237]",True,True
+PLK,2019,13,6555,3,"[3585, 3055, 3268]",True,True
+RK,2020,12,6469,3,"[3524, 3314, 3112]",True,True
+Retro X,2020,14,6012,3,"[3278, 3076, 3450]",True,True
+Rim’K,2016,11,6243,2,"[3373, 3170]",True,True
+Rockin’ Squat,2010,11,6050,1,[3054],True,True
+Rohff,2010,8,6089,3,"[3298, 3614, 3489]",True,True
+Roshi,2020,10,6059,3,"[3197, 3385, 3056]",True,True
+SCH,2018,9,6077,3,"[3412, 3289, 3145]",True,True
+Sadek,2018,13,6222,3,"[4128, 3172, 3811]",True,True
+Salif,2009,10,6824,2,"[3289, 3002]",True,True
+Sam’s,2016,12,6570,1,[3239],True,True
+Scylla,2018,10,6195,3,"[3173, 3610, 3018]",True,True
+Seth Gueko,2013,11,6594,3,"[3590, 3235, 3519]",True,True
+Sinik,2011,9,6450,3,"[3296, 3076, 3289]",True,True
+Sneazzy,2018,10,6105,3,"[3117, 3501, 3041]",True,True
+Sofiane,2016,10,6046,3,"[3366, 3254, 3206]",True,True
+Sopico,2018,10,6110,2,"[3160, 3550]",True,True
+Soprano,2015,13,6167,3,"[3064, 3239, 3143]",True,True
+Swift Guad,2014,10,6102,0,[],True,True
+TiTo Prince,2016,10,6199,3,"[3344, 3379, 3313]",True,True
+Timal,2020,15,6005,3,"[3026, 3525, 3107]",True,True
+VII,2016,14,6216,0,[],True,True
+Vald,2018,9,6070,3,"[3673, 3310, 3063]",True,True
+Vin’s,2020,11,6416,2,"[3093, 3316]",True,True
+YL,2020,12,6258,3,"[3157, 3190, 3130]",True,True
+Youri,2019,12,6584,3,"[3093, 3555, 3086]",True,True
+Youssoupha,2014,10,6222,3,"[3074, 3192, 3438]",True,True
+Youv Dee,2020,13,6269,3,"[3090, 3289, 3164]",True,True
+Zamdane,2020,12,6572,2,"[3083, 3253]",True,True
+Zikxo,2019,9,6070,3,"[3155, 3266, 3497]",True,True
+Zkr,2020,8,6187,3,"[3062, 3518, 3349]",True,True
+​DA Uzi,2020,12,6366,3,"[3710, 3636, 3369]",True,True

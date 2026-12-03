@@ -1,0 +1,179 @@
+id,artist,n_mots,au_moins_une_formule,nb_candidats
+19523,Ziak,422,True,10
+19524,Ziak,552,True,11
+19525,Ziak,335,True,13
+19526,Ziak,732,True,15
+19527,Ziak,551,True,7
+19528,Ziak,296,True,12
+19529,Ziak,364,True,14
+19530,Ziak,505,True,12
+19531,Ziak,589,True,11
+19532,Ziak,565,True,8
+19533,Ziak,591,True,19
+19534,Ziak,886,True,20
+19535,Ziak,498,True,6
+19536,Ziak,591,True,6
+19537,Ziak,596,True,11
+19538,Ziak,561,True,11
+19539,Ziak,443,True,16
+19540,Ziak,693,True,20
+19541,Ziak,634,True,9
+19542,Ziak,491,True,11
+19543,Ziak,565,True,15
+19544,Ziak,1018,True,17
+19545,Ziak,514,True,8
+19546,Ziak,576,True,17
+19547,Ziak,435,True,7
+19548,Ziak,431,True,12
+19549,Ziak,641,True,21
+19550,Ziak,444,True,18
+19551,Ziak,370,True,17
+19552,Ziak,792,True,24
+19553,Ziak,518,True,18
+19554,Ziak,650,True,16
+19555,Ziak,702,True,20
+19556,Ziak,856,True,37
+19557,Ziak,558,True,21
+19558,Ziak,431,True,9
+19559,Ziak,295,True,9
+19560,Ziak,246,True,7
+19561,Ziak,591,True,26
+19562,Ziak,587,True,20
+19563,Ziak,580,True,17
+19564,Ziak,660,True,15
+19565,Ziak,560,True,11
+19566,Ziak,540,True,15
+19567,Ziak,306,True,11
+19568,Ziak,734,True,22
+19569,Ziak,608,True,22
+19570,Ziak,365,True,16
+19571,Ziak,469,True,12
+19572,Ziak,250,True,8
+19573,Ziak,423,True,14
+19574,Ziak,628,True,14
+19575,Ziak,501,True,14
+19576,Ziak,570,True,18
+19577,Ziak,510,True,15
+19578,Ziak,330,True,11
+19579,Ziak,292,True,15
+19580,Ziak,473,True,11
+19581,Ziak,364,True,15
+19582,Ziak,298,True,9
+19583,Ziak,442,True,21
+19584,Ziak,696,True,16
+294,3010,625,True,7
+420,404Billy,348,True,10
+608,A2H,572,True,7
+923,Akhenaton,509,True,1
+1032,Aladin 135,513,True,10
+1185,Alkpote,526,True,16
+1287,Alonzo,466,True,19
+1725,Beeby,690,True,12
+2103,Black M,524,True,17
+2311,Booba,666,True,7
+2491,Busta Flex,576,True,4
+2645,Caballero,347,True,12
+2870,D. Ace,228,True,8
+2948,Dabs,395,True,10
+3023,Dadju,582,True,12
+3128,Damso,112,True,6
+3277,Davodka,949,True,12
+3349,Deen Burbigo,522,True,8
+3405,Demi Portion,628,True,10
+3563,Despo Rutti,1072,True,13
+3608,Diam’s,1046,True,3
+3804,Dinos,599,True,11
+4126,Dooz Kawa,547,True,3
+4204,Dosseh,604,True,5
+4426,Elams,435,True,5
+4598,Fababy,433,True,5
+4784,Franglish,531,True,4
+4894,Freeze Corleone,514,True,8
+5019,Furax Barbarossa,602,True,11
+5089,GLK,493,True,11
+5304,Georgio,418,True,3
+5531,Gradur,626,True,11
+5572,Grand Corps Malade,522,True,3
+5724,Grems,318,True,1
+5960,Guizmo,379,True,8
+6207,Hamza,501,True,10
+6325,Hatik,622,True,27
+6458,Hayce Lemsi,727,True,10
+6574,Hippocampe Fou,534,True,5
+6711,Hooss,569,True,9
+6804,Hornet La Frappe,564,True,12
+6867,Hugo TSR,840,True,13
+6945,Hyacinthe,246,True,8
+7454,Jarod,212,True,4
+7708,Jok’Air,363,True,4
+7870,Jorrdee,277,True,8
+7971,Josman,356,True,17
+8371,JuL,604,True,8
+8673,KIK,539,True,18
+8823,Kaaris,612,True,12
+8998,Kalash Criminel,484,True,8
+9109,Kamikaz,664,True,14
+9368,Kekra,551,True,14
+9484,Keny Arkana,559,True,14
+9568,Kery James,616,True,8
+9700,Koba LaD,564,True,5
+9789,Kofs,439,True,25
+9943,Krisy,679,True,15
+10114,La Fouine,656,True,1
+10374,Lacraps,605,True,8
+10509,Lacrim,740,True,9
+10716,Lartiste,484,True,13
+10940,Lefa,415,True,8
+11101,Leto,506,True,23
+11262,Lomepal,447,True,12
+11347,Lonepsi,228,True,11
+11451,Lord Esperanza,364,True,5
+12087,L’Algérino,352,True,6
+12221,MC Solaar,382,True,1
+12443,Mac Tyer,634,True,12
+12526,Maes,496,True,8
+12699,Maska,544,True,17
+12865,Mister You,420,True,3
+12948,Moha La Squale,479,True,6
+13060,Mysa,774,True,6
+13184,Médine,543,True,20
+13376,Naps,519,True,8
+13453,Naza,452,True,7
+13547,Nekfeu,811,True,6
+13638,Nessbeal,653,True,16
+13767,Ninho,720,True,12
+13924,Niro,591,True,12
+14025,Niska,583,True,6
+14285,Ol’ Kainry,675,True,11
+14341,OrelSan,347,True,3
+14467,Oxmo Puccino,292,True,1
+14563,PLK,777,True,25
+14860,RK,348,True,8
+14959,Retro X,270,True,3
+15089,Rim’K,397,True,3
+15253,Rockin’ Squat,341,True,1
+15397,Rohff,560,True,5
+15595,Roshi,474,True,7
+15887,SCH,439,True,8
+16032,Sadek,723,True,14
+16173,Salif,662,True,2
+16229,Sam’s,612,True,14
+16336,Scylla,473,True,10
+16549,Seth Gueko,590,True,3
+16829,Sinik,539,True,9
+16892,Sneazzy,690,True,9
+17119,Sofiane,588,True,4
+17278,Sopico,461,True,15
+17379,Soprano,426,True,14
+18073,TiTo Prince,639,True,9
+18224,Timal,498,True,8
+18633,Vald,545,True,16
+18802,Vin’s,471,True,40
+19016,YL,542,True,20
+19206,Youri,721,True,27
+19277,Youssoupha,291,True,11
+19342,Youv Dee,504,True,19
+19440,Zamdane,305,True,9
+19627,Zikxo,599,True,12
+19699,Zkr,731,True,29
+20041,​DA Uzi,584,True,9

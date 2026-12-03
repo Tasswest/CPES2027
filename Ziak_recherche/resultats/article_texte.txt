@@ -1,0 +1,263 @@
+Sous le masque de Ziak
+
+Enquête comparative sur la continuité d’écriture et les contributions possibles
+
+Manuscrit de recherche exploratoire • 23 novembre 2026
+
+
+Résumé
+
+Qui écrit les chansons de Ziak, et les ressemblances permettent-elles de retrouver un ancien pseudonyme ? Nous confrontons les hypothèses Mikeysem et web7 à une galerie de 331 artistes, dans un corpus strict de 20 133 chansons. L’enquête combine caractères, mots outils, constructions, catégories lexicales, rimes, formulations rares, fenêtres séquentielles et examen des sources publiques. Les 62 chansons de Ziak représentent 32 714 mots après normalisation. À environ 3 000 mots, les caractères retrouvent 28,6 % des artistes au premier rang ; le retrait des refrains porte ce résultat à 35,7 %. Le meilleur contrôle lexical atteint 45,2 %. Les méthodes produisent des voisins différents sur la moitié de confirmation ; les proximités textuelles et les changements d’album sont donc examinés comme des indices distincts. Le contraste des sept titres de 2025 annotés web7 n’est pas significatif après correction entre représentations et références. La contribution centrale est une cartographie vérifiable des ressemblances et de leurs causes possibles, assortie d’un audit des crédits et d’une piste documentaire non recoupée. Aucune ressemblance n’est convertie en identité civile.
+
+Mots clés : rap français ; Ziak ; stylométrie ; attribution ouverte ; rimes ; pseudonymes ; critique des sources.
+
+
+Une énigme qui implique plusieurs hypothèses
+
+Le masque de Ziak transforme une question de discographie en problème d’inférence : un même interprète peut changer d’écriture, deux interprètes peuvent partager un auteur, et un auteur peut emprunter une formule. Nous cherchons à départager ces mécanismes, plutôt qu’à désigner le nom placé en tête d’un classement. L’enquête demeure centrée sur les chansons et les sources publiques du projet.
+
+Hypothèse | Prédiction examinée
+
+Ancien pseudonyme de Mikeysem ou de web7 | Signature relativement persistante sur albums et ensembles disjoints, au-delà des adlibs et des thèmes.
+
+Contribution ponctuelle | Proximité concentrée dans certains titres ou passages, mieux reproduite qu’un faux signal sur les contrôles.
+
+Autre antécédent artistique | Candidat découvert dans la galerie puis retrouvé sur une autre moitié des chansons.
+
+Conventions de genre et biais de sources | Ressemblance variable selon le vocabulaire, les refrains, les transcriptions ou les crédits consultés.
+
+L’identité d’interprète, l’auteur des paroles et le compositeur musical constituent trois objets distincts. Les étiquettes de notre base désignent d’abord des interprètes. Même une correspondance stylistique convaincante devrait être confrontée à une archive publique établissant le lien recherché.
+
+
+Données et reconstruction du corpus
+
+La base française provient des archives locales LRFAF et Genius du projet. La borne temporelle reste 2025 afin de conserver le même périmètre que les validations antérieures ; ce n’est pas une collecte exhaustive de toutes les sorties disponibles en novembre 2026. Les titres où un invité est nommé, ceux dont une voix reste inconnue et ceux sans paroles balisées vérifiables sont écartés. Aucun invité récurrent n’est transformé automatiquement en membre d’un artiste solo. Les samples explicitement signalés et les tags sont retirés comme sections particulières. Les textes complets servent à la déduplication, puis une famille artiste–titre est conservée comme unité de séparation.
+
+Corpus | Chansons | Mots normalisés | Particularité
+
+Ziak | 62 | 32 714 | Akimbo, Chrome, Essonne History X et singles
+
+web7 | 68 | 33 577 | Alias explicites regroupés
+
+Mikeysem | 10 | 6 414 | 3 pages Genius et 7 transcriptions
+
+Ensemble | 20 133 | — | 380 étiquettes d’artistes
+
+Les notices Genius sont retirées avant les analyses. Les noms explicites des artistes sont masqués. Une normalisation commune réduit les différences de transcription des élisions et de la négation. Les lignes conservées sont reconstruites depuis les balises, et leur concaténation est contrôlée contre le texte analysé. Les annotations multilignes et les noms coupés entre deux lignes sont harmonisés avant ce contrôle, dans le même ordre que le nettoyage du texte plat. La concordance est contrôlée chanson par chanson ; tout échec résiduel entraîne une exclusion commune à toutes les nouvelles représentations. Les expériences historiques gardent leur périmètre d’origine. Les paroles ne sont pas assimilées à une partition musicale.
+
+
+Protocole de comparaison
+
+Les vocabulaires et écarts types sont appris sur les seuls artistes de fond de la partition existante. Les fréquences par chanson sont standardisées puis moyennées avec un poids égal à leur nombre de mots avant ablation ; la similarité est un cosinus. Les caractères utilisent 3 000 suites de longueur quatre ; les squelettes, 1 500 suites de deux à quatre unités ; les catégories, 600 suites d’une à trois unités. Le contrôle lexical utilise au plus 10 000 termes avec TF-IDF et fréquence sous-linéaire. Les reprises de finales phonémiques sont mesurées sur les lignes dédupliquées, et non sur des mesures musicales reconstituées. Les contrôles utilisent des périodes et des familles d’albums distinctes ; leur coupure a été choisie antérieurement d’après les volumes disponibles. Les collectifs présents dans le registre historique sont exclus de la galerie. Les étiquettes restantes demeurent des projets artistiques, sans garantie de plume unique. Les références comportent au moins 1 500 mots, avec une cible maximale d’environ 6 000 mots atteinte par chansons entières. Pour Mikeysem, la référence est contemporaine de Ziak : elle teste une ressemblance avec ce corpus disponible, pas l’existence démontrée d’une carrière antérieure.
+
+La moitié découverte et la moitié confirmation de Ziak sont séparées par hachage déterministe des familles de titres. Cinq voisins par méthode sont retenus en découverte ; la confirmation ne modifie pas cette liste. Les albums et trois blocs supplémentaires permettent d’en examiner la stabilité. Ziak et les résultats historiques étant déjà connus, cette vérification interne ne constitue pas une préinscription ni une réplication aveugle.
+
+Les rangs sont complétés par une comparaison aux maxima d’imposteurs des artistes de calibration. Cette référence prend en compte la recherche dans toute la galerie, mais sa validité dépend de la représentativité des contrôles. Nous ne présentons ni ces valeurs empiriques, ni les scores de similarité comme une probabilité d’identité. L’attribution et la vérification répondent à des tâches différentes (Tyo et al., 2023 ; Longjohn et al., 2026).
+
+
+Quelles méthodes résistent au changement de période
+
+La référence reprend des suites de quatre caractères, standardisées puis comparées par cosinus. Les mots outils et leurs squelettes réduisent la place des thèmes. Le contrôle lexical exclut les mots outils mais reste une approximation du sujet. Les catégories grammaticales sont des lectures de dictionnaire, sans désambiguïsation contextuelle. Les traits de rimes décrivent les répétitions de finales phonémiques et leur organisation entre lignes à partir de Lexique 3.83 (New et al., 2001), dans la lignée des analyses phonémiques de Hirjee (2010). Un espace lexical thématique sert de contrôle. Une ablation retire les refrains et les lignes dupliquées. Toutes ces représentations sont comparées sur la même galerie.
+
+Représentation | Artistes testés | Top 1 | Top 5 | Faux liens absent
+
+Caractères | 42 | 28,6 % | 57,1 % | 2/42
+
+Caractères sans refrains | 42 | 35,7 % | 69,0 % | 2/42
+
+Catégories | 42 | 14,3 % | 35,7 % | 1/42
+
+Mots outils | 42 | 16,7 % | 40,5 % | 1/42
+
+Rimes | 42 | 7,1 % | 23,8 % | 0/42
+
+Squelettes | 42 | 21,4 % | 38,1 % | 1/42
+
+Thèmes | 42 | 45,2 % | 61,9 % | 1/42
+
+Tableau 1. Premier bloc temporel à environ 3 000 mots par artiste pour Top 1 et Top 5. Les faux liens concernent le maximum sur les blocs disponibles, lorsque l’artiste correct est retiré de la galerie, avec seuil empirique de calibration 0,05. Ils ne sont pas des preuves d’un taux d’erreur universellement faible.
+
+Figure 1. Capacité des méthodes à retrouver un interprète entre périodes et albums distincts.
+
+Les résultats ne justifient pas d’additionner naïvement les indices. Les caractères, les mots outils et les squelettes partagent une partie de leur information. À l’inverse, une méthode peu discriminante sur les contrôles peut fournir un voisin séduisant mais presque arbitraire. L’étude de Yılmaz et Scheffler (2023), consacrée aux paroles et aux rimes, motive l’examen de traits propres aux chansons ; elle ne garantit pas leur transfert au rap français ou à un changement de pseudonyme.
+
+
+Les candidats apparaissent selon la représentation
+
+La moitié de confirmation contient 34 chansons ; la découverte en contient 28. Les premiers voisins de confirmation sont Gambi, Niro, Worms-T, Heuss L’enfoiré, 2zer, Hatik, Naps. Ces noms décrivent des voisinages du corpus. Ils n’ont pas été ajoutés comme théories d’identité sur la seule foi du classement.
+
+Quelques rapprochements se maintiennent entre moitiés : Kodes (squelettes, rangs 1 et 3); ISK (squelettes, rangs 2 et 2); ASHE 22 (catégories, rangs 2 et 2). Ils méritent une lecture comparée des passages, avec les erreurs de contrôle propres à chaque représentation.
+
+Méthode | Découverte | Confirmation | web7 rang | Mikeysem rang
+
+Caractères | Rimkus | Gambi | 130 | 95
+
+Mots outils | Barack | Niro | 174 | 207
+
+Squelettes | Kodes | Worms-T | 61 | 212
+
+Catégories | Naps | Heuss L’enfoiré | 15 | 238
+
+Rimes | 2zer | 2zer | 206 | 79
+
+Thèmes | Nakk Mendosa | Hatik | 88 | 65
+
+Caractères sans refrains | Rimkus | Naps | 158 | 101
+
+Tableau 2. Gagnants et rangs des deux hypothèses initiales, dans une galerie commune. Ce tableau décrit toute la galerie ; la liste fixée en découverte est conservée séparément dans le tableau de confirmation du notebook. Une concordance entre moitiés ne suffit pas si la méthode confond fréquemment des artistes dans les contrôles.
+
+Figure 2. Rangs de confirmation des candidats découverts par les caractères, comparés aux deux hypothèses initiales. Une teinte foncée correspond à un meilleur rang.
+
+La version sans refrains permet de distinguer une ressemblance du vocabulaire d’une répétition de formule ou de refrain. L’analyse de sensibilité retire aussi des adlibs communs et « lee », repéré parmi les traits dominants du détecteur web7 antérieur. Cette dernière ablation est explicitement postérieure à l’inspection des traits. Une variation de rang indique une dépendance à ces éléments ; elle ne mesure pas une probabilité de collaboration.
+
+Les contrôles de pseudonymes connus restent essentiels. Joke/Ateyaba est séparé autour de 2018, Maître Gims/Gims autour de 2019, et Disiz/Peter Punk autour du projet de 2010. L’année de transition est écartée pour les deux premiers. Les rangs et volumes figurent dans le notebook. Ces cas n’offrent pas le même nombre de mots ni le même changement de genre ; ils ne constituent donc pas trois réplications identiques du cas Ziak.
+
+
+Les formulations partagées racontent une autre histoire
+
+La recherche exhaustive de suites exactes de cinq mots, limitées à trois artistes au maximum et à une source d’année strictement antérieure, trouve au moins un rapprochement pour 62 chansons de Ziak sur 62. Les suites qui se chevauchent sont fusionnées. La répétition d’un refrain n’accroît pas le nombre de chansons concordantes. Ce relevé reconstitue des relations textuelles inspectables, sans supposer une origine d’auteur unique.
+
+Candidat | Chansons de Ziak | Textes sources | Plus longue suite
+
+JuL | 27 | 39 | 7 mots
+
+Guizmo | 15 | 20 | 5 mots
+
+Lacrim | 14 | 15 | 6 mots
+
+Disiz | 13 | 15 | 6 mots
+
+La Fouine | 13 | 14 | 6 mots
+
+Niro | 12 | 13 | 7 mots
+
+Hayce Lemsi | 11 | 10 | 8 mots
+
+Tableau 3. Artistes les plus fréquemment associés à une formulation rare dans notre base. La fréquence reste conditionnelle au corpus et au volume disponible par artiste : rare dans cette archive ne signifie pas inédite dans la langue ou dans le rap. Le catalogue très fourni de JuL accroît notamment les occasions de rapprochement.
+
+« fais plus de chrome je » : Chrome (Ziak, 2023) partage cette suite normalisée avec Intro (Electron libre 3) (Hayce Lemsi, 2022). La correspondance étendue atteint 8 mots. Les URLs et les positions sont conservées dans le tableau de preuves.
+
+« tu connais un gars qui » : Rappel des faits (Ziak, 2023) partage cette suite normalisée avec #FREEIMANY (Dinos, 2016). La correspondance étendue atteint 8 mots. Les URLs et les positions sont conservées dans le tableau de preuves.
+
+« compte pas sur la chance » : Même pas un grincement (Ziak, 2023) partage cette suite normalisée avec Dream (Yaro, 2018). La correspondance étendue atteint 8 mots. Les URLs et les positions sont conservées dans le tableau de preuves.
+
+Ces témoins rendent le rapprochement vérifiable. Une suite normalisée n’est pas une citation diplomatique des paroles. Sa longueur peut être amplifiée par une boucle de refrain ; elle ne mesure alors pas autant de mots originaux indépendants.
+
+Les requêtes de contrôle appliquent la même recherche à une chanson par autre artiste. Les différences de longueur et de date empêchent d’interpréter directement leur fréquence comme une valeur p pour Ziak. L’absence d’appariement n’exclut pas une paraphrase ; la présence peut résulter d’un hommage, d’une expression conventionnelle, d’une citation non balisée ou d’une contamination de transcription.
+
+Une seconde recherche limite les comparaisons aux trente chansons antérieures les plus proches lexicalement, puis classe leurs squelettes de mots outils. Elle donne des couples de passages à examiner à thème approximativement comparable. Le tableau conserve les deux similarités, afin de ne pas confondre une proximité de sujet avec une proximité de construction.
+
+L’audit distingue les motifs répétés des phrases indépendantes. Dans Chrome, le rapprochement avec l’Intro d’Electron libre 3 de Hayce Lemsi doit notamment être lu avec cette précaution : le relevé automatique conserve les positions et le drapeau de répétition, plutôt que de traiter la longueur comme une preuve supplémentaire.
+
+
+Une même signature sur tous les albums
+
+La comparaison des albums porte sur les chansons entières, avec 999 permutations des étiquettes et une correction de Benjamini–Hochberg sur l’ensemble des contrastes d’albums et d’annotation. Les résultats mesurent un changement de distribution ; ils ne permettent pas de l’attribuer à une nouvelle personne. L’époque, le sujet, la production et la transcription changent simultanément.
+
+Représentation | q albums | q web7 ancien | q web7 complet | q web7 récent
+
+Caractères | 0,056 | 0,919 | 0,919 | 0,919
+
+Mots outils | 0,654 | 0,919 | 0,919 | 0,919
+
+Squelettes | 0,007 | 0,974 | 0,974 | 0,919
+
+Catégories | 0,056 | 0,974 | 0,974 | 0,974
+
+Rimes | 0,019 | 0,974 | 0,974 | 0,974
+
+Thèmes | 0,056 | 0,919 | 0,919 | 0,974
+
+Caractères sans refrains | 0,007 | 0,974 | 0,974 | 0,974
+
+Tableau 4. À droite : différence de similarité à web7 entre les sept titres de 2025 annotés web7 dans Genius et les autres chansons strictes de 2025. Test unilatéral par 1 999 permutations, puis correction entre les 21 tests. Références web7 : avant 2020, ensemble des chansons disponibles jusqu’en 2025, ou chansons les plus récentes jusqu’à environ 6 000 mots. Cette annotation n’est pas un crédit d’auteur vérifié.
+
+Le test ne compare pas simplement un ancien fichier de résultats à un nouveau. Les chansons et les références sont maintenues constantes pour chaque contraste. Zulu, qui comporte Zed, est absent du corpus strict. Il n’est donc pas utilisé comme explication isolée d’une disparition de signal. Une attribution causale au retrait de Zulu demanderait une expérience où lui seul change.
+
+La référence web7 complète contient 33 577 mots de 2016 à 2023 ; la référence récente atteint 6 068 mots de 2021 à 2023. La borne de collecte 2025 ne signifie donc pas que nous possédons une écriture web7 de 2025. Les trois références examinent la sensibilité à l’époque et au volume, sans attribuer la différence avec un ancien résultat à un seul morceau.
+
+
+Localisation des contributions possibles
+
+Le test séquentiel apprend des prototypes sur une moitié des familles web7 et Mikeysem, puis analyse des fenêtres de 128 mots décalées de 64 mots avec un lissage de Markov, inspiré de l’examen mobile de la stylométrie (Eder, 2016). Son état « autre » évite de forcer toute fenêtre vers l’un des deux noms. Sur 42 chansons négatives d’artistes d’évaluation, un faux segment nommé apparaît dans 1 cas ; sur 5 montages de chansons tenues à l’écart, la fraction médiane de fenêtres correctement étiquetées est 30,0 %. Les fenêtres chevauchantes ne sont pas des répétitions indépendantes.
+
+Appliqué à Ziak, ce réglage produit 0 fenêtres nommées sur 413. Les titres, positions et scores figurent dans le notebook. Ce résultat doit être lu avec ses erreurs de contrôle : un état attribué par ce modèle exploratoire n’est pas une preuve de passage coécrit. Le modèle utilise des scores discriminants heuristiques ; il ne reproduit pas les émissions génératives multinomiales de la thèse de Zhang (2026).
+
+
+Les détecteurs et les crédits ne répondent pas à la même question
+
+Les expériences supervisées antérieures ont été conservées avec leurs sources vérifiées. Elles cherchent à distinguer les chansons d’une cible des autres artistes, en validation imbriquée par familles positives et artistes négatifs disjoints. Les paramètres sont choisis avant toute application à Ziak. Elles fournissent un repère utile pour comprendre pourquoi une alerte isolée peut être trompeuse.
+
+Détecteur | Rappel cible | Faux positifs autres | Précision observée
+
+web7 | 85,3 % | 1 599/19 994 | 3,5 %
+
+Mikeysem | 70,0 % | 449/19 994 | 1,5 %
+
+Tableau 5. La précision dépend ici de la prévalence dans la base, où les chansons des cibles sont très rares. Les résultats ne sont pas présentés comme une probabilité applicable à Ziak. Les trois pages Genius et les sept transcriptions de Mikeysem introduisent notamment un risque de signature de source.
+
+Les essais LUAR et CISR et leurs rapports de vraisemblance demeurent accessibles dans le notebook et les tables annexes. Sur les volumes et partitions déjà examinés, ils ne justifient pas une supériorité générale sur les caractères. Longjohn et al. (2026) proposent un cadre prometteur de rapports de vraisemblance fondés sur des représentations préentraînées ; leurs corpus ne valident pas automatiquement ce transfert aux chansons françaises. Le poids d’un indice sous deux hypothèses n’est pas la probabilité que Ziak soit un candidat.
+
+À titre de diagnostic exploratoire, les modèles figés émettent 13 alertes web7 et 11 alertes Mikeysem sur les 62 chansons de Ziak. Ces nombres ne sont pas des chansons attribuées : les faux positifs du tableau 5 empêchent cette assimilation.
+
+
+Une divergence de métadonnées qui change la lecture de web7
+
+La table ancienne des crédits de Genius associe web7 à plusieurs titres, dont les sept morceaux de 2025 encore présents après exclusion des featurings. Cette observation a motivé un contraste statistique, mais son statut communautaire interdit d’en faire la vérité de terrain d’une collaboration. Les notices de distribution consultées pour Manuel de vengeance, Maudit Land et Bad Bad affichent Ziak aux paroles et des producteurs distincts à la composition. Elles ne présentent pas web7 dans les champs visibles (Qobuz ; UMG). Cela documente une divergence, pas une absence certaine de contribution.
+
+Le rôle importe autant que le nom. Sur la page Essonne History X, des noms figurent comme producteurs et compositeurs ; d’autres crédits peuvent provenir d’une réutilisation d’œuvre. Ni la composition musicale ni un crédit partagé ne prouvent qu’un autre interprète est sous le masque. De plus, Qobuz et les notices automatiques YouTube peuvent recevoir le même flux : leur accord n’équivaut pas à deux témoignages indépendants.
+
+
+Une piste documentaire distincte des classements
+
+Une chronique © TiVo diffusée sur la page Qobuz d’Essonne History X présente « Michael Sarpedon alias Ziak ». Cette formulation constitue une affirmation publique précise à vérifier. Elle relève d’un texte éditorial, distinct des champs de crédits piste par piste. La page ne fournit pas de référence justificative permettant d’établir ici cette équivalence. Les recherches par cette expression et par son lien éventuel à Mikeysem n’ont pas apporté de confirmation indépendante exploitable dans notre recherche du 23 novembre 2026.
+
+Nous enregistrons donc l’origine, l’URL et le statut de cette assertion, sans la transformer en identité établie. Le lien éventuel avec les pseudonymes testés requiert une corroboration documentaire indépendante. Les différentes pages nationales de Qobuz reprennent la même chronique ; elles ne constituent pas des corroborations indépendantes. Les pages ont été consultées dans l’outil web ; leur archivage direct a renvoyé HTTP 403 et cette limite est conservée. La notice BnF et l’entretien Clique X documentés antérieurement ne fournissent pas, dans les vues examinées, le lien recherché avec les deux candidats artistiques.
+
+
+Discussion
+
+L’enquête fait apparaître trois niveaux d’indices. Les classements révèlent des voisinages dépendants de la représentation. Les formulations rares produisent des témoins textuels et une antériorité à examiner. Les crédits et la chronique publique apportent des affirmations de nature documentaire, dont la provenance peut être évaluée. Leur intérêt réside dans ce qu’ils permettent de tester séparément : continuité d’écriture, emprunt, contribution locale ou simple reprise de métadonnées.
+
+La comparaison reste exposée au changement de genre, aux erreurs d’année, aux corpus inégaux et aux transcriptions de Mikeysem. Le dictionnaire ignore une partie de l’argot et des emprunts ; ses finales lexicales ne reproduisent pas nécessairement les rimes interprétées. Les squelettes ignorent les dépendances syntaxiques. Les montages artificiels ne valident pas une coécriture naturelle. Enfin, plusieurs analyses ont été motivées après observation du cas : leurs valeurs p restent exploratoires, même lorsqu’une correction de multiplicité a été appliquée.
+
+
+Conclusion
+
+Les théories sur Ziak peuvent être confrontées à des conséquences observables : stabilité entre albums pour un ancien pseudonyme, concentration de passages pour une contribution, et provenance vérifiable pour une identité publique. Le dossier fournit ces épreuves et leurs témoins plutôt qu’une équivalence déduite d’un seul score. Les nouveaux voisins, les formulations partagées et la chronique TiVo constituent des pistes distinctes ; aucun ne bénéficie artificiellement de la force des autres. Une continuité artistique ou une attribution de paroles précisément documentée permettrait ensuite de tester la convergence entre le texte et l’archive.
+
+
+Disponibilité et transparence
+
+Le notebook Enquete_Ziak.ipynb contient le traitement et les analyses ; les CSV, figures et empreintes en documentent l’exécution. Les paroles intégrales restent dans les archives locales du projet et ne sont pas reproduites dans le manuscrit. Le document a été préparé avec une assistance d’IA pour le code et la rédaction ; les calculs, versions et limites sont explicités.
+
+
+Références
+
+Eder M. (2016). Rolling stylometry. Digital Scholarship in the Humanities, 31(3), 457–469.
+
+Hirjee H. (2010). Rhyme, Rhythm, and Rhubarb: Using Probabilistic Methods to Analyze Hip Hop, Poetry, and Misheard Lyrics. Mémoire, University of Waterloo.
+
+Longjohn R., Nelson K. et Smyth P. (2026). Score-based likelihood ratios for authorship verification with authorship embeddings. JRSS Series A, qnag115.
+
+New B., Pallier C., Ferrand L. et Matos R. (2001). Une base de données lexicales du français contemporain sur internet LEXIQUE. L’Année psychologique, 101, 447–462. Ressource utilisée : Lexique 3.83.
+
+Tyo J., Dhingra B. et Lipton Z. C. (2023). Valla: Standardizing and Benchmarking Authorship Attribution and Verification Through Empirical Evaluation and Comparative Analysis. IJCNLP-AACL, 649–660.
+
+Yılmaz T. et Scheffler T. (2023 ; publication en ligne 2022). Song authorship attribution: a lyrics and rhyme based approach. International Journal of Digital Humanities, 5, 29–44.
+
+Zhang J. (2026). Sequential stylometry: a Bayesian stylometry framework for mixed authorship texts. Thèse, University of Edinburgh, 20 juillet.
+
+regicid. LRFAF et genius_french_rap_corpus. Sources du corpus local ; versions et empreintes conservées dans le dossier de résultats.
+
+Qobuz / TiVo. Essonne History X. Crédits de piste et chronique, deux champs de provenance distincte ; consultation du 23 novembre 2026.
+
+Qobuz. Manuel de vengeance. Crédits publics de distribution, consultation du 23 novembre 2026.
+
+Qobuz. Maudit Land. Crédits publics indexés, vérification du 23 novembre 2026.
+
+Universal Music Group / Ziak. Bad Bad. Notice automatique de distribution YouTube, vérification du 23 novembre 2026.
+
+Bibliothèque nationale de France. Ziak, notice d’autorité. Vérification antérieure du 18 novembre 2026 reprise comme telle.
+
+CANAL+. Clique X, entretien de Ziak, 2 juin 2023. Page publique vérifiée antérieurement le 18 novembre 2026.

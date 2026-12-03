@@ -1,0 +1,19 @@
+{
+  "partition_artist_unique": true,
+  "textes_non_communs_entre_artistes": true,
+  "references_anterieures_2020": true,
+  "volumes_reels_coherents": true,
+  "aucun_document_sous_volume": true,
+  "blocs_sans_chanson_commune": true,
+  "periodes_albums_titres_separes": true,
+  "paires_sans_fuite_caracteres_cosine_delta": true,
+  "acceptation_trois_blocs_caracteres_cosine_delta": true,
+  "memes_cas_caracteres_cosine_delta": true,
+  "paires_sans_fuite_LUAR": true,
+  "acceptation_trois_blocs_LUAR": true,
+  "memes_cas_LUAR": true,
+  "paires_sans_fuite_CISR": true,
+  "acceptation_trois_blocs_CISR": true,
+  "memes_cas_CISR": true,
+  "sans_troncature_neurale": true
+}

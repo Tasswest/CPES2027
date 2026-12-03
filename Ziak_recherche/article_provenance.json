@@ -1,0 +1,46 @@
+{
+  "figures_sha256": {
+    "candidats.png": "77e6cfad43484615d119003f870613dae84442db1686cf60267d448778a80fc1",
+    "validation.png": "cb2ce9df827600aa1ada51817b1157421cd4394d2a21dc914e4b53522ba860d3"
+  },
+  "donnees_sha256": {
+    "alertes_binaires_Ziak.csv": "f6c496d7f59db374769380f8ead7968014c81803b1cf33e14566c0b54b63d0d0",
+    "sources_publiques.csv": "10d09a7b43cb6576937a265d1239fffd676bce14f78729854a583ffb38b74d7e",
+    "controles_formulations.csv": "1f836325f89a2117888e0166ed4acc2c1afac6e723cf4efabd45000ff5d42805",
+    "nettoyage_notices_genius.csv": "8ad54e91cb5b22d1c689baa76a8958f473eec471dcbdcb096c684805163be2b0",
+    "couverture_rimes.csv": "0730c3d2ff3f26df55602ff143a663b46a52bd356301cef9edda82b9a37615b7",
+    "sensibilite_adlibs.csv": "03cfd1ad32559298aa80be1f5922391d579ee3da53107f51c1a22bbb08c50d6c",
+    "precedent_mesures.csv": "514db12834e8a25c4396424e426d9e64784bbb0c8a12ffa086b36c52814c3ff4",
+    "audit_lignes.csv": "cc3c97183ac53b887764edb7b6f3540a872eecaa9273bde1f30dfc39d88e43ee",
+    "confirmation_candidats.csv": "a6f3a57ca5bf05e006d88fcc1ffa1077882b46355a879988941ec2386f7d1026",
+    "precedent_validation_web7.csv": "811322e90301a584bd1c7103957d6d8ec353c8dff5e2c99b4d9b3cb7c4efec61",
+    "controles_rangs.csv": "eadd81546a7db7974d4ad39be5fe04d5dd3e75942a84e6e68316ba28c6f6d245",
+    "audit_temoins.csv": "a8ced748f5e83d9deb079201f3931815538dcb256df3b06f918e77af716d4107",
+    "alias_connus.csv": "b095b9c1fde4ba4e9878db80603944a0346b927ea6307e32d3e9ec6dfbfdcc1e",
+    "precedent_alias_synthese_verification_paires.csv": "1d4b1bd2716d63ca8331cc281095ac989a6a01ec8e8f402d5ac0ce41f1e33b1d",
+    "validation_sequences.csv": "53905905de183d69afb06f23f1d73f1a47c11fe56785157d26f736b1596341da",
+    "separations_temporelles.csv": "452288a4e2d8b7de1dce0e6b47a79bd24615fed73c4becb964226ef8ec4c3be3",
+    "changements_albums.csv": "64e507ffa34a544e571e466ff6bdc9e782de4466619ab4aa261026812149ec48",
+    "segments_ziak.csv": "9c676ec7f7df1a987a4dd2834a38a555847e714ef3622a35a8895e8c5f3bae9b",
+    "annotation_web7_2025.csv": "e77c48fecb2a9dcc288b205fb8e7a156ab27ff57a69e5f2bd7bb159c25921004",
+    "validation_methodes.csv": "b94591513607f5a56de814ffa168e9a8c6c394dffd2d1046e4e4247044add068",
+    "formulations_rares.csv": "89b5c3b48ca1ee7673627b97627818264eb57d4d3004bb12f264676376e47e8f",
+    "synthese_formulations.csv": "187d6f8509905751632623f511938b3eafe434a7d1d905c7ea4f212d1b2bcb86",
+    "corpus.csv": "d049ee3176c10af85991afacf2f9532d65b213d594b1fedcd3626f998a658cb9",
+    "doublons_inter_artistes.csv": "33484379eb61d17c9d40895db4d8f50c95f2ce735771020e5149efae352905c6",
+    "classements_ziak.csv": "0a4fac0ae96cbf2108d408d048763ec6ca20986d925992f90d66fd7e3193771b",
+    "precedent_alias_synthese_validation.csv": "8f980576ba0dda6e03743161fed7c67fb4c555db60439bcc9c2ef17b768a28cd",
+    "precedent_validation_Mikeysem.csv": "de61cc94eb8dfc0c1e2957b928ad77c74e6b56cb3f4ea5af3cb9f7c20daf3a54",
+    "constructions_theme_comparable.csv": "6dfeab69e5e08131f8f079360eca938c6b0db21bfeb931eebf188005b53abfdf"
+  },
+  "docx_sha256": "982906ea05da8bccb05b9e6b8b4453db7480e7b23419b234fc497daa939ec425",
+  "date": "2026-11-23",
+  "statut": "manuscrit exploratoire pour lecture scientifique",
+  "pdf_sha256": "f1786bce31f2ecbaaed30d5b421eb6c33e8da5334f687d5a8b2e413c5b2f5065",
+  "controle_visuel": {
+    "pages": 9,
+    "toutes_pages_inspectees": true,
+    "rendu": "LibreOffice via runtime documentaire Codex",
+    "dossier": "verification/enquete_ziak_livraison"
+  }
+}

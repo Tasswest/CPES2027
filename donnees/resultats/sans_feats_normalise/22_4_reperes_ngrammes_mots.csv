@@ -1,0 +1,9 @@
+corpus,features,traits,rang_median_teste,rang_median_voisins,voisins_plus_proches,n_voisins,part_hasard_aussi_proche
+Mikeysem,char,4-grammes de caractères,60.0,10.0,5,6,0.21666666666666667
+Mikeysem,mfw,mots fréquents,165.0,11.0,6,6,0.48333333333333334
+Mikeysem,w2,bigrammes de mots,289.0,31.5,6,6,0.85
+Mikeysem,w3,trigrammes de mots,293.5,26.5,6,6,0.9
+web7,char,4-grammes de caractères,140.0,5.0,5,5,0.5333333333333333
+web7,mfw,mots fréquents,172.0,5.0,5,5,0.6666666666666666
+web7,w2,bigrammes de mots,122.5,17.0,5,5,0.5166666666666667
+web7,w3,trigrammes de mots,81.5,85.0,2,5,0.25

@@ -1,0 +1,9 @@
+variante,scenario,n_credites,n_population,n_web7,mots_credites,distance,mediane_hasard,p_valeur,reference_lrfa,limite
+sans featurings ni ad-libs,M0 : passages invités retirés,8,23,77,2538,0.9051883312525096,0.9476628607177391,0.051789642071585686,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings ni ad-libs,M1 : seul Zulu retiré du groupe testé,7,23,77,2422,0.922342321324298,0.9500142097447174,0.15516896620675866,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings ni ad-libs,M2 : population Ziak strictement sans invités,7,18,77,2422,0.922342321324298,0.9539265964784409,0.10117976404719056,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings ni ad-libs,M3 : profil web7 strictement sans invités,7,18,68,2422,0.9358945619834769,0.9654056491765229,0.13017396520695862,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings,M0 : passages invités retirés,8,23,77,2682,0.8964459497886222,0.946951707542371,0.032993401319736056,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings,M1 : seul Zulu retiré du groupe testé,7,23,77,2566,0.9127148600526699,0.9498232923882151,0.10097980403919216,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings,M2 : population Ziak strictement sans invités,7,18,77,2566,0.9127148600526699,0.9520681546436974,0.07098580283943211,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe
+sans featurings,M3 : profil web7 strictement sans invités,7,18,68,2566,0.9270811793067124,0.9634890632827239,0.08898220355928814,sans_feats,M0 vers M1 change aussi le nombre de titres ; volume non fixe

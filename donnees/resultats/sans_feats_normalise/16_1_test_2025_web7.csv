@@ -1,0 +1,11 @@
+variante,test,n_titres,distance,distance_mediane_hasard,p_valeur,mots_credites,n_non_credites,mots_non_credites,distance_non_credites,n_titres_2025,n_titres_web7,mots_web7,pct_passages_non_principaux_ziak,pct_passages_non_principaux_web7,taux_detection_p05,rang_median,top20
+sans featurings ni ad-libs,2025 : titres crédités à web7,7.0,0.9496042422797993,0.9811043464361641,0.12117576484703059,2416.0,11.0,5272.0,0.9925648910094881,18.0,68.0,32917.0,0.10280133641737342,0.0,,,
+sans featurings ni ad-libs,contrôle : 100 % web7,7.0,,,0.0,,,,,,,,,,1.0,,
+sans featurings ni ad-libs,contrôle : 50 % web7,7.0,,,0.0,,,,,,,,,,0.95,,
+sans featurings ni ad-libs,toutes années : titres crédités,9.0,0.9861317168062571,,0.48317227590803064,,,,,,,,,,,,
+sans featurings ni ad-libs,classement général sans invités,,,,,,,,,,,,,,,126.5,0.0
+sans featurings,2025 : titres crédités à web7,7.0,0.9389528039540297,0.9799430618811817,0.0691861627674465,2560.0,11.0,5699.0,0.9959068863482788,18.0,68.0,33799.0,0.10280133641737342,0.0,,,
+sans featurings,contrôle : 100 % web7,7.0,,,0.0,,,,,,,,,,1.0,,
+sans featurings,contrôle : 50 % web7,7.0,,,0.0,,,,,,,,,,0.93,,
+sans featurings,toutes années : titres crédités,9.0,0.9807387425170849,,0.3975341552815728,,,,,,,,,,,,
+sans featurings,classement général sans invités,,,,,,,,,,,,,,,115.0,0.0

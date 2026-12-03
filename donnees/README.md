@@ -1,175 +1,112 @@
-# donnees/ — ce que contient chaque élément
+# Données et protocole de référence
 
-Tout ce que lit ou écrit `ziak_stylometrie.ipynb` est rangé ici. Les numéros de section
-(§) renvoient au notebook. Les numéros en tête des fichiers de résultats sont ceux des
-étapes qui les produisent.
+Pour rechercher un ancien pseudonyme, les sorties récentes sont dans
+`resultats/validation_alias/` : elles repartent des archives, retirent les notices
+Genius et neutralisent les noms propres des artistes, puis vérifient périodes et
+albums. Voir `../VALIDATION_ALIAS.md` et `../RESULTATS_VALIDATION_ALIAS.md`.
+Le CSV et les matrices historiques décrits ci-dessous n'intègrent pas ces
+corrections supplémentaires ; leurs statuts ne remplacent pas la revérification.
 
-Légende : **régénérable** = le notebook le reconstruit ; **à conserver** = rien ne le
-reconstruit à l'identique ; *non versionné* = exclu de git par `.gitignore` (trop volumineux
-ou régénérable).
+La référence de l'étude est **`sans_feats_normalise`** : les morceaux avec invités
+identifiés et les titres au statut non vérifié sont exclus. `sans_feats` applique
+exactement la même sélection sans normaliser les conventions d'écriture. C'est
+une analyse de sensibilité. Aucun résultat des variantes historiques ne sert à
+la rédaction actuelle.
 
-## Les corpus
+## Sources à conserver
 
-| Fichier | Utilité | Produit par | Statut |
-|---|---|---|---|
-| `RapFr.csv` | Corpus LRFAF publié : 37 307 chansons de rap français, 596 artistes. Paroles, année, URL Genius et variables lexicométriques. Base de toute l'étude. | téléchargé depuis Hugging Face (§ 3.1) ; `corpus.csv` est accepté sous l'autre nom | régénérable, *non versionné* |
-| `corpus_sans_invites.csv` | Variante « option 2 » : les strophes chantées par des invités sont retirées, le reste du titre est gardé. | étape 20 (§ 5.2) | régénérable, *non versionné* |
-| `corpus_sans_feats.csv` | Variante « option 1 » : tout titre comportant un invité est écarté. | étape 20 (§ 5.2) | régénérable, *non versionné* |
-| `mikeysem_lrfaf.csv` | Les 7 titres de Mikeysem, absent de LRFAF, mis au même format que le corpus pour pouvoir le tester. | étape 08 (§ 3.4) | **à conserver** : calculé avec des lexiques qui ne sont plus disponibles ; l'étape 08 ne l'écrase jamais |
+- `RapFr.csv` : source LRFAF locale, inchangée et non versionnée.
+- `genius/` : archives locales Genius ; aucune collecte automatique au lancement.
+- `transcriptions_mikeysem/` : transcriptions conservées telles qu'écrites.
+- `mikeysem_lrfaf.csv` : ancien fichier lexicométrique, conservé pour traçabilité ;
+  les tests actuels utilisent `charge_mikeysem()` et non ce fichier comme corpus.
+- `resultats/15_3_credits_auteurs_ziak.csv` et `11_discographie_mikeysem.csv` : relevés
+  historiques de crédits et de discographie, non reconstruits automatiquement.
+  Les crédits Genius restent des métadonnées communautaires, non une mesure de
+  l'étendue d'une contribution à l'écriture.
 
-## `genius/` — collectes Genius brutes (*non versionné*)
+## Nettoyage
 
-Aucune collecte existante n'est refaite : les pages Genius peuvent disparaître, ces fichiers
-sont donc **à conserver**.
+`corpus_sans_feats.csv` est produit par l'étape 20 depuis les pages balisées
+archivées. Une page absente ou sans balises exploitables a le statut `inconnu`
+et est exclue du corpus strict. Ce statut ne signifie pas qu'un invité est présent.
+Les artistes solo n'ont aucun membre déduit de la fréquence d'une collaboration.
+Le registre explicite `ziak_integrite.GROUPES` autorise certains membres des groupes
+répertoriés ; les autres groupes n'ont aucune exception automatique. Ce registre
+éditorial est conservateur et doit être révisé explicitement si nécessaire.
 
-| Fichier | Utilité | Produit par |
-|---|---|---|
-| `mikeysem_raw.json` | Titres de Mikeysem, paroles avec balises de section. Source de `mikeysem_lrfaf.csv`. | § 3.3 |
-| `web7_raw.json` | Titres de web7 (ex-7 Jaws), suspecté d'écrire les textes de Ziak. Lu par les étapes 15, 16 et 22. | § 3.3 |
-| `ziak_raw.json` | Titres de Ziak avec balises : permet de retirer les couplets d'invités (étapes 16 et 18). | § 3.3 |
-| `corpus_balises.jsonl` | Les pages Genius du corpus re-téléchargées avec leurs balises de section (~6 h de collecte). Indispensable pour reconstruire les deux corpus sans featurings. | étape 19 (§ 5.1) |
-| `corpus_balises_echecs.jsonl` | Pages disparues de Genius (404) pendant cette collecte. Elle s'en sert pour ne pas les redemander. | étape 19 (§ 5.1) |
+Les tags, samples et indications de voix non attribuées sont distingués des
+interprètes invités. Leurs passages sont retirés ; une balise `[Intro : tag]`
+ne suffit pas à exclure un morceau comme featuring. Le relevé complet des
+inclusions et exclusions est `resultats/20_5_decisions_par_titre.csv`.
 
-## `cache/` — comptes par chanson (régénérable, *non versionné*)
+Les doublons sont identifiés sur les paroles nettoyées **complètes**. Un texte
+identique attribué à plusieurs artistes est exclu des deux côtés. Plusieurs
+versions au texte différent restent distinctes ; leurs ressemblances partielles
+restent une limite et ne sont pas effacées par une clé de préfixe arbitraire.
+Les exclusions sont enregistrées dans chaque dossier de résultats (`01_doublons_*`).
 
-Un sous-dossier par corpus : `brut/` (corpus publié), `sans_invites/`, `sans_feats/`. Ces
-fichiers évitent de recompter les traits à chaque analyse : un document d'artiste de
-n'importe quelle taille se recompose par simple addition. Pour les reconstruire, il suffit
-de les supprimer.
+Les colonnes `origine_*` conservent les mesures initiales. `n_words`,
+`n_unique_words`, `means_word_length`, `n_je` sont recalculés depuis les nouvelles
+paroles ; `n_lines` conserve la définition approximative documentée dans le
+notebook. Les autres variables dérivées non reproductibles sont manquantes.
+Les comptes d'attribution sont toujours calculés depuis les nouvelles paroles.
+La normalisation de la référence est appliquée au chargement, pour tous les artistes.
 
-| Fichier | Utilité |
-|---|---|
-| `meta.parquet` | Une ligne par chanson retenue : artiste, titre, année, nombre de mots. Donne l'ordre des lignes de toutes les matrices. |
-| `counts_mfw.npz` | Comptes des 500 mots les plus fréquents (Delta de Burrows, Cosine Delta). |
-| `counts_char.npz` | Comptes des 3 000 4-grammes de caractères les plus fréquents. |
-| `counts_word_ext.npz` | Vocabulaire élargi (6 000 mots), pour les marqueurs lexicaux de l'étape 06. |
-| `vocab.npz` | Les trois vocabulaires correspondants. |
-| `counts_char_sans_parentheses.npz`, `n_tokens_sans_parentheses.npy` | Mêmes comptes, ad-libs entre parenthèses retirés (étape 15). |
-| `counts_w2.npz`, `counts_w3.npz`, `vocab_w2.npy`, `vocab_w3.npy` | Comptes des 1 000 bigrammes et trigrammes de mots les plus fréquents (étape 22, corpus publié seulement). |
+## Résultats actuels
 
-## `resultats/` — tables produites par les étapes
+Les fichiers actifs sont dans `resultats/sans_feats_normalise/` et
+`resultats/sans_feats/`. Les figures suivent le même découpage dans `figures/`.
 
-Les fichiers à la racine concernent le corpus publié. `sans_invites/` et `sans_feats/`
-contiennent les mêmes tables (étapes 02 à 16), recalculées sur chaque variante (§ 5.3).
-L'article relit ses chiffres dans ces fichiers.
+- `01_volumes_tirages.csv` : cibles et volumes réellement tirés. Les chansons sont
+  conservées entières : 12 000 tokens est un **minimum visé**, pas un volume exact.
+- `03_1` à `03_3` : validation d'attribution et calibration du verdict.
+- `03_4` à `03_6` : erreurs de présence/absence sur des artistes tenus à part et
+  partition déterministe des artistes entre calibration et évaluation.
+- `04_*` : application à Ziak ; le consensus utilise les rangs complets et les
+  quatre combinaisons de traits et de distance.
+- `05_*`, `06_*` : robustesse et description.
+- `10_*` : Mikeysem, avec mauvaises attributions retirées et transcriptions ajoutées.
+- `13_*`, `14_*` : contrôles de recouvrement et de séparation temporelle.
+- `15_*`, `16_*` : comparaison web7 et proximité collective des titres crédités.
+- `16_4_sensibilite_facteurs.csv` : groupe testé, population Ziak et profil web7
+  changent successivement, avec référentiel LRFAF et normalisation fixes.
+  Le retrait de Zulu change aussi le nombre de titres ; les volumes sont exportés.
+- `22_*` : familles de n-grammes, puissance et repères de rang sur les petits corpus.
 
-**Description du corpus (§ 3.2)**
-- `annual_summary_quantitative_variables.csv` : moyenne, médiane et écart-type par année
-  des variables quantitatives de LRFAF.
+Les distributions H1 comprennent les succès **et** les échecs. Le verdict utilise
+la moyenne des répétitions par artiste, avec une moyenne et un écart-type issus
+de la même distribution. Son évaluation est distincte du taux de bon classement.
+Les quatre méthodes sont corrélées et les tirages ne sont pas de nouveaux artistes
+indépendants. Les p-valeurs web7 sont exploratoires et ne prouvent pas une identité
+ou une co-écriture. Une absence de signal significatif ne prouve pas une absence
+de contribution.
 
-**Étape 02 — le biais de taille**
-- `02_1_classement_naif_vs_controle.csv` : rang de chaque artiste, en comparaison naïve
-  puis à taille contrôlée.
-- `02_2_rangs_par_variante.csv` : rangs bruts de chaque tirage (*non versionné*).
-- `02_3_puissance_par_variante.csv` : taux de bonnes attributions de chaque approche.
-- `02_4_synthese_diagnostic.csv` : chiffres clés du diagnostic.
+## Reconstruction et provenance
 
-**Étape 03 — validation du protocole**
-- `03_1_validation_brute.csv` : chaque essai de validation, où un artiste connu doit
-  retrouver son « jumeau ».
-- `03_2_puissance_methode.csv` : puissance de chaque combinaison de traits et de distance.
-- `03_3_seuils_decision.csv` : séparations attendues quand l'auteur est présent (H1) ou
-  absent (H0). Ce sont les seuils du verdict.
+Exécuter `ziak_stylometrie.ipynb` de haut en bas ou `python3 executer_etude.py` pour
+les calculs scientifiques. `generer_article.py` rend ensuite les deux documents
+à partir des résultats courants et vérifie leur provenance avant génération.
+Le notebook réunit toujours les définitions scientifiques ; `ziak_integrite.py`
+centralise le registre et les empreintes.
 
-**Étape 04 — le cas Ziak**
-- `04_1_classements_bruts_ziak.csv` : classements complets de chaque tirage (*non versionné*).
-- `04_2_separation_ziak.csv` : premier candidat et sa séparation, par tirage.
-- `04_3_controle_positif_ziak.csv` : une moitié de Ziak retrouve-t-elle l'autre ?
-- `04_4_stabilite_top5.csv` : fréquence de chaque artiste dans le top 5.
-- `04_5_consensus_candidats.csv` : candidats classés tous critères confondus.
-- `04_6_verdict_hypotheses.csv` : le verdict H0/H1 pour chaque méthode.
+Chaque étape et chaque cache ont un fichier `.provenance.json` contenant les
+empreintes SHA-256 des entrées, du code et la variante. Un fichier présent ne
+suffit pas à réutiliser un résultat. `RECALCULER = True` force également la
+reconstruction des caches de la séance, y compris les matrices auxiliaires.
+Les matrices sont exclues de Git et peuvent être reconstruites.
 
-**Étape 05 — robustesse**
-- `05_1_puissance_par_generation.csv` : puissance selon la génération des artistes.
-- `05_2_sensibilite_seuil.csv` : stabilité du verdict selon la taille des candidats.
-- `05_3_test_imposteurs.csv` : score des principaux candidats au test des imposteurs.
-- `05_4_imposteurs_reference.csv` : scores obtenus par de vrais jumeaux, pour étalonner.
+Les versions précédentes du notebook, des résultats, des figures et des articles
+sont conservées dans `sauvegardes/avant_corrections_2026-11-18/`. Les anciens
+répertoires `mixte`, `mixte_normalise`, `sans_invites` et les sorties à la racine
+ne constituent pas la référence actuelle ; leurs analyses sont archivées.
+Le Word peut diverger du PDF après une retouche manuelle : la génération suivante
+réécrit les deux depuis le texte commun.
 
-**Étape 06 — portrait de Ziak**
-- `06_1_excentricite.csv` : distance de chaque artiste à tous les autres. Ziak est-il atypique ?
-- `06_2_marqueurs_lexicaux.csv` : mots sur- et sous-employés par Ziak.
-- `06_3_stabilite_temporelle.csv` : évolution du style de Ziak entre 2020-2021 et 2022-2024.
-- `06_4_voisinage_ziak.csv` : ses voisins stylistiques (*non versionné*).
-- `06_5_controle_elision.csv` : vérifie que les élisions (« j' », « t' ») ne sont pas un
-  artefact de transcription.
-
-**Étapes 08 et 09 — Mikeysem au format LRFAF**
-- `08_mikeysem_collecte.csv` : métadonnées Genius des titres de Mikeysem.
-- `08_mikeysem_estimations.csv` : variables lexicométriques estimées (lexiques reconstitués).
-- `09_1_controle_arithmetique.csv` : relations internes de LRFAF, que le pipeline
-  reconstitué reproduit.
-- `09_3_controle_interne.csv` : écarts entre le pipeline reconstitué et LRFAF (*non versionné*).
-  `09_2_controle_archive.csv` n'est plus produit : l'archive source renvoie une erreur 404.
-
-**Étape 10 — Ziak et Mikeysem**
-- `10_1_validation_petite_taille.csv` : puissance de la méthode à la taille de Mikeysem
-  (3 745 mots).
-- `10_2_rang_mikeysem.csv` : rang de Mikeysem vu depuis Ziak, par tirage.
-- `10_3_seuils_petite_taille.csv` : seuils H1/H0 recalculés à cette taille (*non versionné*).
-- `10_4_imposteurs.csv` : test des imposteurs, Mikeysem contre de vrais jumeaux.
-- `10_5_rangs_compares.csv` : rang de Mikeysem comparé à celui des autres candidats.
-- `11_discographie_mikeysem.csv` : discographie de Mikeysem (21 titres), relevée sur
-  Genius. Aucune étape ne la régénère : **à conserver**.
-
-**Étapes 13 et 14 — liens d'auteur réels, servant de repères**
-- `13_1_alias_reels_bruts.csv`, `13_2_alias_reels_synthese.csv` : un rappeur solo
-  retrouve-t-il son groupe ?
-- `13_3_effet_dilution.csv` : comment la détection baisse avec le nombre de rappeurs du groupe.
-- `14_1_alias_temporel_bruts.csv`, `14_2_alias_temporel_synthese.csv` : un artiste qui
-  change de nom reste-t-il détectable ?
-
-**Étapes 15 et 16 — web7**
-- `15_1_web7_bruts.csv`, `15_2_web7_synthese.csv` : rang de web7 vu depuis Ziak (textes
-  complets, sans ad-libs, période contemporaine), et le test inverse.
-- `15_3_credits_auteurs_ziak.csv` : auteurs crédités par Genius pour chaque titre de Ziak.
-  Lu par l'étape 16 et par l'article ; aucune étape ne le régénère : **à conserver**.
-- `16_1_test_2025_web7.csv` : les titres de 2025 crédités à web7 ressemblent-ils davantage
-  à web7 ? (test de permutation)
-- `16_2_permutation_2025.csv` : distribution de la distance sous le hasard.
-- `16_3_controles_puissance.csv` : ce que le test aurait détecté (100 % web7, moitié-moitié).
-
-**Étape 18 — les featurings**
-- `18_1_requetes_bruts.csv`, `18_2_requetes_synthese.csv` : verdict avec la requête Ziak
-  reconstruite depuis Genius, invités retirés ou non.
-- `18_3_rangs_par_requete.csv` : rangs des principaux candidats, selon la requête.
-- `18_4_effet_collaborateurs.csv` : les artistes invités par Ziak sont-ils avantagés ?
-- `18_5_couplets_de_ziak.csv` : effet du retrait des couplets de Ziak chez les candidats.
-- `18_6_simulation_contamination.csv` : à partir de quelle part de texte étranger la
-  méthode échoue.
-
-**Étape 20 — nettoyage des featurings**
-- `20_1_nettoyage_resume.csv` : bilan global (titres re-collectés, mots retirés, seuils).
-- `20_2_membres_detectes.csv` : intervenants reconnus comme membres d'un groupe, donc gardés.
-- `20_3_nettoyage_par_artiste.csv` : mots gardés et retirés par artiste (option 2).
-- `20_4_option1_par_artiste.csv` : titres écartés par artiste, et artistes qui sortent du
-  test (option 1).
-
-**Étape 22 — n-grammes de mots, sur les petits corpus**
-- `22_1_ngrammes_mots_synthese.csv` : pour Mikeysem et web7, puissance et rang avec les
-  quatre familles de traits (mots fréquents, 4-grammes de caractères, bigrammes et
-  trigrammes de mots).
-- `22_2_puissance_ngrammes_mots.csv` : chaque essai de validation (rang du jumeau).
-- `22_3_rangs_ngrammes_mots.csv` : rang de Mikeysem et de web7, par tirage.
-
-## `figures/` — graphiques (régénérables, étape 07 et étape 21)
-
-Même découpage que `resultats/` : racine pour le corpus publié, puis `sans_invites/` et
-`sans_feats/`. Le préfixe de chaque figure est celui de l'étape dont elle illustre les
-résultats.
-
-| Figure | Ce qu'elle montre |
-|---|---|
-| `02_1_biais_de_taille.png` | L'approche naïve classe les artistes selon leur volume de texte (dans l'article). |
-| `03_1_validation.png` | Puissance du protocole sur vérité-terrain. |
-| `04_1_verdict_H0_H1.png` | La séparation de Ziak face aux repères H0 et H1 (dans l'article). |
-| `05_1_candidats_imposteurs.png` | Test des imposteurs sur les principaux candidats. |
-| `06_1_profil_ziak.png` | Marqueurs lexicaux et excentricité de Ziak. |
-| `10_1_test_mikeysem.png` | Le test Ziak / Mikeysem. |
-| `13_1_alias_reels.png` | Repères : rappeurs solo et leur groupe. |
-| `14_1_alias_temporel.png` | Repères : changements d'identité (dans l'article). |
-| `16_1_web7.png` | Le test web7 (dans l'article). |
-| `18_1_featurings.png` | Effet des featurings (corpus publié seulement). |
-| `21_1_pipeline.png` | Schéma de la chaîne de traitement (étape 21). |
-
-Dans `sans_feats/`, `16_1_web7.png` manque : sans ses titres avec invités, Rimkus n'a plus
-assez de texte pour cette figure.
+Dans `20_1_nettoyage_resume.csv`, le champ historique `titres_recollectes`
+compte les pages archivées exploitables pour la vérification (avec balises),
+et non toutes les lignes de l'archive JSONL. Les pages absentes ou sans balises sont regroupées sous le statut inconnu
+dans le corpus strict.
+Les autres voix explicitement signalées sur un couplet sont traitées comme des
+interprètes inconnus et excluent le morceau entier ; elles ne sont pas assimilées
+aux tags ou aux extraits parlés retirés séparément.

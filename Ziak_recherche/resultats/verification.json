@@ -1,0 +1,9 @@
+{
+  "pas_de_doublons_textuels": true,
+  "pas_de_doublons_familles": true,
+  "decouverte_confirmation_disjointes": true,
+  "controle_albums_familles_disjoints": true,
+  "pas_de_Ziak_dans_fond": true,
+  "pas_de_Ziak_dans_references": true,
+  "source_binaire_verifiee": true
+}

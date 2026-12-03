@@ -1,0 +1,124 @@
+artist,type,cut,tokens_avant,tokens_apres,albums_avant,albums_apres,retenu
+JuL,controle,2018,76396,4408,11,5,True
+Rohff,controle,2010,42362,20104,5,4,True
+La Fouine,controle,2013,27104,9020,5,4,True
+Guizmo,controle,2017,36906,28228,5,6,True
+Niro,controle,2017,22138,24910,8,6,True
+Vald,controle,2018,4913,13319,2,6,True
+Hayce Lemsi,controle,2017,5896,22595,3,5,True
+Swift Guad,controle,2014,25928,837,7,2,False
+Kekra,controle,2018,21936,22657,7,5,True
+Sadek,controle,2018,20227,18292,4,6,True
+Mac Tyer,controle,2014,27244,24338,5,5,True
+Kaaris,controle,2016,9343,18014,5,8,True
+Sinik,controle,2011,16264,19324,6,5,True
+Georgio,controle,2017,16694,30527,3,5,True
+Jarod,controle,2017,15875,5617,4,4,True
+Booba,controle,2012,15896,14631,6,7,True
+Lacrim,controle,2017,23015,22394,6,6,True
+PLK,controle,2019,12262,26651,2,5,True
+Alkpote,controle,2017,12731,17627,3,5,True
+Dinos,controle,2019,14860,16199,3,5,True
+Ninho,controle,2019,17700,21515,5,5,True
+Jorrdee,controle,2017,6210,3015,3,4,True
+Lucio Bukowski,controle,2017,0,0,0,0,False
+Naps,controle,2020,22002,8672,5,5,True
+Hamza,controle,2017,1603,25146,2,8,True
+Dosseh,controle,2016,7789,16946,6,6,True
+3010,controle,2019,12000,15953,5,10,True
+A2H,controle,2018,25506,17083,6,5,True
+Despo Rutti,controle,2016,14269,9216,3,6,True
+YL,controle,2020,12863,15375,6,4,True
+Alonzo,controle,2018,14237,6182,6,3,True
+Hooss,controle,2018,8176,6033,6,4,True
+Akhenaton,controle,2006,13103,10563,4,4,True
+Scylla,controle,2018,11636,11894,3,2,True
+Lefa,controle,2019,19967,17161,4,8,True
+Sofiane,controle,2016,4887,15434,4,4,True
+Youssoupha,controle,2014,12266,13158,6,5,True
+Seth Gueko,controle,2013,19087,18731,6,5,True
+RK,controle,2020,20310,13041,3,4,True
+Freeze Corleone,controle,2017,4832,17541,2,3,True
+​DA Uzi,controle,2020,11519,12976,4,3,True
+Kamikaz,controle,2017,8061,18957,1,3,True
+SCH,controle,2018,14353,21611,4,4,True
+Ol’ Kainry,controle,2011,13722,5796,6,7,True
+Lord Esperanza,controle,2018,5854,12520,1,3,True
+KIK,controle,2020,5591,9272,1,3,True
+Demi Portion,controle,2016,18406,14928,6,6,True
+Josman,controle,2019,16500,21325,4,5,True
+Oxmo Puccino,controle,2006,1786,10112,2,4,True
+Médine,controle,2017,17590,12518,7,3,True
+Zikxo,controle,2019,18925,25374,1,5,True
+404Billy,controle,2020,12141,13162,3,5,True
+Hatik,controle,2020,274,4608,1,4,False
+Aladin 135,controle,2016,636,14052,1,4,False
+Luv Resval,controle,2020,0,0,0,0,False
+GLK,controle,2020,12420,7935,3,5,True
+Leto,controle,2020,10182,13819,2,3,True
+Timal,controle,2020,6711,10960,3,4,True
+Maes,controle,2020,7461,8119,3,2,True
+Sopico,controle,2018,4167,6710,2,2,True
+OrelSan,controle,2017,12428,23163,2,3,True
+Retro X,controle,2020,17602,13991,3,4,True
+Jok’Air,controle,2020,12680,7144,6,3,True
+Nekfeu,controle,2016,7940,10259,1,3,True
+Keny Arkana,controle,2011,8346,13038,3,3,True
+Lartiste,controle,2017,18614,11269,5,4,True
+Elams,controle,2017,4330,8042,5,4,True
+Grems,controle,2017,14028,9792,7,7,True
+Kery James,controle,2012,14617,11445,5,4,True
+Zamdane,controle,2020,8815,8994,4,3,True
+Hornet La Frappe,controle,2019,13316,14748,3,4,True
+Davodka,controle,2019,16092,15754,4,2,True
+Furax Barbarossa,controle,2019,6842,15981,4,4,True
+Soprano,controle,2015,8526,9879,3,4,True
+D. Ace,controle,2019,7642,13774,2,5,True
+Niska,controle,2019,8184,14192,5,2,True
+Koba LaD,controle,2020,18923,5372,3,2,True
+Beeby,controle,2017,0,8031,0,4,False
+Mysa,controle,2009,11587,10820,2,1,True
+Rockin’ Squat,controle,2010,6905,3054,3,2,True
+Gradur,controle,2016,7451,7192,3,2,True
+Salif,controle,2009,15858,6291,3,1,True
+Mister You,controle,2016,5458,12306,6,5,True
+Krisy,controle,2017,0,4200,0,1,False
+TiTo Prince,controle,2016,3534,11275,1,3,True
+Black M,controle,2017,12194,10755,2,3,True
+Lonepsi,controle,2018,4319,10177,1,5,True
+MC Solaar,controle,2001,8633,7529,4,3,True
+Nessbeal,controle,2009,4343,9331,4,3,True
+Kofs,controle,2019,16083,13357,6,3,True
+Roshi,controle,2020,3273,16671,1,6,True
+Busta Flex,controle,2009,10869,5303,5,5,True
+Lacraps,controle,2017,6129,6344,2,3,True
+Damso,controle,2018,12840,7531,4,2,True
+Rim’K,controle,2016,9292,6924,4,6,True
+Lomepal,controle,2017,11093,12057,4,3,True
+Sneazzy,controle,2018,4220,14068,2,2,True
+L’Algérino,controle,2015,14894,8552,6,4,True
+Sam’s,controle,2016,2794,6217,3,4,True
+Hugo TSR,controle,2016,13824,14611,3,3,True
+Vin’s,controle,2020,4095,6409,1,5,True
+Dooz Kawa,controle,2014,10764,12361,3,4,True
+Grand Corps Malade,controle,2012,15904,9390,3,4,True
+Kalash Criminel,controle,2019,5617,6673,2,2,True
+VII,controle,2016,0,0,0,0,False
+Franglish,controle,2020,5732,11242,2,5,True
+Zkr,controle,2020,5158,24806,1,3,True
+Moha La Squale,controle,2018,0,19842,0,3,False
+Deen Burbigo,controle,2017,6365,11225,2,4,True
+Youri,controle,2019,7582,10220,3,3,True
+Dabs,controle,2020,8135,10913,5,4,True
+Youv Dee,controle,2020,11130,14517,3,3,True
+Maska,controle,2018,9617,9935,3,3,True
+Fababy,controle,2015,5094,6112,2,3,True
+Caballero,controle,2014,0,7385,0,2,False
+Diam’s,controle,2004,10609,9499,2,2,True
+Naza,controle,2019,12831,6622,4,2,True
+Hyacinthe,controle,2020,7396,7594,3,3,True
+Dadju,controle,2019,10493,8464,1,2,True
+Hippocampe Fou,controle,2016,4934,7368,3,2,True
+Ateyaba,alias_documente,2018,10171,5680,4,4,True
+Gims,alias_documente,2019,8365,5405,4,1,True
+Disiz,changement_genre_documente,2010,18961,3157,5,1,True

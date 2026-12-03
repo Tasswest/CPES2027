@@ -1,9 +1,10 @@
 # Corpus trop volumineux pour GitHub (> 100 Mo par fichier) : le notebook
-# télécharge LRFAF s'il manque, et reconstruit les deux corpus sans featurings.
+# télécharge LRFAF s'il manque, et reconstruit les trois corpus sans featurings.
 donnees/corpus.csv
 donnees/RapFr.csv
 donnees/corpus_sans_invites.csv
 donnees/corpus_sans_feats.csv
+donnees/corpus_mixte.csv
 
 # Comptes par chanson, régénérables (§ 3.1 et 5.3 du notebook)
 donnees/cache/
@@ -22,9 +23,17 @@ donnees/resultats/10_3_seuils_petite_taille.csv
 
 # Environnement Python et Jupyter
 .venv/
+.venv-comparaison/
 __pycache__/
 .ipynb_checkpoints/
 
 # macOS, et fichiers de verrouillage Word créés tant que le document est ouvert
 .DS_Store
 ~$*
+
+# Sauvegardes locales avant reconstruction et rendus de contrôle
+sauvegardes/
+verification/
+
+# Étude hétéronymes : corpus nettoyé (paroles intégrales) reconstruit localement
+Heteronymes/cache/

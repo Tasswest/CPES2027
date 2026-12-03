@@ -1,0 +1,9 @@
+features,metric,condition,taux_bonne_decision,n_artistes
+char,burrows_delta,H0_jumeau_absent,0.9411764705882353,34
+char,burrows_delta,H1_jumeau_present,0.7647058823529411,34
+char,cosine_delta,H0_jumeau_absent,0.9705882352941176,34
+char,cosine_delta,H1_jumeau_present,0.7941176470588235,34
+mfw,burrows_delta,H0_jumeau_absent,0.9705882352941176,34
+mfw,burrows_delta,H1_jumeau_present,0.8823529411764706,34
+mfw,cosine_delta,H0_jumeau_absent,0.9117647058823529,34
+mfw,cosine_delta,H1_jumeau_present,0.7941176470588235,34
