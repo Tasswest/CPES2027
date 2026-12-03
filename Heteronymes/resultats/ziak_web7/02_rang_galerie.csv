@@ -1,0 +1,5 @@
+mesure,effet_web7,rang_web7,n_candidats,premier,effet_premier,effet_web7_recent,cinq_premiers
+cosine_delta_car3,0.59734413473478,101,245,Canardo,0.11747450880887045,0.4872383043061942,Canardo | H Magnum | Zek | Sultan | Abou Debeing
+burrows_delta_mots,0.7581057126559901,147,245,Taïpan,0.07602306481779764,0.47144405318891547,Taïpan | Worms-T | Canardo | Nessbeal | Elams
+burrows_mots_outils,0.770676041600309,159,245,Nessbeal,-0.20931073099191067,0.4669608371230828,Nessbeal | Worms-T | Canardo | Sultan | BFG
+burrows_outils_sans_pronoms,0.515859924437192,83,245,Nessbeal,-0.12960821947334372,0.43182042253820824,Nessbeal | Dry | Taïpan | GLK | Canardo

@@ -353,6 +353,32 @@ d'écart détectable, sans qu'on puisse exclure des écarts modérés (sauf Snoo
 zéro). Un seul projet-persona, Deltron 3030, déplace nettement l'écriture, et son parolier est le
 même. La conclusion des sections précédentes sur « l'autonomie du projet » ne repose que sur ce seul cas.
 
+## Seconde relecture (4 décembre 2026)
+
+Vérifications :
+- **Équivalence (Snoop Doggy Dogg)** : correcte. IC 90 % [−0,42 ; 0,43] ⊂ [−0,5 ; 0,5]. Les IC 90 %
+  et les tests d'équivalence (TOST) pour les marges 0,25 / 0,5 / 0,75 sont maintenant publiés.
+- **Fuite dans l'attribution** : aucune, car référence et requêtes sont disjointes. Le protocole est
+  maintenant explicite ; 100 tirages ; IC par bootstrap des artistes (`08_attribution_par_chanson.csv`).
+
+Ajouts :
+- `noyau.py` : distances calculées à la demande (pour des blocs plus courts et des paires inter-artistes).
+- `robustesse.py --tmin 750 | 3000` : Deltron 3030 reste significatif aux trois tailles (Holm 0,006 /
+  0,003 / 0,003). Dr. Octagon ne l'est qu'à 3 000 mots, Dr. Dooom et le retour de Snoop Dogg qu'à 750.
+- **Placebos appariés aussi sur la variabilité** interne de l'artiste : aucune conclusion ne change.
+- `ziak_web7.py` (`resultats/ziak_web7/`) : rang dans une galerie contemporaine, calibration
+  même auteur / auteurs différents, rapport de vraisemblance, AUC, contrôles positifs, périodes de Ziak.
+  - web7 (2016-2019) se classe de 83e à 159e sur 245 artistes contemporains, jamais dans les 5 premiers.
+  - L'écart web7–Ziak (0,52) est au 94e centile des paires même auteur ; RV de 0,05 à 0,59 selon la
+    mesure : penche modérément vers des auteurs différents.
+  - AUC de 0,96 à 0,98 ; contrôles positifs reconnus dans 3 cas sur 4 (Dinos manqué).
+  - Seule exception : les caractères, sur la période Essonne History X (0,24).
+  - Conclusion : pas la proximité attendue d'une plume commune peu transformée. Une plume
+    transformée ou partagée (H3) n'est pas exclue.
+- Source de la rumeur : Génération, 4 avril 2023 (les liens Interlude cités en relecture sont introuvables).
+- Article restructuré autour de Ziak (9 pages) : schéma du protocole, encadré de lecture, tableau de
+  synthèse, figure en panneaux, figure Ziak/web7, annexe détaillée.
+
 ## Suite proposée
 
 1. **Plus de projets-univers dont l'auteur est documenté** : seuls deux cas nets

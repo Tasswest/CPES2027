@@ -334,33 +334,41 @@ PRONOMS = {
 LANGUE = "fr"
 
 
-def distances(b: pd.DataFrame) -> dict[str, np.ndarray]:
-    from scipy.spatial.distance import cdist
+def representations(b: pd.DataFrame) -> dict[str, tuple[np.ndarray, str]]:
+    """Profils standardisés des blocs pour chaque mesure : (matrice, type de distance)."""
     out = {}
     cv = CountVectorizer(analyzer="char", ngram_range=(3, 3), max_features=N_CHAR, dtype=np.float64)
     Z = zscores(cv.fit_transform(b.texte).toarray())
-    Zn = Z / np.linalg.norm(Z, axis=1, keepdims=True)
-    out["cosine_delta_car3"] = (1 - Zn @ Zn.T).astype(np.float32)
+    out["cosine_delta_car3"] = (Z / np.linalg.norm(Z, axis=1, keepdims=True), "cosinus")
     cv = CountVectorizer(token_pattern=r"(?u)\b\w+\b|'", max_features=N_MOTS, dtype=np.float64)
-    Z = zscores(cv.fit_transform(b.texte).toarray())
-    out["burrows_delta_mots"] = (cdist(Z, Z, "cityblock") / Z.shape[1]).astype(np.float32)
+    out["burrows_delta_mots"] = (zscores(cv.fit_transform(b.texte).toarray()), "manhattan")
     # même Delta, restreint aux mots outils : le thème (jah, love, weed...) ne compte plus
     voc = sorted(set(MOTS_OUTILS[LANGUE]))
     cv = CountVectorizer(token_pattern=r"(?u)\b[\w']+\b", vocabulary=voc, dtype=np.float64)
     X = cv.fit_transform(b.texte).toarray()
-    X = X[:, X.sum(0) > 0]
     tot = np.array([len(t.split()) for t in b.texte], dtype=float)[:, None]
-    F = X / tot                                     # fréquence relative au texte entier
-    Z = (F - F.mean(0)) / (F.std(0) + 1e-12)
-    out["burrows_mots_outils"] = (cdist(Z, Z, "cityblock") / Z.shape[1]).astype(np.float32)
-    # même chose sans pronoms : la grammaire de l'auteur, sans l'adresse de la chanson
-    garde = np.array([w not in PRONOMS[LANGUE] for w in cv.get_feature_names_out()])
-    X2 = cv.transform(b.texte).toarray()[:, garde]
-    X2 = X2[:, X2.sum(0) > 0]
-    F2 = X2 / tot
-    Z2 = (F2 - F2.mean(0)) / (F2.std(0) + 1e-12)
-    out["burrows_outils_sans_pronoms"] = (cdist(Z2, Z2, "cityblock") / Z2.shape[1]).astype(np.float32)
+    for nom, garde in [("burrows_mots_outils", np.ones(len(voc), bool)),
+                       ("burrows_outils_sans_pronoms", np.array([w not in PRONOMS[LANGUE] for w in voc]))]:
+        Xg = X[:, garde]
+        Xg = Xg[:, Xg.sum(0) > 0]
+        F = Xg / tot                                     # fréquence relative au texte entier
+        out[nom] = ((F - F.mean(0)) / (F.std(0) + 1e-12), "manhattan")
     return out
+
+
+def distance(rep: tuple[np.ndarray, str], I, J) -> np.ndarray:
+    """Distances entre les blocs I et J, calculées à la demande."""
+    Z, genre = rep
+    if genre == "cosinus":
+        return 1 - Z[I] @ Z[J].T
+    from scipy.spatial.distance import cdist
+    return cdist(Z[I], Z[J], "cityblock") / Z.shape[1]
+
+
+def distances(b: pd.DataFrame) -> dict[str, np.ndarray]:
+    """Matrices complètes (analyses globales) ; même calcul que distance()."""
+    idx = np.arange(len(b))
+    return {m: distance(r, idx, idx).astype(np.float32) for m, r in representations(b).items()}
 
 
 # --------------------------------------------------------------------------

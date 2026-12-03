@@ -28,7 +28,13 @@ UNICODE = {"→": r"$\rightarrow$", "≈": r"$\approx$", "≥": r"$\geq$", "≤"
 
 
 def tex(texte: str) -> str:
-    t = texte
+    """Échappe le texte ; les adresses web passent par \\url (coupures autorisées)."""
+    morceaux = re.split(r"(https?://\S+)", texte)
+    return "".join(r"\url{" + m + "}" if m.startswith("http") else _tex(m) for m in morceaux)
+
+
+def _tex(texte: str) -> str:
+    t = texte.replace("--", "\x00")             # options de ligne de commande : pas de tiret demi-cadratin
     for a, b in [("\\", r"\textbackslash{}"), ("&", r"\&"), ("%", r"\%"), ("$", r"\$"), ("#", r"\#"),
                  ("_", r"\_"), ("{", r"\{"), ("}", r"\}"), ("~", r"\textasciitilde{}"), ("^", r"\^{}")]:
         t = t.replace(a, b)
@@ -41,11 +47,12 @@ def tex(texte: str) -> str:
     t = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", t)
     t = re.sub(r"(\d) (\d{3})\b", r"\1\\,\2", t)          # 5 300 -> 5\,300
     t = t.replace("theelderemo/genius-lyrics-cleaned", r"\nolinkurl{theelderemo/genius-lyrics-cleaned}")
+    t = t.replace("\x00", "-{}-")
     return t
 
 
 def legende(texte: str) -> str:
-    return re.sub(r"^(Tableau|Figure) \d+\.\s*", "", texte)
+    return re.sub(r"^(Tableau|Figure) [A-Z]?\d+\.\s*", "", texte)
 
 
 def document() -> str:
@@ -72,6 +79,7 @@ def document() -> str:
 \usepackage[font=small,labelfont=bf,labelsep=period]{caption}
 \usepackage{fancyhdr}
 \usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
 \definecolor{accent}{HTML}{2A78D6}
 \usepackage{titlesec}
 \titleformat{\section}{\large\sffamily\bfseries\color{accent}}{\thesection}{0.6em}{}
@@ -106,7 +114,8 @@ def document() -> str:
             _, entetes, lignes, note, *option = b
             n = len(entetes)
             spec = option[0] if option else ("l" + "Y" * (n - 1) if entetes[0] == "" else ">{\\raggedright\\arraybackslash}p{3.3cm}Y>{\\raggedright\\arraybackslash}p{3.1cm}")
-            taille = "\\footnotesize\\setlength{\\tabcolsep}{3.5pt}" if n > 4 else "\\small"
+            taille = ("\\scriptsize\\setlength{\\tabcolsep}{3pt}" if n > 7 else
+                      "\\footnotesize\\setlength{\\tabcolsep}{3.5pt}" if n > 4 else "\\small")
             L.append("\\begin{table}[htbp]\n\\centering" + taille + "\n\\caption{" + tex(legende(note)) + "}\n"
                      "\\begin{tabularx}{\\linewidth}{" + spec + "}\n\\toprule\n"
                      + " & ".join("\\textbf{" + tex(e) + "}" if e else "" for e in entetes) + " \\\\\n\\midrule\n"
@@ -116,6 +125,14 @@ def document() -> str:
             largeur = "0.72" if "effets" in b[1] else "0.88"
             L.append("\\begin{figure}[!htbp]\n\\centering\n\\includegraphics[width=" + largeur + "\\linewidth]{"
                      + b[1] + "}\n\\caption{" + tex(legende(b[2])) + "}\n\\end{figure}\n")
+        elif b[0] == "encadre":
+            items = "".join("\\item " + tex(x) + "\n" for x in b[2])
+            L.append("\n\\begin{center}\\fcolorbox{accent}{accent!6}{\\parbox{0.94\\linewidth}{\\small\n"
+                     "\\textbf{\\sffamily " + tex(b[1]) + "}\n\\begin{itemize}\\setlength{\\itemsep}{1pt}\n" + items
+                     + "\\end{itemize}}}\\end{center}\n")
+        elif b[0] == "annexe":
+            L.append("\n\\clearpage\n\\appendix\n\\section*{" + tex(b[1]) + "}\n"
+                     "\\renewcommand{\\thetable}{A\\arabic{table}}\\setcounter{table}{0}\n")
         elif b[0] == "refs":
             L.append("\n\\begin{thebibliography}{9}\n\\small\n")
             for i, r in enumerate(b[1]):

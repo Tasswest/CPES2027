@@ -82,6 +82,13 @@ def word():
             doc.add_picture(str(ICI / b[1]), width=Cm(15.5))
             doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
             para(b[2], 8.5, italique=True, couleur="#52514e")
+        elif b[0] == "encadre":
+            h = doc.add_paragraph(); r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(10.5)
+            for x in b[2]:
+                para("• " + x, 9.5, align=WD_ALIGN_PARAGRAPH.LEFT)
+        elif b[0] == "annexe":
+            doc.add_page_break()
+            h = doc.add_paragraph(); r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(13)
         elif b[0] == "refs":
             h = doc.add_paragraph(); h.paragraph_format.space_before = Pt(12)
             r = h.add_run("Références"); r.bold = True; r.font.size = Pt(13)
