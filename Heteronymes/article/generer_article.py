@@ -1,4 +1,4 @@
-"""Rend l'article en Word et en PDF à partir de texte_article.py et des figures.
+"""Rend l'article en Word (python-docx) et en PDF (LaTeX, via generer_latex.py).
 
     python3 Heteronymes/article/figures_article.py
     python3 Heteronymes/article/generer_article.py
@@ -90,82 +90,14 @@ def word():
     doc.save(ICI / f"{NOM}.docx")
 
 
-# ------------------------------------------------------------------ PDF
+# ------------------------------------------------------------------ PDF (LaTeX)
 def pdf():
-    from reportlab.lib import colors
-    from reportlab.lib.enums import TA_JUSTIFY, TA_LEFT
-    from reportlab.lib.pagesizes import A4
-    from reportlab.lib.styles import ParagraphStyle
-    from reportlab.lib.units import cm
-    from reportlab.pdfbase import pdfmetrics
-    from reportlab.pdfbase.ttfonts import TTFont
-    from reportlab.platypus import (Image, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table,
-                                    TableStyle)
-
-    for nom, f in [("Serif", "DejaVuSerif.ttf"), ("Serif-B", "DejaVuSerif-Bold.ttf"),
-                   ("Serif-I", "DejaVuSerif-Italic.ttf"), ("Sans", "DejaVuSans.ttf"),
-                   ("Sans-B", "DejaVuSans-Bold.ttf"), ("Sans-I", "DejaVuSans-Oblique.ttf")]:
-        pdfmetrics.registerFont(TTFont(nom, str(POLICES / f)))
-    pdfmetrics.registerFontFamily("Serif", normal="Serif", bold="Serif-B", italic="Serif-I", boldItalic="Serif-B")
-    pdfmetrics.registerFontFamily("Sans", normal="Sans", bold="Sans-B", italic="Sans-I", boldItalic="Sans-B")
-
-    gris = colors.HexColor("#52514e")
-    corps = ParagraphStyle("corps", fontName="Serif", fontSize=9.6, leading=13.4, alignment=TA_JUSTIFY, spaceAfter=5)
-    petit = ParagraphStyle("petit", parent=corps, fontSize=8.2, leading=11, textColor=gris, fontName="Serif-I", alignment=TA_LEFT)
-    titre = ParagraphStyle("titre", fontName="Sans-B", fontSize=21, leading=25, spaceAfter=4)
-    sous = ParagraphStyle("sous", fontName="Sans", fontSize=12, leading=15, textColor=gris, spaceAfter=3)
-    h1 = ParagraphStyle("h1", fontName="Sans-B", fontSize=12, leading=15, textColor=colors.HexColor(ACCENT),
-                        spaceBefore=10, spaceAfter=4, keepWithNext=1)
-    resume = ParagraphStyle("resume", parent=corps, fontSize=8.8, leading=12.2, leftIndent=0.6 * cm,
-                            rightIndent=0.6 * cm)
-    cellule = ParagraphStyle("cellule", fontName="Sans", fontSize=7.6, leading=9.6)
-    cellule_b = ParagraphStyle("cellule_b", parent=cellule, fontName="Sans-B")
-    ref = ParagraphStyle("ref", parent=corps, fontSize=7.8, leading=10.2, alignment=TA_LEFT, leftIndent=0.4 * cm,
-                         firstLineIndent=-0.4 * cm)
-
-    def html(t):
-        t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-        return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
-
-    largeur = A4[0] - 4.4 * cm
-    flux = [Paragraph(T.TITRE, titre), Paragraph(T.SOUS_TITRE, sous), Paragraph(T.DATE, petit), Spacer(1, 8),
-            Paragraph("<b>Résumé.</b> " + html(T.RESUME), resume), Paragraph(T.MOTS_CLES, petit)]
-    for b in T.BLOCS:
-        if b[0] == "h":
-            flux.append(Paragraph(html(b[1]), h1))
-        elif b[0] == "p":
-            flux.append(Paragraph(html(b[1]), corps))
-        elif b[0] == "table":
-            _, entetes, lignes, note = b
-            data = [[Paragraph(html(e), cellule_b) for e in entetes]] + \
-                   [[Paragraph(html(v), cellule) for v in l] for l in lignes]
-            n = len(entetes)
-            larg = [largeur * w for w in ([0.42, 0.29, 0.29] if n == 3 and entetes[0] == "" else [0.24, 0.52, 0.24])]
-            tab = Table(data, colWidths=larg, repeatRows=1)
-            tab.setStyle(TableStyle([("LINEBELOW", (0, 0), (-1, 0), 0.8, colors.HexColor(ACCENT)),
-                                     ("LINEBELOW", (0, -1), (-1, -1), 0.5, gris),
-                                     ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f4f4f2")]),
-                                     ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                                     ("TOPPADDING", (0, 0), (-1, -1), 3), ("BOTTOMPADDING", (0, 0), (-1, -1), 3)]))
-            flux.append(KeepTogether([Spacer(1, 4), tab, Spacer(1, 3), Paragraph(html(note), petit)]))
-        elif b[0] == "fig":
-            from PIL import Image as PI
-            w, h = PI.open(ICI / b[1]).size
-            lw = largeur * (0.8 if h / w > 0.7 else 0.92)
-            flux.append(KeepTogether([Spacer(1, 4), Image(str(ICI / b[1]), width=lw, height=lw * h / w),
-                                      Paragraph(html(b[2]), petit)]))
-        elif b[0] == "refs":
-            flux.append(Paragraph("Références", h1))
-            flux += [Paragraph(html(r), ref) for r in b[1]]
-
-    def page(c, d):
-        c.saveState(); c.setFont("Sans", 7); c.setFillColor(gris)
-        c.drawString(2.2 * cm, A4[1] - 1.2 * cm, T.ENTETE)
-        c.drawRightString(A4[0] - 2.2 * cm, 1.1 * cm, str(d.page)); c.restoreState()
-
-    SimpleDocTemplate(str(ICI / f"{NOM}.pdf"), pagesize=A4, leftMargin=2.2 * cm, rightMargin=2.2 * cm,
-                      topMargin=1.9 * cm, bottomMargin=1.8 * cm, title=T.TITRE,
-                      author="").build(flux, onFirstPage=page, onLaterPages=page)
+    """Le PDF est compilé depuis la version LaTeX (latex/), puis copié ici."""
+    import shutil
+    import generer_latex
+    sys.argv = [sys.argv[0], "--compiler"]
+    generer_latex.main()
+    shutil.copy(generer_latex.SORTIE / f"{generer_latex.NOM}.pdf", ICI / f"{NOM}.pdf")
 
 
 if __name__ == "__main__":
