@@ -1,0 +1,9 @@
+,0
+spearman_distance_vs_taille,-0.4616507276280887
+p_value,4.4305444772038497e-16
+part_variance_expliquee_par_taille,0.21312139431954372
+spearman_rang_naif_vs_controle,0.4798880355364014
+top1_naif,Niro
+top1_controle,Zbig
+recall1_naif,0.3697996918335901
+recall1_protocole,0.9553158705701078

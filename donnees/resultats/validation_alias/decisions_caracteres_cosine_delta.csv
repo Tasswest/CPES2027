@@ -1,0 +1,858 @@
+methode,volume,artist,usage,n_blocs,n_candidats,winner,score_stable,rang_vrai_premier_bloc,rang_vrai_median,top1_premier_bloc,mots_requete_min,mots_requete_max,scenario,p_absence,calibration_n_artistes,accepte,decision_primaire,statut,attribution_correcte
+caracteres_cosine_delta,0,3010,evaluation,3,247,,,4.0,8.0,False,367,743,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,3010,evaluation,3,246,,,,,False,367,743,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,404Billy,evaluation,3,247,,,123.0,123.0,False,493,776,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,404Billy,evaluation,3,246,,,,,False,493,776,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,A2H,evaluation,3,247,,,37.0,45.0,False,157,615,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,A2H,evaluation,3,246,,,,,False,157,615,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Akhenaton,fond,3,247,,,24.0,26.0,False,361,693,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Akhenaton,fond,3,246,,,,,False,361,693,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Alkpote,evaluation,3,247,,,201.0,7.0,False,531,679,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Alkpote,evaluation,3,246,,,,,False,531,679,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Alonzo,evaluation,3,247,,,91.0,21.0,False,495,543,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Alonzo,evaluation,3,246,,,,,False,495,543,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ateyaba,alias_documente,3,247,,,39.0,3.0,False,207,250,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ateyaba,alias_documente,3,246,,,,,False,207,250,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Black M,calibration,3,247,,,133.0,105.0,False,326,561,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Black M,calibration,3,246,,,,,False,326,561,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Booba,calibration,3,247,,,32.0,73.0,False,218,583,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Booba,calibration,3,246,,,,,False,218,583,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Busta Flex,calibration,3,247,,,118.0,100.0,False,423,707,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Busta Flex,calibration,3,246,,,,,False,423,707,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,D. Ace,evaluation,3,247,,,35.0,35.0,False,246,727,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,D. Ace,evaluation,3,246,,,,,False,246,727,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dabs,fond,3,247,,,85.0,76.0,False,332,503,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dabs,fond,3,246,,,,,False,332,503,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dadju,calibration,3,247,,,28.0,28.0,False,446,618,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dadju,calibration,3,246,,,,,False,446,618,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Damso,fond,3,247,,,9.0,7.0,False,377,630,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Damso,fond,3,246,,,,,False,377,630,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Davodka,calibration,3,247,,,28.0,20.0,False,538,776,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Davodka,calibration,3,246,,,,,False,538,776,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Deen Burbigo,evaluation,3,247,,,142.0,92.0,False,333,706,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Deen Burbigo,evaluation,3,246,,,,,False,333,706,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Demi Portion,calibration,3,247,,,12.0,12.0,False,262,509,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Demi Portion,calibration,3,246,,,,,False,262,509,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Despo Rutti,fond,3,247,,,19.0,52.0,False,435,1174,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Despo Rutti,fond,3,246,,,,,False,435,1174,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Diam’s,fond,3,247,,,148.0,12.0,False,810,1021,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Diam’s,fond,3,246,,,,,False,810,1021,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dinos,fond,3,247,,,27.0,27.0,False,331,730,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dinos,fond,3,246,,,,,False,331,730,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Disiz,changement_genre_documente,3,247,,,209.0,155.0,False,207,373,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Disiz,changement_genre_documente,3,246,,,,,False,207,373,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dooz Kawa,evaluation,3,247,,,2.0,2.0,False,547,757,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dooz Kawa,evaluation,3,246,,,,,False,547,757,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dosseh,evaluation,3,247,,,201.0,123.0,False,526,863,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Dosseh,evaluation,3,246,,,,,False,526,863,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Furax Barbarossa,calibration,3,247,,,10.0,10.0,False,131,705,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Furax Barbarossa,calibration,3,246,,,,,False,131,705,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,GLK,calibration,3,247,,,29.0,70.0,False,404,686,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,GLK,calibration,3,246,,,,,False,404,686,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Georgio,fond,3,247,,,18.0,29.0,False,473,559,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Georgio,fond,3,246,,,,,False,473,559,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gims,alias_documente,3,247,,,88.0,32.0,False,413,623,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gims,alias_documente,3,246,,,,,False,413,623,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gradur,calibration,3,247,,,94.0,43.0,False,479,551,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gradur,calibration,3,246,,,,,False,479,551,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Grand Corps Malade,evaluation,3,247,,,37.0,16.0,False,421,653,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Grand Corps Malade,evaluation,3,246,,,,,False,421,653,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Grems,fond,3,247,,,17.0,18.0,False,237,468,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Grems,fond,3,246,,,,,False,237,468,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Guizmo,calibration,3,247,,,13.0,13.0,False,614,1550,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Guizmo,calibration,3,246,,,,,False,614,1550,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hooss,fond,3,247,,,84.0,18.0,False,416,490,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hooss,fond,3,246,,,,,False,416,490,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hornet La Frappe,evaluation,3,247,,,87.0,97.0,False,392,604,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hornet La Frappe,evaluation,3,246,,,,,False,392,604,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hugo TSR,evaluation,3,247,,,188.0,38.0,False,423,1101,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hugo TSR,evaluation,3,246,,,,,False,423,1101,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hyacinthe,evaluation,3,247,,,1.0,3.0,True,358,537,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Hyacinthe,evaluation,3,246,,,,,False,358,537,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jarod,fond,3,247,,,56.0,64.0,False,285,702,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jarod,fond,3,246,,,,,False,285,702,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jok’Air,calibration,3,247,,,30.0,30.0,False,448,792,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jok’Air,calibration,3,246,,,,,False,448,792,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jorrdee,calibration,3,247,,,52.0,76.0,False,185,520,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Jorrdee,calibration,3,246,,,,,False,185,520,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Josman,calibration,3,247,,,1.0,4.0,True,343,730,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Josman,calibration,3,246,,,,,False,343,730,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,JuL,evaluation,3,247,,,58.0,22.0,False,391,727,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,JuL,evaluation,3,246,,,,,False,391,727,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kaaris,evaluation,3,247,,,73.0,73.0,False,428,582,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kaaris,evaluation,3,246,,,,,False,428,582,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kamikaz,evaluation,3,247,,,23.0,10.0,False,496,813,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kamikaz,evaluation,3,246,,,,,False,496,813,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kekra,calibration,3,247,,,59.0,43.0,False,402,527,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kekra,calibration,3,246,,,,,False,402,527,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Keny Arkana,calibration,3,247,,,6.0,6.0,False,418,597,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Keny Arkana,calibration,3,246,,,,,False,418,597,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kery James,calibration,3,247,,,21.0,21.0,False,560,1182,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kery James,calibration,3,246,,,,,False,560,1182,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Koba LaD,evaluation,3,247,,,7.0,75.0,False,441,584,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Koba LaD,evaluation,3,246,,,,,False,441,584,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kofs,fond,3,247,,,5.0,5.0,False,491,756,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Kofs,fond,3,246,,,,,False,491,756,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,La Fouine,calibration,3,247,,,86.0,195.0,False,391,752,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,La Fouine,calibration,3,246,,,,,False,391,752,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lacraps,fond,3,247,,,7.0,25.0,False,455,600,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lacraps,fond,3,246,,,,,False,455,600,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lacrim,calibration,3,247,,,65.0,94.0,False,430,551,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lacrim,calibration,3,246,,,,,False,430,551,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lartiste,evaluation,3,247,,,88.0,88.0,False,335,504,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lartiste,evaluation,3,246,,,,,False,335,504,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lefa,calibration,3,247,,,65.0,27.0,False,270,510,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lefa,calibration,3,246,,,,,False,270,510,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Leto,evaluation,3,247,,,38.0,38.0,False,407,587,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Leto,evaluation,3,246,,,,,False,407,587,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lomepal,fond,3,247,,,25.0,25.0,False,557,761,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Lomepal,fond,3,246,,,,,False,557,761,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,L’Algérino,calibration,3,247,,,39.0,39.0,False,274,388,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,L’Algérino,calibration,3,246,,,,,False,274,388,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,MC Solaar,evaluation,3,247,,,66.0,24.0,False,322,580,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,MC Solaar,evaluation,3,246,,,,,False,322,580,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Mac Tyer,calibration,3,247,,,10.0,10.0,False,483,620,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Mac Tyer,calibration,3,246,,,,,False,483,620,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Maes,fond,3,247,,,4.0,21.0,False,347,414,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Maes,fond,3,246,,,,,False,347,414,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Maska,evaluation,3,247,,,12.0,32.0,False,230,449,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Maska,evaluation,3,246,,,,,False,230,449,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Mysa,calibration,3,247,,,1.0,1.0,True,774,976,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Mysa,calibration,3,246,,,,,False,774,976,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Médine,evaluation,3,247,,,89.0,89.0,False,328,592,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Médine,evaluation,3,246,,,,,False,328,592,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Naps,evaluation,3,247,,,63.0,11.0,False,312,455,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Naps,evaluation,3,246,,,,,False,312,455,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Naza,calibration,3,247,,,31.0,49.0,False,354,543,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Naza,calibration,3,246,,,,,False,354,543,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Nekfeu,calibration,3,247,,,18.0,18.0,False,762,841,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Nekfeu,calibration,3,246,,,,,False,762,841,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ninho,evaluation,3,247,,,5.0,7.0,False,467,790,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ninho,evaluation,3,246,,,,,False,467,790,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Niro,fond,3,247,,,57.0,138.0,False,305,492,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Niro,fond,3,246,,,,,False,305,492,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Niska,calibration,3,247,,,3.0,3.0,False,362,735,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Niska,calibration,3,246,,,,,False,362,735,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ol’ Kainry,evaluation,3,247,,,50.0,50.0,False,451,578,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ol’ Kainry,evaluation,3,246,,,,,False,451,578,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,OrelSan,calibration,3,247,,,26.0,26.0,False,412,954,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,OrelSan,calibration,3,246,,,,,False,412,954,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,PLK,evaluation,3,247,,,51.0,31.0,False,526,676,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,PLK,evaluation,3,246,,,,,False,526,676,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,RK,calibration,3,247,,,28.0,28.0,False,615,816,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,RK,calibration,3,246,,,,,False,615,816,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Retro X,calibration,3,247,,,1.0,1.0,True,270,708,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Retro X,calibration,3,246,,,,,False,270,708,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rim’K,evaluation,3,247,,,4.0,28.0,False,411,604,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rim’K,evaluation,3,246,,,,,False,411,604,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rockin’ Squat,calibration,3,247,,,8.0,8.0,False,341,440,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rockin’ Squat,calibration,3,246,,,,,False,341,440,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rohff,fond,3,247,,,18.0,63.0,False,571,783,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Rohff,fond,3,246,,,,,False,571,783,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,SCH,evaluation,3,247,,,19.0,19.0,False,431,560,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,SCH,evaluation,3,246,,,,,False,431,560,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Sadek,calibration,3,247,,,16.0,66.0,False,414,502,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Sadek,calibration,3,246,,,,,False,414,502,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Salif,evaluation,3,247,,,194.0,194.0,False,578,619,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Salif,evaluation,3,246,,,,,False,578,619,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Scylla,fond,3,247,,,3.0,3.0,False,377,649,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Scylla,fond,3,246,,,,,False,377,649,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Seth Gueko,evaluation,3,247,,,19.0,9.0,False,550,728,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Seth Gueko,evaluation,3,246,,,,,False,550,728,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Sinik,evaluation,3,247,,,81.0,81.0,False,677,729,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Sinik,evaluation,3,246,,,,,False,677,729,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Soprano,fond,3,247,,,4.0,163.0,False,254,777,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Soprano,fond,3,246,,,,,False,254,777,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Timal,fond,3,247,,,73.0,73.0,False,354,694,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Timal,fond,3,246,,,,,False,354,694,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,YL,evaluation,3,247,,,44.0,44.0,False,543,663,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,YL,evaluation,3,246,,,,,False,543,663,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youri,fond,3,247,,,55.0,41.0,False,245,486,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youri,fond,3,246,,,,,False,245,486,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youssoupha,calibration,3,247,,,8.0,63.0,False,178,291,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youssoupha,calibration,3,246,,,,,False,178,291,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youv Dee,calibration,3,247,,,65.0,60.0,False,388,645,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Youv Dee,calibration,3,246,,,,,False,388,645,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Zamdane,evaluation,3,247,,,9.0,9.0,False,420,449,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Zamdane,evaluation,3,246,,,,,False,420,449,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Zikxo,fond,3,247,,,157.0,1.0,False,430,784,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Zikxo,fond,3,246,,,,,False,430,784,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,​DA Uzi,fond,3,247,,,19.0,3.0,False,464,802,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,​DA Uzi,fond,3,246,,,,,False,464,802,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,3010,evaluation,3,324,,,2.0,5.0,False,1563,1952,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,3010,evaluation,3,323,,,,,False,1563,1952,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,404Billy,evaluation,3,324,,,191.0,67.0,False,1596,1833,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,404Billy,evaluation,3,323,,,,,False,1596,1833,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,A2H,evaluation,3,324,,,98.0,49.0,False,1572,1844,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,A2H,evaluation,3,323,,,,,False,1572,1844,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Akhenaton,fond,3,324,,,14.0,14.0,False,1563,3671,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Akhenaton,fond,3,323,,,,,False,1563,3671,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Alkpote,evaluation,3,324,,,14.0,13.0,False,1809,2141,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Alkpote,evaluation,3,323,,,,,False,1809,2141,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Alonzo,evaluation,3,324,,,67.0,67.0,False,1534,1905,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Alonzo,evaluation,3,323,,,,,False,1534,1905,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ateyaba,alias_documente,3,324,,,16.0,20.0,False,1610,1776,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ateyaba,alias_documente,3,323,,,,,False,1610,1776,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Black M,calibration,3,324,,,147.0,64.0,False,1519,2185,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Black M,calibration,3,323,,,,,False,1519,2185,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Booba,calibration,3,324,,,200.0,181.0,False,1626,1806,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Booba,calibration,3,323,,,,,False,1626,1806,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Busta Flex,calibration,3,324,,,206.0,111.0,False,1733,1815,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Busta Flex,calibration,3,323,,,,,False,1733,1815,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,D. Ace,evaluation,3,324,,,34.0,34.0,False,1530,1857,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,D. Ace,evaluation,3,323,,,,,False,1530,1857,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dabs,fond,3,324,,,226.0,142.0,False,1621,1995,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dabs,fond,3,323,,,,,False,1621,1995,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dadju,calibration,3,324,,,38.0,38.0,False,1611,1646,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dadju,calibration,3,323,,,,,False,1611,1646,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Damso,fond,3,324,,,11.0,19.0,False,1619,2049,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Damso,fond,3,323,,,,,False,1619,2049,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Davodka,calibration,3,324,,,5.0,5.0,False,2032,2572,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Davodka,calibration,3,323,,,,,False,2032,2572,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Deen Burbigo,evaluation,3,324,,,181.0,115.0,False,1675,2097,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Deen Burbigo,evaluation,3,323,,,,,False,1675,2097,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Demi Portion,calibration,3,324,,,96.0,96.0,False,1547,2095,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Demi Portion,calibration,3,323,,,,,False,1547,2095,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Despo Rutti,fond,3,324,,,99.0,99.0,False,1609,1877,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Despo Rutti,fond,3,323,,,,,False,1609,1877,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Diam’s,fond,3,324,,,120.0,120.0,False,1515,2183,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Diam’s,fond,3,323,,,,,False,1515,2183,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dinos,fond,3,324,,,17.0,36.0,False,1643,1845,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dinos,fond,3,323,,,,,False,1643,1845,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Disiz,changement_genre_documente,1,324,Keny Arkana,,82.0,82.0,False,1700,1700,present,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Disiz,changement_genre_documente,1,323,Keny Arkana,,,,False,1700,1700,absent,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Dooz Kawa,evaluation,3,324,,,1.0,13.0,True,1603,2115,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dooz Kawa,evaluation,3,323,,,,,False,1603,2115,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dosseh,evaluation,3,324,,,117.0,47.0,False,1632,1967,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Dosseh,evaluation,3,323,,,,,False,1632,1967,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Elams,calibration,3,324,,,98.0,58.0,False,1595,1851,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Elams,calibration,3,323,,,,,False,1595,1851,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Fababy,evaluation,3,324,,,39.0,48.0,False,1564,1755,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Fababy,evaluation,3,323,,,,,False,1564,1755,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Franglish,evaluation,3,324,,,31.0,45.0,False,1616,2114,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Franglish,evaluation,3,323,,,,,False,1616,2114,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Freeze Corleone,calibration,3,324,Freeze Corleone,0.35813791694097885,1.0,1.0,True,1638,1695,present,0.025,39,True,False,seuil_franchi,True
+caracteres_cosine_delta,1500,Freeze Corleone,calibration,3,323,,,,,False,1638,1695,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Furax Barbarossa,calibration,3,324,,,59.0,59.0,False,1592,2006,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Furax Barbarossa,calibration,3,323,,,,,False,1592,2006,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,GLK,calibration,3,324,,,38.0,13.0,False,1604,1933,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,GLK,calibration,3,323,,,,,False,1604,1933,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Georgio,fond,3,324,,,74.0,74.0,False,1570,2360,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Georgio,fond,3,323,,,,,False,1570,2360,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Gims,alias_documente,3,324,,,219.0,190.0,False,1566,1862,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Gims,alias_documente,3,323,,,,,False,1566,1862,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Gradur,calibration,3,324,,,130.0,64.0,False,1510,1911,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Gradur,calibration,3,323,,,,,False,1510,1911,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Grand Corps Malade,evaluation,3,324,,,17.0,5.0,False,1661,1792,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Grand Corps Malade,evaluation,3,323,,,,,False,1661,1792,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Grems,fond,3,324,,,97.0,97.0,False,1784,1904,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Grems,fond,3,323,,,,,False,1784,1904,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Guizmo,calibration,3,324,,,151.0,151.0,False,1550,2193,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Guizmo,calibration,3,323,,,,,False,1550,2193,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hamza,evaluation,3,324,,,139.0,139.0,False,1595,1828,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hamza,evaluation,3,323,,,,,False,1595,1828,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hayce Lemsi,fond,3,324,,,54.0,163.0,False,1721,1773,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hayce Lemsi,fond,3,323,,,,,False,1721,1773,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hippocampe Fou,evaluation,3,324,,,27.0,6.0,False,1594,2057,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hippocampe Fou,evaluation,3,323,,,,,False,1594,2057,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hooss,fond,3,324,,,11.0,25.0,False,1654,2018,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hooss,fond,3,323,,,,,False,1654,2018,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hornet La Frappe,evaluation,3,324,,,235.0,16.0,False,1652,1905,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hornet La Frappe,evaluation,3,323,,,,,False,1652,1905,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hugo TSR,evaluation,3,324,,,34.0,54.0,False,1524,2127,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hugo TSR,evaluation,3,323,,,,,False,1524,2127,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hyacinthe,evaluation,3,324,,,16.0,16.0,False,1502,1823,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Hyacinthe,evaluation,3,323,,,,,False,1502,1823,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Jarod,fond,3,324,,,54.0,54.0,False,1535,1687,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Jarod,fond,3,323,,,,,False,1535,1687,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Jok’Air,calibration,3,324,,,54.0,118.0,False,1578,1873,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Jok’Air,calibration,3,323,,,,,False,1578,1873,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Jorrdee,calibration,2,324,,,185.0,116.5,False,1503,1512,present,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Jorrdee,calibration,2,323,,,,,False,1503,1512,absent,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Josman,calibration,3,324,,,47.0,14.0,False,1689,1803,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Josman,calibration,3,323,,,,,False,1689,1803,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,JuL,evaluation,2,324,,,63.0,96.5,False,1796,1897,present,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,JuL,evaluation,2,323,,,,,False,1796,1897,absent,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,KIK,fond,3,324,,,60.0,263.0,False,1579,2223,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,KIK,fond,3,323,,,,,False,1579,2223,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kaaris,evaluation,3,324,,,60.0,60.0,False,1601,1930,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kaaris,evaluation,3,323,,,,,False,1601,1930,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kalash Criminel,calibration,3,324,,,8.0,8.0,False,1538,1933,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kalash Criminel,calibration,3,323,,,,,False,1538,1933,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kamikaz,evaluation,3,324,,,3.0,3.0,False,1587,2044,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kamikaz,evaluation,3,323,,,,,False,1587,2044,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kekra,calibration,3,324,,,240.0,240.0,False,1563,2195,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kekra,calibration,3,323,,,,,False,1563,2195,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Keny Arkana,calibration,3,324,,,4.0,4.0,False,1565,2058,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Keny Arkana,calibration,3,323,,,,,False,1565,2058,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kery James,calibration,3,324,,,68.0,33.0,False,1577,2324,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kery James,calibration,3,323,,,,,False,1577,2324,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Koba LaD,evaluation,3,324,,,23.0,23.0,False,1525,1751,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Koba LaD,evaluation,3,323,,,,,False,1525,1751,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kofs,fond,3,324,,,5.0,5.0,False,1678,1763,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Kofs,fond,3,323,,,,,False,1678,1763,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,La Fouine,calibration,3,324,,,296.0,187.0,False,1685,1826,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,La Fouine,calibration,3,323,,,,,False,1685,1826,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lacraps,fond,3,324,,,226.0,147.0,False,1534,1942,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lacraps,fond,3,323,,,,,False,1534,1942,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lacrim,calibration,3,324,,,28.0,30.0,False,1676,2068,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lacrim,calibration,3,323,,,,,False,1676,2068,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lartiste,evaluation,3,324,,,6.0,157.0,False,1509,1951,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lartiste,evaluation,3,323,,,,,False,1509,1951,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lefa,calibration,3,324,,,18.0,26.0,False,1646,2129,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lefa,calibration,3,323,,,,,False,1646,2129,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Leto,evaluation,3,324,,,209.0,47.0,False,1547,1789,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Leto,evaluation,3,323,,,,,False,1547,1789,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lomepal,fond,3,324,,,3.0,22.0,False,1707,2326,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lomepal,fond,3,323,,,,,False,1707,2326,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lonepsi,calibration,3,324,,,2.0,3.0,False,1594,1665,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lonepsi,calibration,3,323,,,,,False,1594,1665,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lord Esperanza,evaluation,3,324,,,24.0,5.0,False,1617,1787,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Lord Esperanza,evaluation,3,323,,,,,False,1617,1787,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,L’Algérino,calibration,3,324,,,24.0,34.0,False,1540,1693,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,L’Algérino,calibration,3,323,,,,,False,1540,1693,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,MC Solaar,evaluation,3,324,,,16.0,16.0,False,1669,1959,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,MC Solaar,evaluation,3,323,,,,,False,1669,1959,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mac Tyer,calibration,3,324,,,20.0,21.0,False,1542,1709,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mac Tyer,calibration,3,323,,,,,False,1542,1709,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Maes,fond,3,324,,,145.0,145.0,False,1575,1846,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Maes,fond,3,323,,,,,False,1575,1846,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Maska,evaluation,3,324,,,90.0,90.0,False,1549,2152,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Maska,evaluation,3,323,,,,,False,1549,2152,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mister You,calibration,3,324,,,3.0,3.0,False,1514,2015,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mister You,calibration,3,323,,,,,False,1514,2015,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mysa,calibration,3,324,,,1.0,1.0,True,1635,2006,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Mysa,calibration,3,323,,,,,False,1635,2006,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Médine,evaluation,3,324,,,10.0,10.0,False,1774,2121,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Médine,evaluation,3,323,,,,,False,1774,2121,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Naps,evaluation,3,324,,,8.0,6.0,False,1530,1726,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Naps,evaluation,3,323,,,,,False,1530,1726,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Naza,calibration,3,324,,,100.0,90.0,False,1600,1727,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Naza,calibration,3,323,,,,,False,1600,1727,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Nekfeu,calibration,3,324,,,308.0,241.0,False,1573,2234,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Nekfeu,calibration,3,323,,,,,False,1573,2234,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Nessbeal,evaluation,3,324,,,8.0,5.0,False,1532,1711,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Nessbeal,evaluation,3,323,,,,,False,1532,1711,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ninho,evaluation,3,324,,,36.0,36.0,False,1777,1829,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ninho,evaluation,3,323,,,,,False,1777,1829,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Niro,fond,3,324,,,267.0,258.0,False,1668,1928,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Niro,fond,3,323,,,,,False,1668,1928,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Niska,calibration,3,324,,,7.0,9.0,False,1613,1781,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Niska,calibration,3,323,,,,,False,1613,1781,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ol’ Kainry,evaluation,3,324,,,52.0,60.0,False,1555,1852,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ol’ Kainry,evaluation,3,323,,,,,False,1555,1852,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,OrelSan,calibration,3,324,,,94.0,94.0,False,1817,2149,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,OrelSan,calibration,3,323,,,,,False,1817,2149,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Oxmo Puccino,evaluation,3,324,,,139.0,149.0,False,1695,1796,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Oxmo Puccino,evaluation,3,323,,,,,False,1695,1796,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,PLK,evaluation,3,324,,,13.0,13.0,False,1524,1854,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,PLK,evaluation,3,323,,,,,False,1524,1854,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,RK,calibration,3,324,,,24.0,25.0,False,1514,2051,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,RK,calibration,3,323,,,,,False,1514,2051,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Retro X,calibration,3,324,,,1.0,1.0,True,1641,1712,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Retro X,calibration,3,323,,,,,False,1641,1712,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Rim’K,evaluation,3,324,,,2.0,35.0,False,1774,2030,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Rim’K,evaluation,3,323,,,,,False,1774,2030,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Rockin’ Squat,calibration,1,324,Keny Arkana,,3.0,3.0,False,1979,1979,present,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Rockin’ Squat,calibration,1,323,Keny Arkana,,,,False,1979,1979,absent,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Rohff,fond,3,324,,,129.0,97.0,False,1917,1993,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Rohff,fond,3,323,,,,,False,1917,1993,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Roshi,calibration,3,324,,,74.0,17.0,False,1578,1838,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Roshi,calibration,3,323,,,,,False,1578,1838,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,SCH,evaluation,3,324,,,11.0,11.0,False,1529,1887,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,SCH,evaluation,3,323,,,,,False,1529,1887,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sadek,calibration,3,324,,,166.0,115.0,False,1547,1877,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sadek,calibration,3,323,,,,,False,1547,1877,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Salif,evaluation,3,324,,,9.0,9.0,False,1711,1895,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Salif,evaluation,3,323,,,,,False,1711,1895,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sam’s,calibration,3,324,,,298.0,73.0,False,1655,1886,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sam’s,calibration,3,323,,,,,False,1655,1886,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Scylla,fond,3,324,,,56.0,105.0,False,1569,2217,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Scylla,fond,3,323,,,,,False,1569,2217,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Seth Gueko,evaluation,3,324,,,14.0,14.0,False,1788,1962,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Seth Gueko,evaluation,3,323,,,,,False,1788,1962,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sinik,evaluation,3,324,,,20.0,86.0,False,1714,2126,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sinik,evaluation,3,323,,,,,False,1714,2126,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sneazzy,evaluation,3,324,,,23.0,35.0,False,1580,1960,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sneazzy,evaluation,3,323,,,,,False,1580,1960,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sofiane,calibration,3,324,,,5.0,52.0,False,1552,1918,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sofiane,calibration,3,323,,,,,False,1552,1918,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sopico,fond,3,324,,,118.0,232.0,False,1603,1812,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Sopico,fond,3,323,,,,,False,1603,1812,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Soprano,fond,3,324,,,113.0,113.0,False,1651,1763,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Soprano,fond,3,323,,,,,False,1651,1763,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,TiTo Prince,calibration,3,324,,,5.0,42.0,False,1602,1668,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,TiTo Prince,calibration,3,323,,,,,False,1602,1668,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Timal,fond,3,324,,,4.0,40.0,False,1552,1671,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Timal,fond,3,323,,,,,False,1552,1671,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Vald,fond,3,324,,,84.0,84.0,False,1709,2108,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Vald,fond,3,323,,,,,False,1709,2108,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Vin’s,fond,3,324,,,61.0,61.0,False,1576,1985,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Vin’s,fond,3,323,,,,,False,1576,1985,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,YL,evaluation,3,324,,,87.0,87.0,False,1507,1839,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,YL,evaluation,3,323,,,,,False,1507,1839,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youri,fond,3,324,,,59.0,108.0,False,1603,2031,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youri,fond,3,323,,,,,False,1603,2031,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youssoupha,calibration,3,324,,,66.0,73.0,False,1694,1938,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youssoupha,calibration,3,323,,,,,False,1694,1938,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youv Dee,calibration,3,324,,,43.0,66.0,False,1565,1831,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Youv Dee,calibration,3,323,,,,,False,1565,1831,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zamdane,evaluation,3,324,,,9.0,15.0,False,1710,1909,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zamdane,evaluation,3,323,,,,,False,1710,1909,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zikxo,fond,3,324,,,6.0,16.0,False,1570,1863,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zikxo,fond,3,323,,,,,False,1570,1863,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zkr,evaluation,3,324,,,183.0,183.0,False,1827,2112,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Zkr,evaluation,3,323,,,,,False,1827,2112,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,​DA Uzi,fond,3,324,,,205.0,129.0,False,1825,2098,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,​DA Uzi,fond,3,323,,,,,False,1825,2098,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,3000,3010,evaluation,3,298,,,2.0,1.0,False,3028,3228,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,3010,evaluation,3,297,,,,,False,3028,3228,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,404Billy,evaluation,3,298,,,27.0,10.0,False,3043,3533,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,404Billy,evaluation,3,297,,,,,False,3043,3533,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,A2H,evaluation,3,298,,,42.0,42.0,False,3015,3234,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,A2H,evaluation,3,297,,,,,False,3015,3234,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Akhenaton,fond,3,298,,,16.0,15.0,False,3418,3671,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Akhenaton,fond,3,297,,,,,False,3418,3671,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Alkpote,evaluation,3,298,,,1.0,1.0,True,3192,3212,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Alkpote,evaluation,3,297,,,,,False,3192,3212,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Alonzo,evaluation,2,298,,,123.0,63.5,False,3080,3102,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Alonzo,evaluation,2,297,,,,,False,3080,3102,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Ateyaba,alias_documente,1,298,Freeze Corleone,,5.0,5.0,False,3092,3092,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Ateyaba,alias_documente,1,297,Freeze Corleone,,,,False,3092,3092,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Black M,calibration,3,298,,,76.0,56.0,False,3121,3498,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Black M,calibration,3,297,,,,,False,3121,3498,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Booba,calibration,3,298,,,61.0,5.0,False,3204,3515,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Booba,calibration,3,297,,,,,False,3204,3515,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Busta Flex,calibration,1,298,Abou Debeing,,25.0,25.0,False,3488,3488,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Busta Flex,calibration,1,297,Abou Debeing,,,,False,3488,3488,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,D. Ace,evaluation,3,298,,,23.0,23.0,False,3230,3387,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,D. Ace,evaluation,3,297,,,,,False,3230,3387,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dabs,fond,3,298,,,54.0,41.0,False,3146,3433,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dabs,fond,3,297,,,,,False,3146,3433,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dadju,calibration,2,298,,,50.0,29.5,False,3004,3263,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Dadju,calibration,2,297,,,,,False,3004,3263,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Damso,fond,2,298,,,16.0,15.5,False,3015,3436,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Damso,fond,2,297,,,,,False,3015,3436,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Davodka,calibration,3,298,,,1.0,1.0,True,3166,3525,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Davodka,calibration,3,297,,,,,False,3166,3525,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Deen Burbigo,evaluation,3,298,,,79.0,79.0,False,3003,3218,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Deen Burbigo,evaluation,3,297,,,,,False,3003,3218,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Demi Portion,calibration,3,298,,,2.0,3.0,False,3148,3519,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Demi Portion,calibration,3,297,,,,,False,3148,3519,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Despo Rutti,fond,2,298,,,171.0,97.5,False,3276,3486,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Despo Rutti,fond,2,297,,,,,False,3276,3486,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Diam’s,fond,3,298,,,50.0,111.0,False,3016,3353,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Diam’s,fond,3,297,,,,,False,3016,3353,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dinos,fond,3,298,,,2.0,7.0,False,3055,3595,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dinos,fond,3,297,,,,,False,3055,3595,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Disiz,changement_genre_documente,1,298,Soolking,,89.0,89.0,False,3157,3157,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Disiz,changement_genre_documente,1,297,Soolking,,,,False,3157,3157,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Dooz Kawa,evaluation,3,298,,,6.0,6.0,False,3055,3549,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dooz Kawa,evaluation,3,297,,,,,False,3055,3549,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dosseh,evaluation,3,298,,,41.0,41.0,False,3191,3603,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Dosseh,evaluation,3,297,,,,,False,3191,3603,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Elams,calibration,2,298,,,31.0,30.5,False,3145,3315,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Elams,calibration,2,297,,,,,False,3145,3315,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Fababy,evaluation,1,298,Alrima,,9.0,9.0,False,3319,3319,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Fababy,evaluation,1,297,Alrima,,,,False,3319,3319,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Franglish,evaluation,3,298,,,29.0,31.0,False,3065,3772,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Franglish,evaluation,3,297,,,,,False,3065,3772,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Freeze Corleone,calibration,3,298,Freeze Corleone,0.47981237302885393,1.0,1.0,True,3101,3551,present,0.034482758620689655,28,True,True,seuil_franchi,True
+caracteres_cosine_delta,3000,Freeze Corleone,calibration,3,297,,,,,False,3101,3551,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Furax Barbarossa,calibration,3,298,,,1.0,2.0,True,3149,3541,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Furax Barbarossa,calibration,3,297,,,,,False,3149,3541,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,GLK,calibration,2,298,,,31.0,26.5,False,3026,3220,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,GLK,calibration,2,297,,,,,False,3026,3220,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Georgio,fond,3,298,,,25.0,11.0,False,3055,3315,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Georgio,fond,3,297,,,,,False,3055,3315,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Gims,alias_documente,1,298,SCH,,56.0,56.0,False,3182,3182,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Gims,alias_documente,1,297,SCH,,,,False,3182,3182,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Gradur,calibration,2,298,,,34.0,25.5,False,3191,3222,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Gradur,calibration,2,297,,,,,False,3191,3222,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Grand Corps Malade,evaluation,2,298,Grand Corps Malade,,1.0,1.0,True,3360,3382,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Grand Corps Malade,evaluation,2,297,Gaël Faye,,,,False,3360,3382,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Grems,fond,3,298,,,55.0,49.0,False,3078,3156,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Grems,fond,3,297,,,,,False,3078,3156,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Guizmo,calibration,3,298,,,11.0,13.0,False,3118,3764,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Guizmo,calibration,3,297,,,,,False,3118,3764,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hayce Lemsi,fond,3,298,,,29.0,29.0,False,3494,3764,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hayce Lemsi,fond,3,297,,,,,False,3494,3764,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hippocampe Fou,evaluation,2,298,,,1.0,69.0,True,3105,3156,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Hippocampe Fou,evaluation,2,297,,,,,False,3105,3156,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Hooss,fond,1,298,Graya,,4.0,4.0,False,3395,3395,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Hooss,fond,1,297,Graya,,,,False,3395,3395,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Hornet La Frappe,evaluation,3,298,,,8.0,11.0,False,3095,3321,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hornet La Frappe,evaluation,3,297,,,,,False,3095,3321,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hugo TSR,evaluation,3,298,,,9.0,9.0,False,3086,3376,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hugo TSR,evaluation,3,297,,,,,False,3086,3376,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Hyacinthe,evaluation,2,298,,,2.0,1.5,False,3216,3587,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Hyacinthe,evaluation,2,297,,,,,False,3216,3587,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jarod,fond,1,298,ISK,,8.0,8.0,False,3071,3071,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jarod,fond,1,297,ISK,,,,False,3071,3071,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jok’Air,calibration,2,298,,,27.0,23.0,False,3306,3316,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jok’Air,calibration,2,297,,,,,False,3306,3316,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jorrdee,calibration,1,298,BraSco (FRA),,133.0,133.0,False,3015,3015,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Jorrdee,calibration,1,297,BraSco (FRA),,,,False,3015,3015,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Josman,calibration,3,298,,,9.0,12.0,False,3386,3809,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Josman,calibration,3,297,,,,,False,3386,3809,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,JuL,evaluation,1,298,PLK,,88.0,88.0,False,3089,3089,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,JuL,evaluation,1,297,PLK,,,,False,3089,3089,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,KIK,fond,2,298,,,68.0,141.0,False,3177,3220,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,KIK,fond,2,297,,,,,False,3177,3220,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Kaaris,evaluation,3,298,,,116.0,115.0,False,3058,3588,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kaaris,evaluation,3,297,,,,,False,3058,3588,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kalash Criminel,calibration,2,298,,,2.0,2.5,False,3146,3527,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Kalash Criminel,calibration,2,297,,,,,False,3146,3527,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Kamikaz,evaluation,3,298,,,1.0,1.0,True,3030,3478,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kamikaz,evaluation,3,297,,,,,False,3030,3478,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kekra,calibration,3,298,,,118.0,118.0,False,3198,3635,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kekra,calibration,3,297,,,,,False,3198,3635,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Keny Arkana,calibration,3,298,,,1.0,2.0,True,3051,3174,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Keny Arkana,calibration,3,297,,,,,False,3051,3174,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kery James,calibration,3,298,,,17.0,2.0,False,3078,3333,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kery James,calibration,3,297,,,,,False,3078,3333,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Koba LaD,evaluation,1,298,Limsa d’Aulnay,,29.0,29.0,False,3085,3085,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Koba LaD,evaluation,1,297,Limsa d’Aulnay,,,,False,3085,3085,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Kofs,fond,3,298,,,1.0,2.0,True,3364,3437,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Kofs,fond,3,297,,,,,False,3364,3437,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,La Fouine,calibration,2,298,,,217.0,133.5,False,3003,3312,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,La Fouine,calibration,2,297,,,,,False,3003,3312,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Lacraps,fond,1,298,Niska,,3.0,3.0,False,3476,3476,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Lacraps,fond,1,297,Niska,,,,False,3476,3476,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Lacrim,calibration,3,298,,,10.0,69.0,False,3005,3579,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lacrim,calibration,3,297,,,,,False,3005,3579,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lartiste,evaluation,3,298,,,69.0,78.0,False,3014,3304,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lartiste,evaluation,3,297,,,,,False,3014,3304,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lefa,calibration,3,298,,,8.0,32.0,False,3310,3483,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lefa,calibration,3,297,,,,,False,3310,3483,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Leto,evaluation,3,298,,,19.0,19.0,False,3117,3368,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Leto,evaluation,3,297,,,,,False,3117,3368,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lomepal,fond,3,298,,,9.0,19.0,False,3002,3434,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lomepal,fond,3,297,,,,,False,3002,3434,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lonepsi,calibration,3,298,Lonepsi,0.23123965227260967,1.0,1.0,True,3188,3259,present,0.034482758620689655,28,True,True,seuil_franchi,True
+caracteres_cosine_delta,3000,Lonepsi,calibration,3,297,,,,,False,3188,3259,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lord Esperanza,evaluation,3,298,,,1.0,2.0,True,3219,3620,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Lord Esperanza,evaluation,3,297,,,,,False,3219,3620,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,L’Algérino,calibration,2,298,,,123.0,119.5,False,3096,3188,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,L’Algérino,calibration,2,297,,,,,False,3096,3188,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,MC Solaar,evaluation,2,298,,,1.0,8.0,True,3195,3210,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,MC Solaar,evaluation,2,297,,,,,False,3195,3210,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Mac Tyer,calibration,3,298,,,4.0,71.0,False,3204,3570,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Mac Tyer,calibration,3,297,,,,,False,3204,3570,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Maes,fond,2,298,,,31.0,40.5,False,3052,3197,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Maes,fond,2,297,,,,,False,3052,3197,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Maska,evaluation,2,298,,,57.0,51.5,False,3306,3701,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Maska,evaluation,2,297,,,,,False,3306,3701,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Mister You,calibration,3,298,,,2.0,2.0,False,3021,3617,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Mister You,calibration,3,297,,,,,False,3021,3617,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Mysa,calibration,3,298,Mysa,0.24465225483390585,1.0,1.0,True,3483,3696,present,0.034482758620689655,28,True,True,seuil_franchi,True
+caracteres_cosine_delta,3000,Mysa,calibration,3,297,,,,,False,3483,3696,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Médine,evaluation,3,298,,,16.0,13.0,False,3190,3594,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Médine,evaluation,3,297,,,,,False,3190,3594,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Naps,evaluation,2,298,,,1.0,2.0,True,3025,3325,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Naps,evaluation,2,297,,,,,False,3025,3325,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Naza,calibration,2,298,,,43.0,33.5,False,3041,3213,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Naza,calibration,2,297,,,,,False,3041,3213,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Nekfeu,calibration,3,298,,,86.0,38.0,False,3063,4043,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Nekfeu,calibration,3,297,,,,,False,3063,4043,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Nessbeal,evaluation,2,298,,,3.0,2.5,False,3243,3397,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Nessbeal,evaluation,2,297,,,,,False,3243,3397,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Ninho,evaluation,3,298,,,10.0,63.0,False,3072,3543,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Ninho,evaluation,3,297,,,,,False,3072,3543,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Niro,fond,3,298,,,175.0,175.0,False,3100,3832,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Niro,fond,3,297,,,,,False,3100,3832,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Niska,calibration,3,298,,,4.0,12.0,False,3068,3193,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Niska,calibration,3,297,,,,,False,3068,3193,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Ol’ Kainry,evaluation,1,298,Sianna,,142.0,142.0,False,3281,3281,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Ol’ Kainry,evaluation,1,297,Sianna,,,,False,3281,3281,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,OrelSan,calibration,3,298,,,45.0,11.0,False,3097,3966,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,OrelSan,calibration,3,297,,,,,False,3097,3966,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,PLK,evaluation,3,298,,,23.0,23.0,False,3083,3334,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,PLK,evaluation,3,297,,,,,False,3083,3334,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,RK,calibration,3,298,,,11.0,12.0,False,3249,3509,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,RK,calibration,3,297,,,,,False,3249,3509,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Retro X,calibration,3,298,Retro X,0.27105687127055056,1.0,1.0,True,3071,3116,present,0.034482758620689655,28,True,True,seuil_franchi,True
+caracteres_cosine_delta,3000,Retro X,calibration,3,297,Freeze Corleone,0.17423465288965978,,,False,3071,3116,absent,0.06896551724137931,28,False,True,seuil_non_franchi,False
+caracteres_cosine_delta,3000,Rim’K,evaluation,2,298,,,6.0,6.0,False,3009,3518,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Rim’K,evaluation,2,297,,,,,False,3009,3518,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Rockin’ Squat,calibration,1,298,Rockin’ Squat,,1.0,1.0,True,3054,3054,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Rockin’ Squat,calibration,1,297,Mysa,,,,False,3054,3054,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Rohff,fond,3,298,,,5.0,7.0,False,3214,3442,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Rohff,fond,3,297,,,,,False,3214,3442,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Roshi,calibration,3,298,Roshi,0.12641436888830004,1.0,1.0,True,3031,3444,present,0.06896551724137931,28,False,True,seuil_non_franchi,False
+caracteres_cosine_delta,3000,Roshi,calibration,3,297,,,,,False,3031,3444,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,SCH,evaluation,3,298,,,3.0,3.0,False,3206,3435,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,SCH,evaluation,3,297,,,,,False,3206,3435,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sadek,calibration,3,298,,,48.0,16.0,False,3032,3360,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sadek,calibration,3,297,,,,,False,3032,3360,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Salif,evaluation,2,298,,,7.0,9.5,False,3023,3268,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Salif,evaluation,2,297,,,,,False,3023,3268,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Scylla,fond,3,298,,,10.0,26.0,False,3094,3337,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Scylla,fond,3,297,,,,,False,3094,3337,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Seth Gueko,evaluation,3,298,,,8.0,1.0,False,3064,3694,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Seth Gueko,evaluation,3,297,,,,,False,3064,3694,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sinik,evaluation,3,298,,,13.0,30.0,False,3416,3809,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sinik,evaluation,3,297,,,,,False,3416,3809,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sneazzy,evaluation,3,298,,,5.0,7.0,False,3461,3545,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sneazzy,evaluation,3,297,,,,,False,3461,3545,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sofiane,calibration,3,298,,,48.0,48.0,False,3013,3359,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sofiane,calibration,3,297,,,,,False,3013,3359,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Sopico,fond,2,298,,,105.0,137.5,False,3030,3149,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Sopico,fond,2,297,,,,,False,3030,3149,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Soprano,fond,3,298,,,79.0,79.0,False,3008,3414,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Soprano,fond,3,297,,,,,False,3008,3414,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,TiTo Prince,calibration,3,298,,,3.0,12.0,False,3225,3391,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,TiTo Prince,calibration,3,297,,,,,False,3225,3391,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Timal,fond,3,298,,,4.0,7.0,False,3088,3295,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Timal,fond,3,297,,,,,False,3088,3295,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Vald,fond,3,298,,,14.0,87.0,False,3126,3878,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Vald,fond,3,297,,,,,False,3126,3878,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Vin’s,fond,2,298,,,208.0,138.0,False,3026,3383,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Vin’s,fond,2,297,,,,,False,3026,3383,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,YL,evaluation,3,298,,,94.0,31.0,False,3346,3400,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,YL,evaluation,3,297,,,,,False,3346,3400,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youri,fond,3,298,,,18.0,23.0,False,3186,3282,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youri,fond,3,297,,,,,False,3186,3282,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youssoupha,calibration,3,298,,,69.0,59.0,False,3176,3410,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youssoupha,calibration,3,297,,,,,False,3176,3410,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youv Dee,calibration,3,298,,,84.0,24.0,False,3101,3486,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Youv Dee,calibration,3,297,,,,,False,3101,3486,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Zamdane,evaluation,2,298,,,9.0,6.5,False,3047,3397,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Zamdane,evaluation,2,297,,,,,False,3047,3397,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Zikxo,fond,3,298,,,2.0,2.0,False,3044,3357,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Zikxo,fond,3,297,,,,,False,3044,3357,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Zkr,evaluation,3,298,,,203.0,5.0,False,3194,3236,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Zkr,evaluation,3,297,,,,,False,3194,3236,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,​DA Uzi,fond,3,298,,,3.0,6.0,False,3217,3555,present,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,3000,​DA Uzi,fond,3,297,,,,,False,3217,3555,absent,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,6000,3010,evaluation,2,247,3010,,1.0,1.0,True,6100,6470,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,3010,evaluation,2,246,,,,,False,6100,6470,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,404Billy,evaluation,2,247,,,24.0,15.0,False,6004,6028,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,404Billy,evaluation,2,246,,,,,False,6004,6028,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,A2H,evaluation,2,247,,,1.0,5.0,True,6120,6249,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,A2H,evaluation,2,246,,,,,False,6120,6249,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Akhenaton,fond,1,247,Rocé (FRA),,14.0,14.0,False,7145,7145,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Akhenaton,fond,1,246,Rocé (FRA),,,,False,7145,7145,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Alkpote,evaluation,2,247,,,1.0,1.5,True,6382,6392,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Alkpote,evaluation,2,246,Kaaris,,,,False,6382,6392,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Alonzo,evaluation,1,247,Abou Debeing,,13.0,13.0,False,6182,6182,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Alonzo,evaluation,1,246,Abou Debeing,,,,False,6182,6182,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Black M,calibration,1,247,Miklo,,5.0,5.0,False,6396,6396,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Black M,calibration,1,246,Miklo,,,,False,6396,6396,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Booba,calibration,2,247,,,2.0,1.5,False,6069,6285,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Booba,calibration,2,246,,,,,False,6069,6285,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,D. Ace,evaluation,2,247,Dandyguel,,13.0,11.0,False,6062,6223,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,D. Ace,evaluation,2,246,Dandyguel,,,,False,6062,6223,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dabs,fond,1,247,Maes,,34.0,34.0,False,6579,6579,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dabs,fond,1,246,Maes,,,,False,6579,6579,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dadju,calibration,1,247,Lycos,,3.0,3.0,False,6267,6267,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dadju,calibration,1,246,Lycos,,,,False,6267,6267,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Damso,fond,1,247,Benab,,2.0,2.0,False,6451,6451,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Damso,fond,1,246,Benab,,,,False,6451,6451,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Davodka,calibration,2,247,Davodka,,1.0,1.0,True,6071,6371,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Davodka,calibration,2,246,,,,,False,6071,6371,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Deen Burbigo,evaluation,1,247,VII,,91.0,91.0,False,6367,6367,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Deen Burbigo,evaluation,1,246,VII,,,,False,6367,6367,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Demi Portion,calibration,2,247,Demi Portion,,1.0,1.0,True,6074,6485,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Demi Portion,calibration,2,246,,,,,False,6074,6485,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Despo Rutti,fond,1,247,El Matador,,19.0,19.0,False,6334,6334,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Despo Rutti,fond,1,246,El Matador,,,,False,6334,6334,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Diam’s,fond,1,247,Gaël Faye,,37.0,37.0,False,6483,6483,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Diam’s,fond,1,246,Gaël Faye,,,,False,6483,6483,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dinos,fond,2,247,Lycos,,3.0,3.5,False,6032,6162,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dinos,fond,2,246,Lycos,,,,False,6032,6162,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dooz Kawa,evaluation,2,247,,,3.0,2.0,False,6031,6330,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dooz Kawa,evaluation,2,246,,,,,False,6031,6330,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dosseh,evaluation,2,247,,,14.0,40.0,False,6534,6794,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Dosseh,evaluation,2,246,,,,,False,6534,6794,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Furax Barbarossa,calibration,2,247,,,1.0,1.5,True,6292,6620,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Furax Barbarossa,calibration,2,246,,,,,False,6292,6620,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,GLK,calibration,1,247,MHD,,62.0,62.0,False,6246,6246,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,GLK,calibration,1,246,MHD,,,,False,6246,6246,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Georgio,fond,3,247,,,9.0,6.0,False,6370,6462,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Georgio,fond,3,246,,,,,False,6370,6462,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Gradur,calibration,1,247,MRC,,8.0,8.0,False,6413,6413,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Gradur,calibration,1,246,MRC,,,,False,6413,6413,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Grand Corps Malade,evaluation,1,247,Grand Corps Malade,,1.0,1.0,True,6220,6220,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Grand Corps Malade,evaluation,1,246,Gaël Faye,,,,False,6220,6220,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Grems,fond,1,247,Kaaris,,3.0,3.0,False,6297,6297,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Grems,fond,1,246,Kaaris,,,,False,6297,6297,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Guizmo,calibration,3,247,,,1.0,3.0,True,6318,6589,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Guizmo,calibration,3,246,,,,,False,6318,6589,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Hooss,fond,1,247,Nusky,,3.0,3.0,False,6033,6033,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hooss,fond,1,246,Nusky,,,,False,6033,6033,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hornet La Frappe,evaluation,2,247,,,1.0,28.5,True,6289,6497,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hornet La Frappe,evaluation,2,246,,,,,False,6289,6497,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hugo TSR,evaluation,2,247,,,4.0,2.5,False,6270,6378,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hugo TSR,evaluation,2,246,,,,,False,6270,6378,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hyacinthe,evaluation,1,247,Hyacinthe,,1.0,1.0,True,6209,6209,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Hyacinthe,evaluation,1,246,Zamdane,,,,False,6209,6209,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Jok’Air,calibration,1,247,Jok’Air,,1.0,1.0,True,6115,6115,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Jok’Air,calibration,1,246,Lefa,,,,False,6115,6115,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Josman,calibration,3,247,,,1.0,1.0,True,6053,6625,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Josman,calibration,3,246,,,,,False,6053,6625,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Kaaris,evaluation,2,247,,,5.0,4.5,False,6042,6201,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kaaris,evaluation,2,246,,,,,False,6042,6201,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kamikaz,evaluation,3,247,Kamikaz,0.24419588598425934,1.0,1.0,True,6308,6326,present,0.14285714285714285,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Kamikaz,evaluation,3,246,,,,,False,6308,6326,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Kekra,calibration,3,247,,,16.0,16.0,False,6108,6479,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Kekra,calibration,3,246,,,,,False,6108,6479,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Keny Arkana,calibration,2,247,Keny Arkana,,1.0,1.0,True,6104,6176,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Keny Arkana,calibration,2,246,Rocé (FRA),,,,False,6104,6176,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kery James,calibration,1,247,Mysa,,4.0,4.0,False,6177,6177,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kery James,calibration,1,246,Mysa,,,,False,6177,6177,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kofs,fond,2,247,Kofs,,1.0,1.0,True,6417,6940,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Kofs,fond,2,246,,,,,False,6417,6940,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,La Fouine,calibration,1,247,El Matador,,96.0,96.0,False,6315,6315,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,La Fouine,calibration,1,246,El Matador,,,,False,6315,6315,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lacraps,fond,1,247,Lacraps,,1.0,1.0,True,6344,6344,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lacraps,fond,1,246,Lesram,,,,False,6344,6344,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lacrim,calibration,3,247,,,57.0,35.0,False,6155,6469,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Lacrim,calibration,3,246,,,,,False,6155,6469,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Lartiste,evaluation,1,247,Naza,,6.0,6.0,False,6318,6318,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lartiste,evaluation,1,246,Naza,,,,False,6318,6318,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lefa,calibration,2,247,,,2.0,10.0,False,6013,6123,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lefa,calibration,2,246,,,,,False,6013,6123,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Leto,evaluation,2,247,,,1.0,1.5,True,6115,6485,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Leto,evaluation,2,246,,,,,False,6115,6485,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lomepal,fond,2,247,,,2.0,6.5,False,6002,6055,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Lomepal,fond,2,246,,,,,False,6002,6055,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,L’Algérino,calibration,1,247,Miklo,,41.0,41.0,False,6284,6284,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,L’Algérino,calibration,1,246,Miklo,,,,False,6284,6284,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,MC Solaar,evaluation,1,247,MC Solaar,,1.0,1.0,True,6405,6405,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,MC Solaar,evaluation,1,246,Gaël Faye,,,,False,6405,6405,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Mac Tyer,calibration,3,247,,,2.0,15.0,False,6159,6489,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Mac Tyer,calibration,3,246,,,,,False,6159,6489,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Maes,fond,1,247,Soolking,,13.0,13.0,False,6249,6249,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Maes,fond,1,246,Soolking,,,,False,6249,6249,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Maska,evaluation,1,247,Kemmler,,7.0,7.0,False,6316,6316,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Maska,evaluation,1,246,Kemmler,,,,False,6316,6316,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Mysa,calibration,1,247,Mysa,,1.0,1.0,True,6265,6265,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Mysa,calibration,1,246,Rim’K,,,,False,6265,6265,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Médine,evaluation,2,247,,,6.0,4.0,False,6131,6387,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Médine,evaluation,2,246,,,,,False,6131,6387,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Naps,evaluation,1,247,Naps,,1.0,1.0,True,6350,6350,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Naps,evaluation,1,246,Dany Dan,,,,False,6350,6350,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Naza,calibration,1,247,Dibson,,16.0,16.0,False,6254,6254,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Naza,calibration,1,246,Dibson,,,,False,6254,6254,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Nekfeu,calibration,1,247,Bekar,,17.0,17.0,False,6216,6216,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Nekfeu,calibration,1,246,Bekar,,,,False,6216,6216,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Ninho,evaluation,3,247,Ninho,0.13958158145060717,1.0,1.0,True,6004,6186,present,0.14285714285714285,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Ninho,evaluation,3,246,,,,,False,6004,6186,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Niro,fond,3,247,,,57.0,74.0,False,6238,6649,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Niro,fond,3,246,,,,,False,6238,6649,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Niska,calibration,2,247,Niska,,1.0,1.0,True,6227,6426,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Niska,calibration,2,246,,,,,False,6227,6426,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,OrelSan,calibration,3,247,,,4.0,1.0,False,6027,6128,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,OrelSan,calibration,3,246,,,,,False,6027,6128,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,PLK,evaluation,3,247,,,8.0,32.0,False,6417,6588,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,PLK,evaluation,3,246,,,,,False,6417,6588,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,RK,calibration,2,247,,,3.0,9.0,False,6370,6671,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,RK,calibration,2,246,,,,,False,6370,6671,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Retro X,calibration,2,247,Retro X,,1.0,1.0,True,6187,6296,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Retro X,calibration,2,246,,,,,False,6187,6296,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Rim’K,evaluation,1,247,Deen Burbigo,,5.0,5.0,False,6178,6178,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Rim’K,evaluation,1,246,Deen Burbigo,,,,False,6178,6178,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Rohff,fond,3,247,,,15.0,16.0,False,6087,6656,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Rohff,fond,3,246,,,,,False,6087,6656,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,SCH,evaluation,3,247,SCH,0.18305292968328102,1.0,1.0,True,6088,6330,present,0.14285714285714285,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,SCH,evaluation,3,246,,,,,False,6088,6330,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Sadek,calibration,2,247,,,3.0,21.5,False,6050,6392,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Sadek,calibration,2,246,,,,,False,6050,6392,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Salif,evaluation,1,247,R.E.D.K.,,6.0,6.0,False,6291,6291,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Salif,evaluation,1,246,R.E.D.K.,,,,False,6291,6291,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Scylla,fond,1,247,Lycos,,4.0,4.0,False,6452,6452,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Scylla,fond,1,246,Lycos,,,,False,6452,6452,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Seth Gueko,evaluation,2,247,Seth Gueko,,1.0,1.0,True,6252,6480,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Seth Gueko,evaluation,2,246,,,,,False,6252,6480,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Sinik,evaluation,3,247,,,72.0,13.0,False,6193,6723,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Sinik,evaluation,3,246,,,,,False,6193,6723,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Soprano,fond,1,247,Doc Gynéco,,88.0,88.0,False,6106,6106,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Soprano,fond,1,246,Doc Gynéco,,,,False,6106,6106,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Timal,fond,1,247,Houari,,4.0,4.0,False,6342,6342,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Timal,fond,1,246,Houari,,,,False,6342,6342,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,YL,evaluation,2,247,,,3.0,7.0,False,6187,6769,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,YL,evaluation,2,246,,,,,False,6187,6769,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youri,fond,1,247,Youv Dee,,18.0,18.0,False,6468,6468,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youri,fond,1,246,Youv Dee,,,,False,6468,6468,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youssoupha,calibration,2,247,,,32.0,16.5,False,6275,6445,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youssoupha,calibration,2,246,,,,,False,6275,6445,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youv Dee,calibration,2,247,,,2.0,4.0,False,6151,6323,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Youv Dee,calibration,2,246,,,,,False,6151,6323,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Zamdane,evaluation,1,247,Zamdane,,1.0,1.0,True,6444,6444,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Zamdane,evaluation,1,246,Lycos,,,,False,6444,6444,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,Zikxo,fond,3,247,,,1.0,1.0,True,6287,6684,present,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,Zikxo,fond,3,246,,,,,False,6287,6684,absent,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,6000,​DA Uzi,fond,2,247,,,1.0,2.0,True,6461,6515,present,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,6000,​DA Uzi,fond,2,246,,,,,False,6461,6515,absent,1.0,6,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,3010,evaluation,1,132,3010,,1.0,1.0,True,12570,12570,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,3010,evaluation,1,131,Disiz,,,,False,12570,12570,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,404Billy,evaluation,1,132,Sianna,,2.0,2.0,False,12032,12032,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,404Billy,evaluation,1,131,Sianna,,,,False,12032,12032,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,A2H,evaluation,1,132,A2H,,1.0,1.0,True,12369,12369,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,A2H,evaluation,1,131,Diddi Trix,,,,False,12369,12369,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Alkpote,evaluation,1,132,Alkpote,,1.0,1.0,True,12774,12774,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Alkpote,evaluation,1,131,Lorenzo,,,,False,12774,12774,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Booba,calibration,1,132,Booba,,1.0,1.0,True,12354,12354,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Booba,calibration,1,131,Luv Resval,,,,False,12354,12354,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Davodka,calibration,1,132,Davodka,,1.0,1.0,True,12442,12442,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Davodka,calibration,1,131,Rocca,,,,False,12442,12442,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Demi Portion,calibration,1,132,Demi Portion,,1.0,1.0,True,12211,12211,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Demi Portion,calibration,1,131,Médine,,,,False,12211,12211,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Dinos,fond,1,132,Vegedream,,2.0,2.0,False,12194,12194,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Dinos,fond,1,131,Vegedream,,,,False,12194,12194,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Georgio,fond,1,132,Grand Corps Malade,,2.0,2.0,False,12145,12145,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Georgio,fond,1,131,Grand Corps Malade,,,,False,12145,12145,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Guizmo,calibration,1,132,Guizmo,,1.0,1.0,True,12229,12229,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Guizmo,calibration,1,131,MRC,,,,False,12229,12229,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Hornet La Frappe,evaluation,1,132,Dibson,,2.0,2.0,False,12171,12171,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Hornet La Frappe,evaluation,1,131,Dibson,,,,False,12171,12171,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Hugo TSR,evaluation,1,132,Hugo TSR,,1.0,1.0,True,12648,12648,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Hugo TSR,evaluation,1,131,Davodka,,,,False,12648,12648,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Josman,calibration,1,132,Josman,,1.0,1.0,True,12016,12016,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Josman,calibration,1,131,Luv Resval,,,,False,12016,12016,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Kekra,calibration,1,132,Kekra,,1.0,1.0,True,12029,12029,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Kekra,calibration,1,131,MRC,,,,False,12029,12029,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Kofs,fond,1,132,Kofs,,1.0,1.0,True,12324,12324,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Kofs,fond,1,131,MRC,,,,False,12324,12324,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Lacrim,calibration,1,132,Dibson,,2.0,2.0,False,12198,12198,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Lacrim,calibration,1,131,Dibson,,,,False,12198,12198,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Lefa,calibration,1,132,RK,,3.0,3.0,False,12136,12136,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Lefa,calibration,1,131,RK,,,,False,12136,12136,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Mac Tyer,calibration,1,132,Worms-T,,2.0,2.0,False,12532,12532,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Mac Tyer,calibration,1,131,Worms-T,,,,False,12532,12532,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Médine,evaluation,1,132,Grand Corps Malade,,4.0,4.0,False,12048,12048,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Médine,evaluation,1,131,Grand Corps Malade,,,,False,12048,12048,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Ninho,evaluation,1,132,Ninho,,1.0,1.0,True,12132,12132,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Ninho,evaluation,1,131,Hatik,,,,False,12132,12132,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Niro,fond,1,132,YL,,14.0,14.0,False,12439,12439,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Niro,fond,1,131,YL,,,,False,12439,12439,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,OrelSan,calibration,1,132,OrelSan,,1.0,1.0,True,12155,12155,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,OrelSan,calibration,1,131,Roméo Elvis,,,,False,12155,12155,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,PLK,evaluation,1,132,Diddi Trix,,3.0,3.0,False,12136,12136,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,PLK,evaluation,1,131,Diddi Trix,,,,False,12136,12136,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,RK,calibration,1,132,web7,,6.0,6.0,False,12258,12258,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,RK,calibration,1,131,web7,,,,False,12258,12258,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Retro X,calibration,1,132,Retro X,,1.0,1.0,True,12042,12042,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Retro X,calibration,1,131,Luv Resval,,,,False,12042,12042,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Rohff,fond,1,132,Mac Tyer,,29.0,29.0,False,12151,12151,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Rohff,fond,1,131,Mac Tyer,,,,False,12151,12151,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,SCH,evaluation,1,132,SCH,,1.0,1.0,True,12406,12406,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,SCH,evaluation,1,131,Hatik,,,,False,12406,12406,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Sadek,calibration,1,132,Lacrim,,11.0,11.0,False,12442,12442,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Sadek,calibration,1,131,Lacrim,,,,False,12442,12442,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Seth Gueko,evaluation,1,132,Seth Gueko,,1.0,1.0,True,12054,12054,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Seth Gueko,evaluation,1,131,Mac Tyer,,,,False,12054,12054,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Sinik,evaluation,1,132,Sinik,,1.0,1.0,True,12601,12601,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Sinik,evaluation,1,131,VII,,,,False,12601,12601,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,YL,evaluation,1,132,Dibson,,2.0,2.0,False,12956,12956,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,YL,evaluation,1,131,Dibson,,,,False,12956,12956,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Youssoupha,calibration,1,132,Youssoupha,,1.0,1.0,True,12720,12720,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Youssoupha,calibration,1,131,Axiom,,,,False,12720,12720,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Zikxo,fond,1,132,Zikxo,,1.0,1.0,True,12449,12449,present,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,12000,Zikxo,fond,1,131,Kohndo,,,,False,12449,12449,absent,1.0,0,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,0,Ziak,Ziak,3,247,,,,,False,250,886,Ziak,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ziak,Ziak,3,324,,,,,False,1618,1782,Ziak,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Ziak,Ziak,3,298,,,,,False,3218,3716,Ziak,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,6000,Ziak,Ziak,3,247,,,,,False,6023,6589,Ziak,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,12000,Ziak,Ziak,1,132,Dibson,,,,False,12687,12687,Ziak,1.0,0,False,False,moins_de_trois_blocs,False

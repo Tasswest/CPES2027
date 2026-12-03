@@ -1,0 +1,211 @@
+ensemble,methode,candidat,rang,score,p_max_galerie,mots
+confirmation,caracteres,Roshi,5,0.15412076262506486,,18077
+confirmation,caracteres,Graya,8,0.14068785352241064,,18077
+confirmation,caracteres,Rimkus,9,0.13330586156120305,,18077
+confirmation,caracteres,SCH,10,0.13003750181028198,,18077
+confirmation,caracteres,Naza,11,0.12970484131373997,,18077
+confirmation,caracteres,Guy2Bezbar,13,0.12670882732026328,,18077
+confirmation,caracteres,Heuss L’enfoiré,16,0.12097566579774627,,18077
+confirmation,caracteres,ASHE 22,22,0.11280908074144778,,18077
+confirmation,caracteres,ISK,24,0.11135997118735512,,18077
+confirmation,caracteres,Lesram,28,0.10928311518129422,,18077
+confirmation,caracteres,Landy,29,0.10891728297508343,,18077
+confirmation,caracteres,​DA Uzi,31,0.10528713534288348,,18077
+confirmation,caracteres,AM La Scampia,36,0.10213233992432258,,18077
+confirmation,caracteres,Naps,39,0.10057833719473566,,18077
+confirmation,caracteres,Mokobé,43,0.09901902830583131,,18077
+confirmation,caracteres,Barack,44,0.09901186153386055,,18077
+confirmation,caracteres,Zkr,51,0.09569332362772714,,18077
+confirmation,caracteres,So La Lune,54,0.09463867263336762,,18077
+confirmation,caracteres,Nakk Mendosa,69,0.08627990642232994,,18077
+confirmation,caracteres,Benab,79,0.08079435392124232,,18077
+confirmation,caracteres,Mikeysem,95,0.07114881928708225,,18077
+confirmation,caracteres,Ninho,110,0.06604307762394133,,18077
+confirmation,caracteres,Kodes,112,0.06530769921374346,,18077
+confirmation,caracteres,Sneazzy,121,0.05901266131075386,,18077
+confirmation,caracteres,web7,130,0.054109478732926916,,18077
+confirmation,caracteres,PLK,141,0.04858854115745798,,18077
+confirmation,caracteres,R.E.D.K.,161,0.04007917136863383,,18077
+confirmation,caracteres,Sam’s,214,0.017962362889154385,,18077
+confirmation,caracteres,Abou Tall,266,-0.006120015501987437,,18077
+confirmation,caracteres,2zer,268,-0.007432123762328434,,18077
+confirmation,mots_outils,Naza,5,0.38351390315616374,,18077
+confirmation,mots_outils,Naps,7,0.3659127741713348,,18077
+confirmation,mots_outils,ASHE 22,8,0.36050219673983913,,18077
+confirmation,mots_outils,Heuss L’enfoiré,12,0.3372749162569486,,18077
+confirmation,mots_outils,Mokobé,15,0.32437991728951693,,18077
+confirmation,mots_outils,Graya,18,0.31849798715934946,,18077
+confirmation,mots_outils,Lesram,26,0.29108102825569643,,18077
+confirmation,mots_outils,Benab,30,0.28497085348998685,,18077
+confirmation,mots_outils,​DA Uzi,32,0.2843564201326225,,18077
+confirmation,mots_outils,ISK,34,0.2799764155450585,,18077
+confirmation,mots_outils,AM La Scampia,35,0.2696355526133368,,18077
+confirmation,mots_outils,Roshi,36,0.2647178351814484,,18077
+confirmation,mots_outils,So La Lune,38,0.2606590823197992,,18077
+confirmation,mots_outils,Sneazzy,42,0.2540975800855882,,18077
+confirmation,mots_outils,Barack,49,0.2394085170251809,,18077
+confirmation,mots_outils,Rimkus,65,0.20076108821003286,,18077
+confirmation,mots_outils,Ninho,68,0.19451608921777888,,18077
+confirmation,mots_outils,Zkr,86,0.15990178405133915,,18077
+confirmation,mots_outils,Landy,98,0.14085704767558233,,18077
+confirmation,mots_outils,Guy2Bezbar,101,0.1371266886562111,,18077
+confirmation,mots_outils,Kodes,103,0.13576301028683913,,18077
+confirmation,mots_outils,SCH,117,0.11293547426844244,,18077
+confirmation,mots_outils,Nakk Mendosa,122,0.10211040408919875,,18077
+confirmation,mots_outils,PLK,163,0.06949329578743883,,18077
+confirmation,mots_outils,Abou Tall,164,0.06942024095871777,,18077
+confirmation,mots_outils,Sam’s,171,0.061630129424659626,,18077
+confirmation,mots_outils,web7,174,0.0543633166934226,,18077
+confirmation,mots_outils,2zer,178,0.05292994378476336,,18077
+confirmation,mots_outils,Mikeysem,207,0.007413086910561069,,18077
+confirmation,mots_outils,R.E.D.K.,226,-0.019307430361533918,,18077
+confirmation,squelettes,ISK,2,0.25746534791309394,,18077
+confirmation,squelettes,Kodes,3,0.24572627071535538,,18077
+confirmation,squelettes,So La Lune,4,0.23509392500773396,,18077
+confirmation,squelettes,Naza,7,0.22874785999079575,,18077
+confirmation,squelettes,Roshi,8,0.21488421424715046,,18077
+confirmation,squelettes,Ninho,9,0.2126282281185954,,18077
+confirmation,squelettes,Naps,12,0.19372573027210693,,18077
+confirmation,squelettes,Graya,13,0.19001577764425664,,18077
+confirmation,squelettes,ASHE 22,18,0.18199614463845754,,18077
+confirmation,squelettes,Rimkus,21,0.1722308025784945,,18077
+confirmation,squelettes,Heuss L’enfoiré,28,0.15899952434935496,,18077
+confirmation,squelettes,Sneazzy,39,0.1451612995592444,,18077
+confirmation,squelettes,SCH,42,0.141000371405494,,18077
+confirmation,squelettes,​DA Uzi,43,0.14037253473561037,,18077
+confirmation,squelettes,Barack,51,0.13296609794637687,,18077
+confirmation,squelettes,Nakk Mendosa,55,0.12940462899286778,,18077
+confirmation,squelettes,Mokobé,57,0.12388146242586899,,18077
+confirmation,squelettes,web7,61,0.12187515665555815,,18077
+confirmation,squelettes,AM La Scampia,67,0.11765210955658587,,18077
+confirmation,squelettes,Zkr,85,0.09976030656213473,,18077
+confirmation,squelettes,Landy,91,0.0973005209738435,,18077
+confirmation,squelettes,PLK,103,0.08434044907301616,,18077
+confirmation,squelettes,Lesram,114,0.07692429550531299,,18077
+confirmation,squelettes,Benab,136,0.06325010648154308,,18077
+confirmation,squelettes,2zer,144,0.05742369007494919,,18077
+confirmation,squelettes,R.E.D.K.,153,0.052630212839932994,,18077
+confirmation,squelettes,Mikeysem,212,0.015666837818949668,,18077
+confirmation,squelettes,Guy2Bezbar,223,0.007756519471823161,,18077
+confirmation,squelettes,Sam’s,233,0.0024183659681486563,,18077
+confirmation,squelettes,Abou Tall,245,-0.006381522207151382,,18077
+confirmation,categories,Heuss L’enfoiré,1,0.36406384038271994,,18077
+confirmation,categories,ASHE 22,2,0.3528064672954072,,18077
+confirmation,categories,Naps,4,0.3146441165929545,,18077
+confirmation,categories,AM La Scampia,6,0.3031806074968731,,18077
+confirmation,categories,web7,15,0.2488672388166244,,18077
+confirmation,categories,So La Lune,20,0.23921308141285838,,18077
+confirmation,categories,Roshi,21,0.234046106526616,,18077
+confirmation,categories,Lesram,22,0.22784173634176236,,18077
+confirmation,categories,Kodes,23,0.22644020637193718,,18077
+confirmation,categories,SCH,28,0.21642584231534534,,18077
+confirmation,categories,Ninho,33,0.20989833318724854,,18077
+confirmation,categories,Rimkus,35,0.20964039659215086,,18077
+confirmation,categories,Graya,40,0.1990462970610235,,18077
+confirmation,categories,Mokobé,46,0.18058337271021216,,18077
+confirmation,categories,Sneazzy,48,0.17951799108784378,,18077
+confirmation,categories,Landy,53,0.1710109240292062,,18077
+confirmation,categories,Naza,56,0.16288185233669206,,18077
+confirmation,categories,Guy2Bezbar,63,0.14881136686308943,,18077
+confirmation,categories,Barack,64,0.14615758496749476,,18077
+confirmation,categories,​DA Uzi,65,0.14557651754108608,,18077
+confirmation,categories,ISK,82,0.12517906173695792,,18077
+confirmation,categories,Nakk Mendosa,99,0.10443722893844484,,18077
+confirmation,categories,PLK,130,0.06953547150015776,,18077
+confirmation,categories,Benab,136,0.06340414988540871,,18077
+confirmation,categories,Zkr,149,0.029885926770332225,,18077
+confirmation,categories,Abou Tall,159,0.019976085467998214,,18077
+confirmation,categories,Sam’s,176,-0.0031929113566250096,,18077
+confirmation,categories,2zer,194,-0.03528590575385963,,18077
+confirmation,categories,Mikeysem,238,-0.09335718850950941,,18077
+confirmation,categories,R.E.D.K.,301,-0.18497518956508266,,18077
+confirmation,rimes,2zer,1,0.9382583411545298,,18077
+confirmation,rimes,SCH,3,0.8991366269383695,,18077
+confirmation,rimes,Benab,4,0.8967407458797682,,18077
+confirmation,rimes,Ninho,6,0.8692272579944988,,18077
+confirmation,rimes,Abou Tall,7,0.8444794882034522,,18077
+confirmation,rimes,Guy2Bezbar,8,0.8016158009007797,,18077
+confirmation,rimes,ASHE 22,10,0.7754181605626558,,18077
+confirmation,rimes,Zkr,12,0.7668986614607118,,18077
+confirmation,rimes,So La Lune,18,0.6837214239410909,,18077
+confirmation,rimes,Barack,20,0.6764395302451859,,18077
+confirmation,rimes,Landy,27,0.6370186849919741,,18077
+confirmation,rimes,Kodes,33,0.5999070268044524,,18077
+confirmation,rimes,Roshi,48,0.41759355023522304,,18077
+confirmation,rimes,PLK,56,0.33847681185414236,,18077
+confirmation,rimes,Lesram,59,0.29050805638572474,,18077
+confirmation,rimes,Mikeysem,79,0.15769094052635013,,18077
+confirmation,rimes,Graya,106,0.037074028510057526,,18077
+confirmation,rimes,Rimkus,112,0.026233916751561073,,18077
+confirmation,rimes,R.E.D.K.,129,-0.05554965172735542,,18077
+confirmation,rimes,Heuss L’enfoiré,135,-0.06964612352128861,,18077
+confirmation,rimes,Nakk Mendosa,142,-0.09464633018364389,,18077
+confirmation,rimes,Naps,146,-0.10239616885098274,,18077
+confirmation,rimes,ISK,149,-0.11853306299970694,,18077
+confirmation,rimes,Sam’s,180,-0.24522233803401017,,18077
+confirmation,rimes,web7,206,-0.34278418371708647,,18077
+confirmation,rimes,Naza,212,-0.3775105493291635,,18077
+confirmation,rimes,AM La Scampia,232,-0.44675810388303944,,18077
+confirmation,rimes,​DA Uzi,238,-0.4602617463746644,,18077
+confirmation,rimes,Sneazzy,273,-0.6112111837483049,,18077
+confirmation,rimes,Mokobé,290,-0.6816267774024709,,18077
+confirmation,themes,Nakk Mendosa,2,0.5341211043839127,,18077
+confirmation,themes,Zkr,4,0.531973260116809,,18077
+confirmation,themes,Lesram,5,0.5265823567508152,,18077
+confirmation,themes,SCH,6,0.5236403125554722,,18077
+confirmation,themes,Sam’s,12,0.5185751952367134,,18077
+confirmation,themes,Landy,16,0.5136656730622198,,18077
+confirmation,themes,PLK,19,0.5100586011022181,,18077
+confirmation,themes,​DA Uzi,35,0.4963534658759454,,18077
+confirmation,themes,Ninho,52,0.4887189637864393,,18077
+confirmation,themes,Sneazzy,55,0.48793118426021137,,18077
+confirmation,themes,Mikeysem,65,0.48358197533725367,,18077
+confirmation,themes,Guy2Bezbar,84,0.47545956794430844,,18077
+confirmation,themes,web7,88,0.47432161868183403,,18077
+confirmation,themes,Graya,90,0.4739004172180932,,18077
+confirmation,themes,Naps,106,0.46929796583729844,,18077
+confirmation,themes,2zer,109,0.46876381988063925,,18077
+confirmation,themes,R.E.D.K.,116,0.4665389263919124,,18077
+confirmation,themes,So La Lune,141,0.4589890617285395,,18077
+confirmation,themes,Roshi,146,0.4582073301812316,,18077
+confirmation,themes,AM La Scampia,168,0.45379230696616346,,18077
+confirmation,themes,Barack,187,0.4464296981162371,,18077
+confirmation,themes,Abou Tall,202,0.44177044640840246,,18077
+confirmation,themes,Naza,203,0.44173945479216264,,18077
+confirmation,themes,ISK,220,0.4366282986896768,,18077
+confirmation,themes,Benab,222,0.43626901708061794,,18077
+confirmation,themes,Mokobé,251,0.4163594673534326,,18077
+confirmation,themes,Rimkus,259,0.4117788381659686,,18077
+confirmation,themes,Heuss L’enfoiré,264,0.40862451839255975,,18077
+confirmation,themes,ASHE 22,292,0.38383163008461696,,18077
+confirmation,themes,Kodes,306,0.3670946121359264,,18077
+confirmation,caracteres_sans_refrains,Naps,1,0.2113791580293629,,18077
+confirmation,caracteres_sans_refrains,Ninho,3,0.17150939076678226,,18077
+confirmation,caracteres_sans_refrains,Roshi,5,0.16799203683898634,,18077
+confirmation,caracteres_sans_refrains,Rimkus,6,0.16300616671278784,,18077
+confirmation,caracteres_sans_refrains,​DA Uzi,9,0.1592295234433973,,18077
+confirmation,caracteres_sans_refrains,SCH,11,0.15629142783756914,,18077
+confirmation,caracteres_sans_refrains,Graya,17,0.14666555349266974,,18077
+confirmation,caracteres_sans_refrains,Naza,23,0.1365042268305876,,18077
+confirmation,caracteres_sans_refrains,Lesram,24,0.13533675495187877,,18077
+confirmation,caracteres_sans_refrains,So La Lune,25,0.13455240616707048,,18077
+confirmation,caracteres_sans_refrains,Landy,28,0.13079102439023002,,18077
+confirmation,caracteres_sans_refrains,Kodes,34,0.12709370029610342,,18077
+confirmation,caracteres_sans_refrains,Mokobé,36,0.12457551325980062,,18077
+confirmation,caracteres_sans_refrains,ISK,37,0.12456585540115414,,18077
+confirmation,caracteres_sans_refrains,AM La Scampia,38,0.1241614329966527,,18077
+confirmation,caracteres_sans_refrains,Zkr,42,0.11995358175873852,,18077
+confirmation,caracteres_sans_refrains,Heuss L’enfoiré,43,0.11840562671947205,,18077
+confirmation,caracteres_sans_refrains,Sneazzy,47,0.1175302307405823,,18077
+confirmation,caracteres_sans_refrains,Barack,48,0.11620521100519829,,18077
+confirmation,caracteres_sans_refrains,Guy2Bezbar,77,0.09101741792749568,,18077
+confirmation,caracteres_sans_refrains,Nakk Mendosa,99,0.07669992345211193,,18077
+confirmation,caracteres_sans_refrains,Mikeysem,101,0.07558162337453612,,18077
+confirmation,caracteres_sans_refrains,Abou Tall,113,0.06977340773350814,,18077
+confirmation,caracteres_sans_refrains,PLK,115,0.06898326410935277,,18077
+confirmation,caracteres_sans_refrains,ASHE 22,127,0.06201743857780935,,18077
+confirmation,caracteres_sans_refrains,Sam’s,147,0.05023080768611446,,18077
+confirmation,caracteres_sans_refrains,web7,158,0.044577504391804045,,18077
+confirmation,caracteres_sans_refrains,2zer,166,0.03958397635953236,,18077
+confirmation,caracteres_sans_refrains,R.E.D.K.,175,0.03586121683831538,,18077
+confirmation,caracteres_sans_refrains,Benab,181,0.03364373324702595,,18077

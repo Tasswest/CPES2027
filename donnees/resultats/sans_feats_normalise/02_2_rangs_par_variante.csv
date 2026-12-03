@@ -1,0 +1,650 @@
+rep,artiste,A_naive,B_taille_controlee,C_protocole
+0,13 Block,35,3,1
+0,3010,1,1,1
+0,404Billy,11,1,1
+0,A2H,55,13,1
+0,Akhenaton,5,1,4
+0,Aladin 135,1,1,1
+0,Alkpote,1,1,1
+0,Alonzo,29,1,1
+0,Beeby,18,2,1
+0,Bekar,13,2,1
+0,Black M,49,5,1
+0,Booba,10,1,1
+0,Busta Flex,39,1,1
+0,D. Ace,59,11,1
+0,Damso,1,1,1
+0,Davodka,1,1,1
+0,Demi Portion,3,1,1
+0,Despo Rutti,5,1,1
+0,Dinos,3,1,1
+0,Disiz,10,1,1
+0,Dosseh,36,6,1
+0,Elams,9,1,1
+0,Freeze Corleone,1,1,1
+0,Furax Barbarossa,1,1,1
+0,GLK,4,1,1
+0,Georgio,11,1,1
+0,Gims,160,80,1
+0,Gradur,2,1,1
+0,Grems,1,1,1
+0,Guizmo,1,1,1
+0,Hamza,1,1,1
+0,Hatik,7,1,1
+0,Hayce Lemsi,1,1,1
+0,Hooss,1,1,1
+0,Hornet La Frappe,2,1,1
+0,IAM,3,2,1
+0,ISK,4,1,1
+0,Jarod,1,1,1
+0,Jok’Air,2,1,1
+0,Jorrdee,17,2,1
+0,Josman,1,1,1
+0,JuL,31,5,1
+0,KIK,38,10,1
+0,Kaaris,11,1,1
+0,Kamikaz,1,1,1
+0,Kekra,70,15,1
+0,Keny Arkana,2,1,1
+0,Kery James,23,2,1
+0,Koba LaD,1,1,1
+0,Kofs,1,1,1
+0,Krisy,14,3,1
+0,La Fouine,132,64,1
+0,La Fève,1,1,1
+0,Lacrim,27,1,1
+0,Lartiste,68,11,1
+0,Lefa,99,34,1
+0,Leto,5,1,1
+0,Lomepal,1,1,1
+0,Lonepsi,1,1,1
+0,Lord Esperanza,1,1,1
+0,Lucio Bukowski,1,1,1
+0,Luv Resval,1,1,1
+0,MC Solaar,1,1,1
+0,Mac Tyer,16,1,1
+0,Maes,1,1,1
+0,Mister You,2,1,1
+0,Moha La Squale,1,1,1
+0,Mysa,1,1,1
+0,Médine,3,1,1
+0,Naps,1,1,1
+0,Nekfeu,2,1,1
+0,Nessbeal,1,1,1
+0,Ninho,22,1,1
+0,Niro,34,4,1
+0,Niska,50,10,1
+0,Ol’ Kainry,2,1,1
+0,OrelSan,11,1,1
+0,Oxmo Puccino,17,2,3
+0,PLK,55,4,1
+0,RK,7,1,1
+0,Retro X,1,1,1
+0,Rockin’ Squat,12,2,1
+0,Rohff,3,1,1
+0,Roshi,1,1,1
+0,S-Crew,14,1,1
+0,SCH,1,1,1
+0,Sadek,31,1,1
+0,Salif,4,1,1
+0,Scylla,1,1,1
+0,Seth Gueko,1,1,1
+0,Sexion d’Assaut,10,1,1
+0,Sinik,2,1,1
+0,Sniper,13,1,1
+0,So La Lune,1,1,1
+0,Sofiane,41,3,1
+0,Sopico,8,1,1
+0,Soprano,11,1,1
+0,Swift Guad,1,1,1
+0,TiTo Prince,1,1,1
+0,Timal,3,1,1
+0,Vald,17,4,1
+0,YL,1,1,1
+0,Youssoupha,10,1,1
+0,Youv Dee,1,1,1
+0,Zamdane,1,1,1
+0,Zikxo,1,1,1
+0,Zkr,1,1,1
+0,​DA Uzi,1,1,1
+1,13 Block,106,37,1
+1,3010,1,1,1
+1,404Billy,2,1,1
+1,A2H,27,1,1
+1,Akhenaton,2,1,1
+1,Aladin 135,1,1,1
+1,Alkpote,1,1,1
+1,Alonzo,89,24,6
+1,Beeby,8,1,1
+1,Bekar,10,1,1
+1,Black M,15,2,1
+1,Booba,14,1,1
+1,Busta Flex,18,1,1
+1,D. Ace,84,23,1
+1,Damso,1,1,1
+1,Davodka,1,1,1
+1,Demi Portion,3,1,1
+1,Despo Rutti,2,1,1
+1,Diam’s,95,28,1
+1,Dinos,57,15,1
+1,Disiz,138,60,1
+1,Dosseh,6,1,1
+1,Elams,10,1,1
+1,Freeze Corleone,1,1,1
+1,Furax Barbarossa,1,1,1
+1,GLK,24,2,1
+1,Georgio,1,1,1
+1,Gims,73,29,12
+1,Gradur,1,1,1
+1,Grems,17,2,1
+1,Guizmo,15,1,1
+1,Hamza,5,1,1
+1,Hatik,34,1,1
+1,Hayce Lemsi,1,1,1
+1,Hooss,1,1,1
+1,Hornet La Frappe,3,1,1
+1,IAM,2,1,2
+1,ISK,4,1,1
+1,Jarod,1,1,1
+1,Jok’Air,82,22,1
+1,Jorrdee,66,29,1
+1,Josman,1,1,1
+1,JuL,1,1,1
+1,KIK,1,1,1
+1,Kaaris,12,1,1
+1,Kamikaz,1,1,1
+1,Kekra,1,1,1
+1,Keny Arkana,2,1,1
+1,Kery James,18,3,1
+1,Koba LaD,1,1,1
+1,Kofs,2,1,1
+1,Krisy,1,1,1
+1,La Fouine,187,131,1
+1,La Fève,1,1,1
+1,Lacrim,12,1,1
+1,Lartiste,67,9,1
+1,Lefa,58,9,1
+1,Leto,10,1,1
+1,Lomepal,1,1,1
+1,Lonepsi,1,1,1
+1,Lord Esperanza,1,1,1
+1,Lucio Bukowski,1,1,1
+1,Luv Resval,1,1,1
+1,MC Solaar,1,1,1
+1,Mac Tyer,79,26,1
+1,Maes,7,1,1
+1,Mister You,2,1,1
+1,Moha La Squale,1,1,1
+1,Mysa,1,1,1
+1,Médine,1,1,2
+1,Naps,1,1,1
+1,Nekfeu,23,3,3
+1,Nessbeal,1,1,1
+1,Ninho,18,1,1
+1,Niro,1,1,1
+1,Niska,1,1,1
+1,Ol’ Kainry,14,1,1
+1,OrelSan,62,18,1
+1,Oxmo Puccino,3,1,1
+1,PLK,112,34,2
+1,RK,1,1,1
+1,Retro X,1,1,1
+1,Rockin’ Squat,1,1,1
+1,Rohff,11,1,1
+1,Roshi,1,1,1
+1,S-Crew,4,2,1
+1,SCH,3,1,1
+1,Sadek,31,2,1
+1,Salif,4,1,1
+1,Scylla,1,1,1
+1,Seth Gueko,2,1,1
+1,Sexion d’Assaut,4,1,1
+1,Sinik,26,1,1
+1,Sniper,32,2,1
+1,So La Lune,1,1,1
+1,Sofiane,4,1,1
+1,Sopico,10,2,1
+1,Soprano,1,1,1
+1,Swift Guad,1,1,1
+1,TiTo Prince,28,9,1
+1,Timal,3,1,1
+1,Vald,6,1,1
+1,YL,1,1,1
+1,Youssoupha,4,1,1
+1,Youv Dee,1,1,1
+1,Zamdane,1,1,1
+1,Zikxo,2,1,1
+1,Zkr,2,1,1
+1,​DA Uzi,1,1,1
+2,13 Block,108,46,1
+2,3010,1,1,1
+2,404Billy,4,1,1
+2,A2H,2,1,1
+2,Akhenaton,2,1,1
+2,Aladin 135,3,1,1
+2,Alkpote,60,15,1
+2,Alonzo,12,1,1
+2,Beeby,16,1,1
+2,Bekar,18,2,1
+2,Black M,80,16,2
+2,Booba,30,1,1
+2,Busta Flex,31,1,1
+2,D. Ace,17,1,1
+2,Damso,1,1,1
+2,Davodka,1,1,1
+2,Demi Portion,1,1,1
+2,Despo Rutti,4,1,1
+2,Dinos,8,1,1
+2,Disiz,10,1,1
+2,Dosseh,15,2,1
+2,Elams,12,1,1
+2,Freeze Corleone,1,1,1
+2,Furax Barbarossa,1,1,1
+2,GLK,12,1,1
+2,Georgio,4,1,2
+2,Gims,15,3,2
+2,Gradur,1,1,1
+2,Grems,20,5,1
+2,Guizmo,1,1,1
+2,Hamza,2,1,1
+2,Hatik,6,1,1
+2,Hayce Lemsi,1,1,1
+2,Hooss,1,1,1
+2,Hornet La Frappe,11,1,1
+2,IAM,10,4,4
+2,ISK,1,1,1
+2,Jarod,1,1,1
+2,Jok’Air,42,6,1
+2,Jorrdee,10,1,1
+2,Josman,1,1,1
+2,JuL,2,1,1
+2,KIK,2,1,1
+2,Kaaris,49,8,1
+2,Kamikaz,1,1,1
+2,Kekra,11,1,1
+2,Keny Arkana,1,1,1
+2,Kery James,16,3,1
+2,Koba LaD,2,1,1
+2,Kofs,1,1,1
+2,Krisy,9,1,1
+2,La Fouine,115,50,3
+2,La Fève,1,1,1
+2,Lacrim,1,1,1
+2,Lartiste,27,2,1
+2,Lefa,8,1,1
+2,Leto,4,1,1
+2,Lomepal,1,1,1
+2,Lonepsi,1,1,1
+2,Lord Esperanza,1,1,1
+2,Lucio Bukowski,1,1,1
+2,Luv Resval,1,1,1
+2,MC Solaar,1,1,1
+2,Mac Tyer,2,1,1
+2,Maes,14,3,1
+2,Mister You,3,1,1
+2,Moha La Squale,1,1,1
+2,Mysa,3,1,1
+2,Médine,1,1,1
+2,Naps,1,1,1
+2,Nekfeu,19,1,1
+2,Nessbeal,1,1,1
+2,Ninho,46,5,1
+2,Niro,1,1,1
+2,Niska,10,1,1
+2,Ol’ Kainry,38,1,1
+2,OrelSan,4,1,1
+2,Oxmo Puccino,4,1,1
+2,PLK,40,2,1
+2,RK,1,1,1
+2,Retro X,1,1,1
+2,Rockin’ Squat,4,1,1
+2,Rohff,9,1,1
+2,Roshi,1,1,1
+2,S-Crew,35,4,21
+2,SCH,5,1,1
+2,Sadek,16,1,1
+2,Salif,4,1,1
+2,Scylla,1,1,1
+2,Seth Gueko,1,1,1
+2,Sexion d’Assaut,5,1,1
+2,Sinik,93,45,1
+2,Sniper,52,7,3
+2,So La Lune,1,1,1
+2,Sofiane,1,1,1
+2,Sopico,8,1,1
+2,Soprano,62,12,1
+2,Swift Guad,1,1,1
+2,TiTo Prince,18,2,1
+2,Timal,3,1,1
+2,Vald,11,1,1
+2,YL,1,1,1
+2,Youssoupha,31,2,1
+2,Youv Dee,7,1,1
+2,Zamdane,1,1,1
+2,Zikxo,2,1,1
+2,Zkr,2,1,1
+2,​DA Uzi,1,1,1
+3,13 Block,53,9,1
+3,3010,1,1,1
+3,404Billy,4,1,1
+3,A2H,31,3,1
+3,Akhenaton,5,2,2
+3,Aladin 135,1,1,1
+3,Alkpote,1,1,1
+3,Alonzo,50,7,2
+3,Beeby,1,1,1
+3,Bekar,10,1,1
+3,Black M,68,18,1
+3,Booba,2,1,1
+3,Busta Flex,1,1,1
+3,D. Ace,34,4,1
+3,Damso,19,2,1
+3,Davodka,1,1,1
+3,Demi Portion,1,1,1
+3,Despo Rutti,2,1,1
+3,Dinos,8,1,1
+3,Disiz,1,1,1
+3,Dosseh,80,20,1
+3,Elams,3,1,1
+3,Freeze Corleone,1,1,1
+3,Furax Barbarossa,1,1,1
+3,GLK,7,1,1
+3,Georgio,2,1,1
+3,Gims,9,1,3
+3,Gradur,1,1,1
+3,Grems,31,4,1
+3,Guizmo,3,1,1
+3,Hamza,2,1,1
+3,Hatik,7,2,1
+3,Hayce Lemsi,1,1,1
+3,Hooss,4,1,1
+3,Hornet La Frappe,109,47,1
+3,IAM,2,1,1
+3,ISK,4,1,1
+3,Jarod,29,2,1
+3,Jok’Air,54,8,1
+3,Jorrdee,7,1,1
+3,Josman,21,5,1
+3,JuL,23,4,1
+3,KIK,49,14,1
+3,Kaaris,2,1,1
+3,Kamikaz,1,1,1
+3,Kekra,125,48,1
+3,Keny Arkana,1,1,1
+3,Kery James,27,3,1
+3,Koba LaD,3,1,1
+3,Kofs,1,1,1
+3,Krisy,2,1,1
+3,La Fouine,48,6,1
+3,La Fève,1,1,1
+3,Lacrim,6,1,1
+3,Lartiste,3,1,4
+3,Lefa,124,51,1
+3,Leto,8,1,1
+3,Lomepal,1,1,1
+3,Lonepsi,1,1,1
+3,Lord Esperanza,1,1,1
+3,Lucio Bukowski,1,1,1
+3,Luv Resval,1,1,1
+3,MC Solaar,1,1,1
+3,Mac Tyer,31,5,1
+3,Maes,1,1,1
+3,Mister You,13,1,1
+3,Moha La Squale,1,1,1
+3,Mysa,1,1,1
+3,Médine,18,3,1
+3,Naps,1,1,1
+3,Nekfeu,19,1,1
+3,Nessbeal,1,1,1
+3,Ninho,39,3,1
+3,Niro,62,11,1
+3,Niska,4,1,1
+3,Ol’ Kainry,7,2,1
+3,OrelSan,1,1,1
+3,Oxmo Puccino,6,1,1
+3,PLK,6,1,1
+3,RK,1,1,1
+3,Retro X,1,1,1
+3,Rockin’ Squat,1,1,1
+3,Rohff,32,6,1
+3,Roshi,1,1,1
+3,S-Crew,16,2,1
+3,SCH,1,1,1
+3,Sadek,98,27,1
+3,Salif,8,1,1
+3,Scylla,1,1,1
+3,Seth Gueko,2,1,1
+3,Sexion d’Assaut,66,19,6
+3,Sinik,6,1,1
+3,Sniper,25,2,12
+3,So La Lune,1,1,1
+3,Sofiane,22,1,1
+3,Sopico,10,1,1
+3,Soprano,35,3,1
+3,Swift Guad,1,1,1
+3,TiTo Prince,7,1,1
+3,Timal,3,1,1
+3,Vald,21,1,1
+3,YL,1,1,1
+3,Youssoupha,11,2,1
+3,Youv Dee,1,1,1
+3,Zamdane,1,1,1
+3,Zikxo,1,1,1
+3,Zkr,2,1,1
+3,​DA Uzi,1,1,1
+4,13 Block,28,1,1
+4,3010,7,1,1
+4,404Billy,5,1,1
+4,A2H,2,1,1
+4,Akhenaton,3,1,1
+4,Aladin 135,2,1,1
+4,Alkpote,3,1,1
+4,Alonzo,28,1,1
+4,Beeby,2,1,1
+4,Bekar,25,2,1
+4,Black M,46,4,1
+4,Booba,4,1,1
+4,Busta Flex,20,1,1
+4,D. Ace,40,7,1
+4,Damso,4,1,1
+4,Davodka,1,1,1
+4,Demi Portion,5,1,1
+4,Despo Rutti,7,1,1
+4,Dinos,18,2,1
+4,Disiz,50,4,1
+4,Dosseh,5,1,1
+4,Elams,5,1,1
+4,Freeze Corleone,1,1,1
+4,Furax Barbarossa,1,1,1
+4,GLK,5,1,1
+4,Georgio,11,2,1
+4,Gims,16,1,1
+4,Gradur,2,1,1
+4,Grems,1,1,1
+4,Guizmo,5,1,1
+4,Hamza,2,1,1
+4,Hatik,11,1,1
+4,Hayce Lemsi,1,1,1
+4,Hooss,1,1,1
+4,Hornet La Frappe,14,1,1
+4,IAM,3,1,2
+4,ISK,6,1,1
+4,Jarod,4,1,1
+4,Jok’Air,27,3,1
+4,Jorrdee,2,1,1
+4,Josman,5,1,1
+4,JuL,3,1,1
+4,KIK,20,5,1
+4,Kaaris,7,1,1
+4,Kamikaz,1,1,1
+4,Kekra,4,1,1
+4,Keny Arkana,3,1,1
+4,Kery James,31,10,1
+4,Koba LaD,1,1,1
+4,Kofs,1,1,1
+4,Krisy,4,1,1
+4,La Fouine,132,68,1
+4,La Fève,1,1,1
+4,Lacrim,36,3,1
+4,Lartiste,18,1,1
+4,Lefa,74,15,1
+4,Leto,3,2,1
+4,Lomepal,1,1,1
+4,Lonepsi,1,1,1
+4,Lord Esperanza,1,1,1
+4,Lucio Bukowski,1,1,1
+4,Luv Resval,1,1,1
+4,MC Solaar,1,1,1
+4,Mac Tyer,18,2,1
+4,Maes,2,1,1
+4,Mister You,6,1,1
+4,Moha La Squale,1,1,1
+4,Mysa,1,1,1
+4,Médine,2,1,1
+4,Naps,1,1,1
+4,Nekfeu,14,1,1
+4,Nessbeal,1,1,1
+4,Ninho,55,6,1
+4,Niro,21,3,1
+4,Niska,42,5,1
+4,Ol’ Kainry,25,2,1
+4,OrelSan,14,1,2
+4,Oxmo Puccino,4,1,1
+4,PLK,37,4,1
+4,RK,14,1,1
+4,Retro X,1,1,1
+4,Rockin’ Squat,11,1,1
+4,Rohff,5,1,1
+4,Roshi,1,1,1
+4,S-Crew,31,2,1
+4,SCH,1,1,1
+4,Sadek,16,1,1
+4,Salif,6,1,1
+4,Scylla,1,1,1
+4,Seth Gueko,1,1,1
+4,Sexion d’Assaut,4,1,1
+4,Sinik,111,56,1
+4,Sniper,14,1,4
+4,So La Lune,1,1,1
+4,Sofiane,27,2,1
+4,Sopico,8,1,1
+4,Soprano,36,5,1
+4,Swift Guad,4,1,1
+4,TiTo Prince,16,3,1
+4,Timal,3,1,1
+4,Vald,34,5,1
+4,YL,1,1,1
+4,Youssoupha,50,12,1
+4,Youv Dee,1,1,1
+4,Zamdane,1,1,1
+4,Zikxo,1,1,1
+4,Zkr,2,1,1
+4,​DA Uzi,1,1,1
+5,13 Block,56,10,1
+5,3010,1,1,1
+5,404Billy,7,1,1
+5,A2H,1,1,1
+5,Akhenaton,4,1,1
+5,Aladin 135,1,1,1
+5,Alkpote,1,1,1
+5,Alonzo,34,2,2
+5,Beeby,6,1,1
+5,Bekar,18,2,1
+5,Black M,104,31,1
+5,Booba,9,1,1
+5,Busta Flex,47,4,1
+5,D. Ace,56,8,1
+5,Damso,1,1,1
+5,Davodka,1,1,1
+5,Demi Portion,1,1,1
+5,Despo Rutti,2,1,1
+5,Dinos,45,11,1
+5,Disiz,64,16,1
+5,Dosseh,7,1,1
+5,Elams,21,1,1
+5,Freeze Corleone,1,1,1
+5,Furax Barbarossa,1,1,1
+5,GLK,6,1,1
+5,Georgio,21,4,1
+5,Gims,35,2,3
+5,Gradur,1,1,1
+5,Grems,1,1,1
+5,Guizmo,5,1,1
+5,Hamza,2,1,1
+5,Hatik,5,1,1
+5,Hayce Lemsi,3,1,1
+5,Hooss,1,1,1
+5,Hornet La Frappe,9,1,1
+5,IAM,2,1,1
+5,ISK,11,1,1
+5,Jarod,1,1,1
+5,Jok’Air,17,2,1
+5,Jorrdee,4,1,1
+5,Josman,1,1,1
+5,JuL,29,4,1
+5,KIK,9,1,1
+5,Kaaris,5,1,1
+5,Kamikaz,1,1,1
+5,Kekra,50,5,1
+5,Keny Arkana,4,1,1
+5,Kery James,3,1,1
+5,Koba LaD,3,1,1
+5,Kofs,1,1,1
+5,Krisy,13,1,1
+5,La Fouine,120,50,1
+5,La Fève,1,1,1
+5,Lacrim,3,1,1
+5,Lartiste,14,1,2
+5,Lefa,43,5,1
+5,Leto,12,1,1
+5,Lomepal,1,1,1
+5,Lonepsi,1,1,1
+5,Lord Esperanza,2,1,1
+5,Lucio Bukowski,1,1,1
+5,Luv Resval,1,1,1
+5,MC Solaar,2,1,1
+5,Mac Tyer,9,2,1
+5,Maes,1,1,1
+5,Mister You,3,1,1
+5,Moha La Squale,1,1,1
+5,Mysa,1,1,1
+5,Médine,1,1,1
+5,Naps,1,1,1
+5,Nekfeu,14,3,1
+5,Nessbeal,1,1,1
+5,Ninho,3,1,1
+5,Niro,5,1,1
+5,Niska,5,1,1
+5,Ol’ Kainry,9,1,1
+5,OrelSan,30,5,1
+5,Oxmo Puccino,7,1,1
+5,PLK,32,3,1
+5,RK,1,1,1
+5,Retro X,1,1,1
+5,Rockin’ Squat,1,1,1
+5,Rohff,16,2,1
+5,Roshi,1,1,1
+5,S-Crew,31,3,5
+5,SCH,16,1,1
+5,Sadek,51,11,1
+5,Salif,38,8,1
+5,Scylla,1,1,1
+5,Seth Gueko,2,1,1
+5,Sexion d’Assaut,13,1,1
+5,Sinik,32,6,1
+5,Sniper,81,31,4
+5,So La Lune,1,1,1
+5,Sofiane,19,1,1
+5,Sopico,4,1,1
+5,Soprano,2,1,1
+5,Swift Guad,1,1,1
+5,TiTo Prince,10,1,1
+5,Timal,4,1,1
+5,Vald,8,1,1
+5,YL,1,1,1
+5,Youssoupha,1,1,1
+5,Youv Dee,2,1,1
+5,Zamdane,1,1,1
+5,Zikxo,1,1,1
+5,Zkr,1,1,1
+5,​DA Uzi,1,1,1

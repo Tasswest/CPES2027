@@ -1,0 +1,50 @@
+[
+  {
+    "TP": 58,
+    "FN": 10,
+    "FP": 1599,
+    "TN": 18395,
+    "cible": "web7",
+    "n_positifs": 68,
+    "n_autres": 19994,
+    "rappel": 0.8529411764705882,
+    "specificite": 0.9200260078023407,
+    "exactitude": 0.9197986242647792,
+    "exactitude_equilibree": 0.8864835921364644,
+    "precision": 0.03500301750150875,
+    "reference_toujours_autre": 0.9966105074269763,
+    "rappel_IC95": [
+      0.7461365850705295,
+      0.9271599485212578
+    ],
+    "FPR_IC95": [
+      0.07625038732486462,
+      0.08382026263069585
+    ],
+    "cent_pour_cent_observe": false
+  },
+  {
+    "TP": 7,
+    "FN": 3,
+    "FP": 449,
+    "TN": 19545,
+    "cible": "Mikeysem",
+    "n_positifs": 10,
+    "n_autres": 19994,
+    "rappel": 0.7,
+    "specificite": 0.9775432629788937,
+    "exactitude": 0.9774045190961808,
+    "exactitude_equilibree": 0.8387716314894469,
+    "precision": 0.015350877192982455,
+    "reference_toujours_autre": 0.999500099980004,
+    "rappel_IC95": [
+      0.3475471499400027,
+      0.9332604888222655
+    ],
+    "FPR_IC95": [
+      0.020447685961870077,
+      0.02460625390697418
+    ],
+    "cent_pour_cent_observe": false
+  }
+]

@@ -1,0 +1,24 @@
+DETECTION WEB7 / AUTRES ET MIKEYSEM / AUTRES
+Validation imbriquée : 3 plis externes, 3 plis internes.
+Ziak réservé ; aucune application automatique.
+
+web7
+Chansons positives : 68 ; autres : 19994
+TP=58 FN=10 FP=1599 TN=18395
+Rappel=85.29% ; spécificité=92.00% ; précision=3.50%
+Exactitude équilibrée=88.65% ; exactitude brute=91.98%
+Référence toujours-autre=99.66%
+100 % observé dans cette validation : False
+
+Mikeysem
+Chansons positives : 10 ; autres : 19994
+TP=7 FN=3 FP=449 TN=19545
+Rappel=70.00% ; spécificité=97.75% ; précision=1.54%
+Exactitude équilibrée=83.88% ; exactitude brute=97.74%
+Référence toujours-autre=99.95%
+100 % observé dans cette validation : False
+
+Les chansons positives sont séparées, pas nécessairement leurs albums ou transcripteurs.
+Mikeysem possède un corpus très petit et partiellement transcrit : le style peut être confondu avec la source.
+Les n-grammes pondérés sont exportés pour examiner ces artefacts.
+Une classification positive de Ziak serait une compatibilité avec ce détecteur, pas une preuve d’identité.

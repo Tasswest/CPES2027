@@ -1,0 +1,10 @@
+,0
+lr_paires,0.580030217556882
+lr_chaque_artiste_pese_1,0.6988285272024358
+lr_boot_artistes_q05,0.4240069074883368
+lr_boot_artistes_mediane,0.5902847752837961
+lr_boot_artistes_q95,0.8065942760251289
+part_boot_lr_inf_1,0.999
+n_artistes_meme_auteur,119.0
+n_paires_meme_auteur,662.0
+percentile_meme_auteur_poids_artiste,0.928375409993057

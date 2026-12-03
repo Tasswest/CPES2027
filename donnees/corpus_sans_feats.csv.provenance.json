@@ -1,0 +1,16 @@
+{
+  "version": "2026-11-18.1",
+  "variante": "nettoyage",
+  "scope": "cache",
+  "code_sha256": "c5f714ac9f01fa0f464ad156156d25a0d67b400ca4c981af66b040746ac7e226",
+  "entrees": {
+    "ziak_integrite.py": "4e4386ccf8c326b078c985b4becbb7d56e8652a414693d2164c568762a7ee4f7",
+    "donnees/RapFr.csv": "6f81c3058ff125b13eefb83d1ca09a8e49bf27e872a3ed5f97235c9edce11686",
+    "donnees/corpus.csv": "absent",
+    "donnees/genius/corpus_balises.jsonl": "162853ae4cacf922d403a9ef9e74bd74302bfe4d72a60e5ab524bb58b74e8daf"
+  },
+  "signature": "0271ac503965f7eed98f56ae244a5d2c4217a8f55791d6b3d4f716182a2287c1",
+  "sorties": {
+    "donnees/corpus_sans_feats.csv": "52acc78d83de4bb3c4b7ae058580b1800532653e3d51d7b92c48f5dc962ebb06"
+  }
+}

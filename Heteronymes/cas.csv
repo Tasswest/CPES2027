@@ -1,0 +1,13 @@
+# Phases nommées de chaque artiste étudié. Une chanson hors de toute phase (année de transition) est écartée.
+# titres : si renseigné, la phase est définie par ces titres (séparés par |) et non par les années.
+# type : 1 = changement cosmétique du nom ; 2 = nouvelle persona successive ; 3 = hétéronyme simultané.
+artiste,phase,nom,annee_debut,annee_fin,titres,type,source
+Gims,Maître Gims,Maître Gims,2005,2018,,1,"Annonce du nom Gims en 2019 (presse, CNews 2024)"
+Gims,Gims,Gims,2019,2025,,1,"idem"
+Ateyaba,Joke,Joke,2009,2017,,2,"Abandon de Joke pour son prénom Ateyaba (presse rap, intrld.com)"
+Ateyaba,Ateyaba,Ateyaba,2018,2025,,2,"idem ; coupure 2018 reprise de la validation d'alias"
+Dinos,Dinos Punchlinovic,Dinos Punchlinovic,2011,2016,,1,"Wikipedia : pseudonyme raccourci en Dinos ; date exacte non sourcée, 2017 écartée comme transition"
+Dinos,Dinos,Dinos,2018,2025,,1,"idem ; Imany (2018) sous le nom Dinos"
+Disiz,Disiz la Peste,Disiz la Peste,1999,2009,,2,"Wikipedia/Wikimonde : fin du rap annoncée en 2009 (Disiz the End)"
+Disiz,Peter Punk,Disiz Peter Punk,2010,2010,Dans le ventre du crocodile|Les Monstres|Paradoxe|Faire la mer|Rien comme les autres|Yeah Yeah Yeah|Trans-Mauritania|La Luciole|Jolies Planètes,2,"Album rock Dans le ventre du crocodile (2010) sous Disiz Peter Punk"
+Disiz,Disiz,Disiz,2012,2025,,2,"Retour au rap avec Lucide (2012)"

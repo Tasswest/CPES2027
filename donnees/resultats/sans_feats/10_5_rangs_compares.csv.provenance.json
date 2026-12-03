@@ -1,0 +1,34 @@
+{
+  "version": "2026-11-18.1",
+  "variante": "sans_feats",
+  "scope": "analyse",
+  "code_sha256": "3a7bedcc943466c4f3d916eb9193af9c030d86bc3a32176957dbc6dfbe0f7d53",
+  "entrees": {
+    "ziak_integrite.py": "4e4386ccf8c326b078c985b4becbb7d56e8652a414693d2164c568762a7ee4f7",
+    "donnees/RapFr.csv": "6f81c3058ff125b13eefb83d1ca09a8e49bf27e872a3ed5f97235c9edce11686",
+    "donnees/corpus.csv": "absent",
+    "donnees/genius/corpus_balises.jsonl": "162853ae4cacf922d403a9ef9e74bd74302bfe4d72a60e5ab524bb58b74e8daf",
+    "donnees/corpus_sans_feats.csv": "52acc78d83de4bb3c4b7ae058580b1800532653e3d51d7b92c48f5dc962ebb06",
+    "donnees/genius/mikeysem_raw.json": "06b0a10ad0082edcb07a0ed08478336119d65a1efe14170e1c87919af6dc4b26",
+    "donnees/genius/web7_raw.json": "8affaac23987731c6bb276a2be2a57d55bce92fa46a1a5cc5a6b69986d36db95",
+    "donnees/genius/ziak_raw.json": "9bd778319345ffa1b2802e7bceebcbe7dc2434558b51a372b0da4f6160637555",
+    "donnees/genius/prochains_heritiers_raw.json": "absent",
+    "donnees/transcriptions_mikeysem/affaires.txt": "d7e217dde952ba73b0ecac327c14bc5530e7da848550465ef8d504cca715d932",
+    "donnees/transcriptions_mikeysem/gang.txt": "e1b7d57cff9da010df95245078979ffeb933b27dac565daae6f3258f8e3ccc66",
+    "donnees/transcriptions_mikeysem/kandisha.txt": "d73b3c89d0d13ee955c15b0adec2924fc2b70d1ae26014e154f3c208ec56378e",
+    "donnees/transcriptions_mikeysem/la_piqure.txt": "2fb749e5d51cb48734332f86a192ba3e41f7d8e3e7e5d39c147e805bd97a9cbb",
+    "donnees/transcriptions_mikeysem/la_planque.txt": "47655a0c9717b09a987f7bc87c86c8817dcba4e48db73d11e2478e5eff1f3366",
+    "donnees/transcriptions_mikeysem/mojo.txt": "5805ddddefe2ac37383218346ee382af07c8d1ea5c70ee58278ed0abc313792b",
+    "donnees/transcriptions_mikeysem/mona_lisa.txt": "46fa2aa85625f7dc4969bab177e60343b424e91a23193e27c253bec987d3f5bb",
+    "donnees/transcriptions_mikeysem/uber.txt": "5fe5c64cece7ee3376e8b15cf68267f1d06ee2a8e6143e568d9a8353184c1a4b",
+    "donnees/resultats/15_3_credits_auteurs_ziak.csv": "32bd6ff5429ec0dedf1732b21917801fe496094db2011c4910f35c6c37621198"
+  },
+  "signature": "e43a3f2847ca6cea8b8342edb88053efee7ec2daa4e20e73146de069167fce2a",
+  "sorties": {
+    "donnees/resultats/sans_feats/10_1_validation_petite_taille.csv": "b356a3493eb2b0032b9f32b5147b067b8d3135a3a25916361d1b49ee3cbceaed",
+    "donnees/resultats/sans_feats/10_2_rang_mikeysem.csv": "95dbdb0217526c8e2ba5cfce40645a034cf321ef111d4be4f188ffe3bc7fa478",
+    "donnees/resultats/sans_feats/10_3_seuils_petite_taille.csv": "753977bcc5c066c953fcbbfaff41d91df5853adfe2f0fec1a715ddfa601788e8",
+    "donnees/resultats/sans_feats/10_4_imposteurs.csv": "2616aa9e182a3e474c4b2d3776dc904ce607c9c0fec5202eef6649fd3a64cf5b",
+    "donnees/resultats/sans_feats/10_5_rangs_compares.csv": "b613a3ffc06dcb8cb35b163d71c3a300ecc4c13626ad2526bac110acaddb5020"
+  }
+}

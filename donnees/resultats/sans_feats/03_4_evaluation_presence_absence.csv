@@ -1,0 +1,273 @@
+artist,features,metric,condition,sep_top1,prediction,correct
+3010,char,burrows_delta,H0_jumeau_absent,-2.2711577119474153,H0,True
+3010,char,burrows_delta,H1_jumeau_present,-2.607926376099959,H1,True
+A2H,char,burrows_delta,H0_jumeau_absent,-2.078832273000771,H0,True
+A2H,char,burrows_delta,H1_jumeau_present,-2.957181599263458,H1,True
+Aladin 135,char,burrows_delta,H0_jumeau_absent,-2.4945200435794757,H1,False
+Aladin 135,char,burrows_delta,H1_jumeau_present,-3.3901270704872304,H1,True
+Alkpote,char,burrows_delta,H0_jumeau_absent,-2.003147847798213,H0,True
+Alkpote,char,burrows_delta,H1_jumeau_present,-2.8152903651914825,H1,True
+Alonzo,char,burrows_delta,H0_jumeau_absent,-2.1641226988385927,H0,True
+Alonzo,char,burrows_delta,H1_jumeau_present,-2.2226826689771797,H0,False
+Busta Flex,char,burrows_delta,H0_jumeau_absent,-2.0076606003847735,H0,True
+Busta Flex,char,burrows_delta,H1_jumeau_present,-2.2269638108836776,H0,False
+Disiz,char,burrows_delta,H0_jumeau_absent,-2.106097193959895,H0,True
+Disiz,char,burrows_delta,H1_jumeau_present,-2.33315037033112,H0,False
+Freeze Corleone,char,burrows_delta,H0_jumeau_absent,-2.4465069002653537,H0,True
+Freeze Corleone,char,burrows_delta,H1_jumeau_present,-4.5140472221402375,H1,True
+Grems,char,burrows_delta,H0_jumeau_absent,-2.0643010401537936,H0,True
+Grems,char,burrows_delta,H1_jumeau_present,-2.2841499458725445,H0,False
+Guizmo,char,burrows_delta,H0_jumeau_absent,-2.0112263459252295,H0,True
+Guizmo,char,burrows_delta,H1_jumeau_present,-2.932246686451775,H1,True
+Hatik,char,burrows_delta,H0_jumeau_absent,-2.2586672688358314,H0,True
+Hatik,char,burrows_delta,H1_jumeau_present,-2.664568022790589,H1,True
+Hayce Lemsi,char,burrows_delta,H0_jumeau_absent,-1.9995295300631017,H0,True
+Hayce Lemsi,char,burrows_delta,H1_jumeau_present,-3.2166277778475125,H1,True
+Hooss,char,burrows_delta,H0_jumeau_absent,-2.3068753207022357,H0,True
+Hooss,char,burrows_delta,H1_jumeau_present,-3.2933185507056684,H1,True
+Jorrdee,char,burrows_delta,H0_jumeau_absent,-2.2275856264351814,H0,True
+Jorrdee,char,burrows_delta,H1_jumeau_present,-2.5541347745985314,H1,True
+Keny Arkana,char,burrows_delta,H0_jumeau_absent,-2.422386391079285,H0,True
+Keny Arkana,char,burrows_delta,H1_jumeau_present,-2.6934085670104433,H1,True
+Kofs,char,burrows_delta,H0_jumeau_absent,-2.6863978106964264,H1,False
+Kofs,char,burrows_delta,H1_jumeau_present,-4.315726127228265,H1,True
+La Fouine,char,burrows_delta,H0_jumeau_absent,-2.0468683582398723,H0,True
+La Fouine,char,burrows_delta,H1_jumeau_present,-2.040155595568932,H0,False
+Leto,char,burrows_delta,H0_jumeau_absent,-2.096003648208571,H0,True
+Leto,char,burrows_delta,H1_jumeau_present,-3.1567937623884577,H1,True
+MC Solaar,char,burrows_delta,H0_jumeau_absent,-2.2061696403564723,H0,True
+MC Solaar,char,burrows_delta,H1_jumeau_present,-3.2369039319579316,H1,True
+Mac Tyer,char,burrows_delta,H0_jumeau_absent,-2.0074471148126687,H0,True
+Mac Tyer,char,burrows_delta,H1_jumeau_present,-2.2190775571397694,H0,False
+Mysa,char,burrows_delta,H0_jumeau_absent,-2.1242872763392744,H0,True
+Mysa,char,burrows_delta,H1_jumeau_present,-3.1478275489675593,H1,True
+Médine,char,burrows_delta,H0_jumeau_absent,-2.1957993143360843,H0,True
+Médine,char,burrows_delta,H1_jumeau_present,-2.610749591166943,H1,True
+Niro,char,burrows_delta,H0_jumeau_absent,-2.062781966572204,H0,True
+Niro,char,burrows_delta,H1_jumeau_present,-2.7680812107299286,H1,True
+Niska,char,burrows_delta,H0_jumeau_absent,-1.9382336911206461,H0,True
+Niska,char,burrows_delta,H1_jumeau_present,-2.9470901432522987,H1,True
+OrelSan,char,burrows_delta,H0_jumeau_absent,-2.041809069474348,H0,True
+OrelSan,char,burrows_delta,H1_jumeau_present,-3.056052092443829,H1,True
+RK,char,burrows_delta,H0_jumeau_absent,-2.1167936196668853,H0,True
+RK,char,burrows_delta,H1_jumeau_present,-2.48251072624214,H1,True
+Rockin’ Squat,char,burrows_delta,H0_jumeau_absent,-2.1834050229174458,H0,True
+Rockin’ Squat,char,burrows_delta,H1_jumeau_present,-2.762043808811927,H1,True
+Roshi,char,burrows_delta,H0_jumeau_absent,-1.932633949212176,H0,True
+Roshi,char,burrows_delta,H1_jumeau_present,-3.4366147847073174,H1,True
+S-Crew,char,burrows_delta,H0_jumeau_absent,-2.329016356557441,H0,True
+S-Crew,char,burrows_delta,H1_jumeau_present,-2.353809334292406,H0,False
+Sadek,char,burrows_delta,H0_jumeau_absent,-2.096288330185326,H0,True
+Sadek,char,burrows_delta,H1_jumeau_present,-2.2791997247903124,H0,False
+Seth Gueko,char,burrows_delta,H0_jumeau_absent,-2.009752723058856,H0,True
+Seth Gueko,char,burrows_delta,H1_jumeau_present,-3.0932447294309666,H1,True
+TiTo Prince,char,burrows_delta,H0_jumeau_absent,-2.0208834719750675,H0,True
+TiTo Prince,char,burrows_delta,H1_jumeau_present,-2.617019168777251,H1,True
+Timal,char,burrows_delta,H0_jumeau_absent,-2.073986467030123,H0,True
+Timal,char,burrows_delta,H1_jumeau_present,-3.025231282730328,H1,True
+Youssoupha,char,burrows_delta,H0_jumeau_absent,-1.9979292419752757,H0,True
+Youssoupha,char,burrows_delta,H1_jumeau_present,-2.493480120952179,H1,True
+3010,char,cosine_delta,H0_jumeau_absent,-3.096243083092987,H0,True
+3010,char,cosine_delta,H1_jumeau_present,-6.435513572150876,H1,True
+A2H,char,cosine_delta,H0_jumeau_absent,-2.6413265249463564,H0,True
+A2H,char,cosine_delta,H1_jumeau_present,-5.914142508250931,H1,True
+Aladin 135,char,cosine_delta,H0_jumeau_absent,-3.622010174969767,H1,False
+Aladin 135,char,cosine_delta,H1_jumeau_present,-5.41487750581774,H1,True
+Alkpote,char,cosine_delta,H0_jumeau_absent,-2.999959337852907,H0,True
+Alkpote,char,cosine_delta,H1_jumeau_present,-7.786308405347947,H1,True
+Alonzo,char,cosine_delta,H0_jumeau_absent,-3.0423282198084065,H0,True
+Alonzo,char,cosine_delta,H1_jumeau_present,-3.774504157404303,H1,True
+Busta Flex,char,cosine_delta,H0_jumeau_absent,-3.4036585154449623,H0,True
+Busta Flex,char,cosine_delta,H1_jumeau_present,-5.8891008544945525,H1,True
+Disiz,char,cosine_delta,H0_jumeau_absent,-2.568274351166312,H0,True
+Disiz,char,cosine_delta,H1_jumeau_present,-4.256029348976851,H1,True
+Freeze Corleone,char,cosine_delta,H0_jumeau_absent,-3.4639157882058065,H0,True
+Freeze Corleone,char,cosine_delta,H1_jumeau_present,-9.291105642871496,H1,True
+Grems,char,cosine_delta,H0_jumeau_absent,-3.0667503680381722,H0,True
+Grems,char,cosine_delta,H1_jumeau_present,-4.600186396386515,H1,True
+Guizmo,char,cosine_delta,H0_jumeau_absent,-2.3622141089172772,H0,True
+Guizmo,char,cosine_delta,H1_jumeau_present,-5.068294389234487,H1,True
+Hatik,char,cosine_delta,H0_jumeau_absent,-2.627382860040938,H0,True
+Hatik,char,cosine_delta,H1_jumeau_present,-3.5194515395540256,H0,False
+Hayce Lemsi,char,cosine_delta,H0_jumeau_absent,-3.0976814062028666,H0,True
+Hayce Lemsi,char,cosine_delta,H1_jumeau_present,-5.094936846541569,H1,True
+Hooss,char,cosine_delta,H0_jumeau_absent,-2.420604102976136,H0,True
+Hooss,char,cosine_delta,H1_jumeau_present,-5.412696687939299,H1,True
+Jorrdee,char,cosine_delta,H0_jumeau_absent,-3.3422759450797104,H0,True
+Jorrdee,char,cosine_delta,H1_jumeau_present,-4.422433136051721,H1,True
+Keny Arkana,char,cosine_delta,H0_jumeau_absent,-2.8830424671856525,H0,True
+Keny Arkana,char,cosine_delta,H1_jumeau_present,-3.5952448699303297,H0,False
+Kofs,char,cosine_delta,H0_jumeau_absent,-3.044322731415668,H0,True
+Kofs,char,cosine_delta,H1_jumeau_present,-5.894595756360294,H1,True
+La Fouine,char,cosine_delta,H0_jumeau_absent,-2.983809044437143,H0,True
+La Fouine,char,cosine_delta,H1_jumeau_present,-4.349491897877935,H1,True
+Leto,char,cosine_delta,H0_jumeau_absent,-2.7679260717926715,H0,True
+Leto,char,cosine_delta,H1_jumeau_present,-6.018616965928848,H1,True
+MC Solaar,char,cosine_delta,H0_jumeau_absent,-2.7248205985018097,H0,True
+MC Solaar,char,cosine_delta,H1_jumeau_present,-4.58750772586815,H1,True
+Mac Tyer,char,cosine_delta,H0_jumeau_absent,-2.484556129866768,H0,True
+Mac Tyer,char,cosine_delta,H1_jumeau_present,-3.5118285761221957,H0,False
+Mysa,char,cosine_delta,H0_jumeau_absent,-2.819754404434449,H0,True
+Mysa,char,cosine_delta,H1_jumeau_present,-3.854919776073827,H1,True
+Médine,char,cosine_delta,H0_jumeau_absent,-2.9864489903223412,H0,True
+Médine,char,cosine_delta,H1_jumeau_present,-3.336673566070201,H0,False
+Niro,char,cosine_delta,H0_jumeau_absent,-2.5051073271437017,H0,True
+Niro,char,cosine_delta,H1_jumeau_present,-4.585692531208714,H1,True
+Niska,char,cosine_delta,H0_jumeau_absent,-2.59294900054309,H0,True
+Niska,char,cosine_delta,H1_jumeau_present,-4.983665392888113,H1,True
+OrelSan,char,cosine_delta,H0_jumeau_absent,-3.3926753718597595,H0,True
+OrelSan,char,cosine_delta,H1_jumeau_present,-5.438118381368845,H1,True
+RK,char,cosine_delta,H0_jumeau_absent,-2.126353374830992,H0,True
+RK,char,cosine_delta,H1_jumeau_present,-3.1976760788198946,H0,False
+Rockin’ Squat,char,cosine_delta,H0_jumeau_absent,-3.563925819806978,H0,True
+Rockin’ Squat,char,cosine_delta,H1_jumeau_present,-4.348152250334445,H1,True
+Roshi,char,cosine_delta,H0_jumeau_absent,-2.233934942373741,H0,True
+Roshi,char,cosine_delta,H1_jumeau_present,-4.999684366412502,H1,True
+S-Crew,char,cosine_delta,H0_jumeau_absent,-2.9135911725446655,H0,True
+S-Crew,char,cosine_delta,H1_jumeau_present,-3.3405605391259554,H0,False
+Sadek,char,cosine_delta,H0_jumeau_absent,-3.0353807293703716,H0,True
+Sadek,char,cosine_delta,H1_jumeau_present,-4.264390469082572,H1,True
+Seth Gueko,char,cosine_delta,H0_jumeau_absent,-2.543290536308105,H0,True
+Seth Gueko,char,cosine_delta,H1_jumeau_present,-5.074158271420176,H1,True
+TiTo Prince,char,cosine_delta,H0_jumeau_absent,-2.9291911401965267,H0,True
+TiTo Prince,char,cosine_delta,H1_jumeau_present,-4.971910681420723,H1,True
+Timal,char,cosine_delta,H0_jumeau_absent,-2.570915219646685,H0,True
+Timal,char,cosine_delta,H1_jumeau_present,-4.2929741475299,H1,True
+Youssoupha,char,cosine_delta,H0_jumeau_absent,-2.6363066103689374,H0,True
+Youssoupha,char,cosine_delta,H1_jumeau_present,-3.2124296892880415,H0,False
+3010,mfw,burrows_delta,H0_jumeau_absent,-2.510082361884147,H0,True
+3010,mfw,burrows_delta,H1_jumeau_present,-3.308395246322513,H1,True
+A2H,mfw,burrows_delta,H0_jumeau_absent,-2.395339479757947,H0,True
+A2H,mfw,burrows_delta,H1_jumeau_present,-3.8160718421497473,H1,True
+Aladin 135,mfw,burrows_delta,H0_jumeau_absent,-2.573442101049611,H0,True
+Aladin 135,mfw,burrows_delta,H1_jumeau_present,-3.8317628128671357,H1,True
+Alkpote,mfw,burrows_delta,H0_jumeau_absent,-2.3676018755539583,H0,True
+Alkpote,mfw,burrows_delta,H1_jumeau_present,-4.177627866765894,H1,True
+Alonzo,mfw,burrows_delta,H0_jumeau_absent,-2.3156153319939135,H0,True
+Alonzo,mfw,burrows_delta,H1_jumeau_present,-2.4123342553890876,H0,False
+Busta Flex,mfw,burrows_delta,H0_jumeau_absent,-2.307664078521884,H0,True
+Busta Flex,mfw,burrows_delta,H1_jumeau_present,-2.896209104003722,H1,True
+Disiz,mfw,burrows_delta,H0_jumeau_absent,-2.194836857928821,H0,True
+Disiz,mfw,burrows_delta,H1_jumeau_present,-2.6851751933813346,H1,True
+Freeze Corleone,mfw,burrows_delta,H0_jumeau_absent,-2.5473953627317396,H0,True
+Freeze Corleone,mfw,burrows_delta,H1_jumeau_present,-6.190552898255609,H1,True
+Grems,mfw,burrows_delta,H0_jumeau_absent,-2.2445798723935733,H0,True
+Grems,mfw,burrows_delta,H1_jumeau_present,-3.1415364096888942,H1,True
+Guizmo,mfw,burrows_delta,H0_jumeau_absent,-1.9620461879617377,H0,True
+Guizmo,mfw,burrows_delta,H1_jumeau_present,-3.1811645468112393,H1,True
+Hatik,mfw,burrows_delta,H0_jumeau_absent,-2.328648870561153,H0,True
+Hatik,mfw,burrows_delta,H1_jumeau_present,-3.150829549808672,H1,True
+Hayce Lemsi,mfw,burrows_delta,H0_jumeau_absent,-2.112571583556898,H0,True
+Hayce Lemsi,mfw,burrows_delta,H1_jumeau_present,-3.592920640158753,H1,True
+Hooss,mfw,burrows_delta,H0_jumeau_absent,-2.323484177014928,H0,True
+Hooss,mfw,burrows_delta,H1_jumeau_present,-3.828952561230109,H1,True
+Jorrdee,mfw,burrows_delta,H0_jumeau_absent,-2.418725836621772,H0,True
+Jorrdee,mfw,burrows_delta,H1_jumeau_present,-3.1894108278144455,H1,True
+Keny Arkana,mfw,burrows_delta,H0_jumeau_absent,-2.745262917087593,H1,False
+Keny Arkana,mfw,burrows_delta,H1_jumeau_present,-3.27258726834418,H1,True
+Kofs,mfw,burrows_delta,H0_jumeau_absent,-2.398389175567096,H0,True
+Kofs,mfw,burrows_delta,H1_jumeau_present,-4.507876295797152,H1,True
+La Fouine,mfw,burrows_delta,H0_jumeau_absent,-2.1261150790083194,H0,True
+La Fouine,mfw,burrows_delta,H1_jumeau_present,-2.1696190717511152,H0,False
+Leto,mfw,burrows_delta,H0_jumeau_absent,-2.192318673516266,H0,True
+Leto,mfw,burrows_delta,H1_jumeau_present,-3.5281569821711303,H1,True
+MC Solaar,mfw,burrows_delta,H0_jumeau_absent,-2.479914069975245,H0,True
+MC Solaar,mfw,burrows_delta,H1_jumeau_present,-4.035551044110598,H1,True
+Mac Tyer,mfw,burrows_delta,H0_jumeau_absent,-2.177936057604624,H0,True
+Mac Tyer,mfw,burrows_delta,H1_jumeau_present,-2.7295723720277856,H1,True
+Mysa,mfw,burrows_delta,H0_jumeau_absent,-2.289629082117902,H0,True
+Mysa,mfw,burrows_delta,H1_jumeau_present,-3.657837962996576,H1,True
+Médine,mfw,burrows_delta,H0_jumeau_absent,-2.460620306477383,H0,True
+Médine,mfw,burrows_delta,H1_jumeau_present,-3.060389068022636,H1,True
+Niro,mfw,burrows_delta,H0_jumeau_absent,-2.173231762204967,H0,True
+Niro,mfw,burrows_delta,H1_jumeau_present,-3.256708556861463,H1,True
+Niska,mfw,burrows_delta,H0_jumeau_absent,-2.079971773220168,H0,True
+Niska,mfw,burrows_delta,H1_jumeau_present,-3.263875908447889,H1,True
+OrelSan,mfw,burrows_delta,H0_jumeau_absent,-2.281451206930792,H0,True
+OrelSan,mfw,burrows_delta,H1_jumeau_present,-3.1818602645105365,H1,True
+RK,mfw,burrows_delta,H0_jumeau_absent,-2.2505437970779805,H0,True
+RK,mfw,burrows_delta,H1_jumeau_present,-2.664227237714352,H1,True
+Rockin’ Squat,mfw,burrows_delta,H0_jumeau_absent,-2.5149689751729047,H0,True
+Rockin’ Squat,mfw,burrows_delta,H1_jumeau_present,-3.311819117480071,H1,True
+Roshi,mfw,burrows_delta,H0_jumeau_absent,-2.0662167673293728,H0,True
+Roshi,mfw,burrows_delta,H1_jumeau_present,-3.9941254410787748,H1,True
+S-Crew,mfw,burrows_delta,H0_jumeau_absent,-2.4102323869867113,H0,True
+S-Crew,mfw,burrows_delta,H1_jumeau_present,-2.4774792438226005,H0,False
+Sadek,mfw,burrows_delta,H0_jumeau_absent,-2.090487245878505,H0,True
+Sadek,mfw,burrows_delta,H1_jumeau_present,-2.5088097568437875,H0,False
+Seth Gueko,mfw,burrows_delta,H0_jumeau_absent,-2.241362610799007,H0,True
+Seth Gueko,mfw,burrows_delta,H1_jumeau_present,-3.5029321511115454,H1,True
+TiTo Prince,mfw,burrows_delta,H0_jumeau_absent,-2.283176570701553,H0,True
+TiTo Prince,mfw,burrows_delta,H1_jumeau_present,-3.395390929593037,H1,True
+Timal,mfw,burrows_delta,H0_jumeau_absent,-2.15223568034389,H0,True
+Timal,mfw,burrows_delta,H1_jumeau_present,-3.62057217750881,H1,True
+Youssoupha,mfw,burrows_delta,H0_jumeau_absent,-2.177104725902191,H0,True
+Youssoupha,mfw,burrows_delta,H1_jumeau_present,-2.7229580467429377,H1,True
+3010,mfw,cosine_delta,H0_jumeau_absent,-3.4895929656464757,H0,True
+3010,mfw,cosine_delta,H1_jumeau_present,-7.237316717556391,H1,True
+A2H,mfw,cosine_delta,H0_jumeau_absent,-2.8466517125089856,H0,True
+A2H,mfw,cosine_delta,H1_jumeau_present,-5.789529095261786,H1,True
+Aladin 135,mfw,cosine_delta,H0_jumeau_absent,-3.9691252132330526,H1,False
+Aladin 135,mfw,cosine_delta,H1_jumeau_present,-5.345627568383032,H1,True
+Alkpote,mfw,cosine_delta,H0_jumeau_absent,-3.9038325379971894,H1,False
+Alkpote,mfw,cosine_delta,H1_jumeau_present,-9.94714664975683,H1,True
+Alonzo,mfw,cosine_delta,H0_jumeau_absent,-3.14943741529142,H0,True
+Alonzo,mfw,cosine_delta,H1_jumeau_present,-3.288352513144649,H0,False
+Busta Flex,mfw,cosine_delta,H0_jumeau_absent,-3.6359683900267212,H0,True
+Busta Flex,mfw,cosine_delta,H1_jumeau_present,-6.135961241623518,H1,True
+Disiz,mfw,cosine_delta,H0_jumeau_absent,-2.7947127017839097,H0,True
+Disiz,mfw,cosine_delta,H1_jumeau_present,-3.687996390970393,H0,False
+Freeze Corleone,mfw,cosine_delta,H0_jumeau_absent,-3.5694514652610025,H0,True
+Freeze Corleone,mfw,cosine_delta,H1_jumeau_present,-9.896012680088695,H1,True
+Grems,mfw,cosine_delta,H0_jumeau_absent,-2.864297955010641,H0,True
+Grems,mfw,cosine_delta,H1_jumeau_present,-4.662622231439978,H1,True
+Guizmo,mfw,cosine_delta,H0_jumeau_absent,-2.7089380782127743,H0,True
+Guizmo,mfw,cosine_delta,H1_jumeau_present,-4.6223767108164235,H1,True
+Hatik,mfw,cosine_delta,H0_jumeau_absent,-2.604398572008898,H0,True
+Hatik,mfw,cosine_delta,H1_jumeau_present,-4.1691331338685,H1,True
+Hayce Lemsi,mfw,cosine_delta,H0_jumeau_absent,-2.9969178314011287,H0,True
+Hayce Lemsi,mfw,cosine_delta,H1_jumeau_present,-4.604695218707237,H1,True
+Hooss,mfw,cosine_delta,H0_jumeau_absent,-2.8171013616081684,H0,True
+Hooss,mfw,cosine_delta,H1_jumeau_present,-5.492611804662142,H1,True
+Jorrdee,mfw,cosine_delta,H0_jumeau_absent,-3.401241815423721,H0,True
+Jorrdee,mfw,cosine_delta,H1_jumeau_present,-4.316681107209147,H1,True
+Keny Arkana,mfw,cosine_delta,H0_jumeau_absent,-3.1099572239003703,H0,True
+Keny Arkana,mfw,cosine_delta,H1_jumeau_present,-4.120267122263976,H1,True
+Kofs,mfw,cosine_delta,H0_jumeau_absent,-2.8907989933985316,H0,True
+Kofs,mfw,cosine_delta,H1_jumeau_present,-6.2650071814166735,H1,True
+La Fouine,mfw,cosine_delta,H0_jumeau_absent,-3.522793141337477,H0,True
+La Fouine,mfw,cosine_delta,H1_jumeau_present,-3.727824179591651,H0,False
+Leto,mfw,cosine_delta,H0_jumeau_absent,-2.8857178047616325,H0,True
+Leto,mfw,cosine_delta,H1_jumeau_present,-4.700451674017822,H1,True
+MC Solaar,mfw,cosine_delta,H0_jumeau_absent,-3.1582255095812912,H0,True
+MC Solaar,mfw,cosine_delta,H1_jumeau_present,-5.128165913971325,H1,True
+Mac Tyer,mfw,cosine_delta,H0_jumeau_absent,-3.1801720386143693,H0,True
+Mac Tyer,mfw,cosine_delta,H1_jumeau_present,-4.521101188484142,H1,True
+Mysa,mfw,cosine_delta,H0_jumeau_absent,-2.9374238776618786,H0,True
+Mysa,mfw,cosine_delta,H1_jumeau_present,-4.299965172631608,H1,True
+Médine,mfw,cosine_delta,H0_jumeau_absent,-2.9022683298093854,H0,True
+Médine,mfw,cosine_delta,H1_jumeau_present,-3.6731224113805157,H0,False
+Niro,mfw,cosine_delta,H0_jumeau_absent,-2.806735453360676,H0,True
+Niro,mfw,cosine_delta,H1_jumeau_present,-4.8337646678211375,H1,True
+Niska,mfw,cosine_delta,H0_jumeau_absent,-2.549505563635892,H0,True
+Niska,mfw,cosine_delta,H1_jumeau_present,-4.867725441734276,H1,True
+OrelSan,mfw,cosine_delta,H0_jumeau_absent,-3.2398087221696144,H0,True
+OrelSan,mfw,cosine_delta,H1_jumeau_present,-4.981017054613544,H1,True
+RK,mfw,cosine_delta,H0_jumeau_absent,-2.4260746426799367,H0,True
+RK,mfw,cosine_delta,H1_jumeau_present,-3.1802096150034105,H0,False
+Rockin’ Squat,mfw,cosine_delta,H0_jumeau_absent,-3.91743327820659,H1,False
+Rockin’ Squat,mfw,cosine_delta,H1_jumeau_present,-4.691519610983731,H1,True
+Roshi,mfw,cosine_delta,H0_jumeau_absent,-2.3611302479689233,H0,True
+Roshi,mfw,cosine_delta,H1_jumeau_present,-5.7044894133811095,H1,True
+S-Crew,mfw,cosine_delta,H0_jumeau_absent,-3.2585968322125916,H0,True
+S-Crew,mfw,cosine_delta,H1_jumeau_present,-3.328814593150464,H0,False
+Sadek,mfw,cosine_delta,H0_jumeau_absent,-3.291326281172144,H0,True
+Sadek,mfw,cosine_delta,H1_jumeau_present,-4.555380768692729,H1,True
+Seth Gueko,mfw,cosine_delta,H0_jumeau_absent,-3.0020880417057745,H0,True
+Seth Gueko,mfw,cosine_delta,H1_jumeau_present,-4.982474156429424,H1,True
+TiTo Prince,mfw,cosine_delta,H0_jumeau_absent,-2.947087633587581,H0,True
+TiTo Prince,mfw,cosine_delta,H1_jumeau_present,-5.719921464629538,H1,True
+Timal,mfw,cosine_delta,H0_jumeau_absent,-2.650635128420451,H0,True
+Timal,mfw,cosine_delta,H1_jumeau_present,-4.845145918047328,H1,True
+Youssoupha,mfw,cosine_delta,H0_jumeau_absent,-2.76820668965375,H0,True
+Youssoupha,mfw,cosine_delta,H1_jumeau_present,-3.2452295368840325,H0,False

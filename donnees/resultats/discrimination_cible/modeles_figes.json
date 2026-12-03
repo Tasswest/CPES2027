@@ -1,0 +1,88 @@
+{
+  "modeles": {
+    "web7": {
+      "C": 0.1,
+      "seuil": -0.810849727780731,
+      "validation": [
+        {
+          "pli": 0,
+          "C": 10.0,
+          "seuil": -1.0021780106733815
+        },
+        {
+          "pli": 1,
+          "C": 1.0,
+          "seuil": -0.901212874275454
+        },
+        {
+          "pli": 2,
+          "C": 1.0,
+          "seuil": -0.961300414138454
+        }
+      ],
+      "modele": "donnees/cache/discrimination_cible/modele_web7.joblib",
+      "sha256": "0691afc5ed083f22f4c863e31dd1cc0f9762bd35301f229b5950e6c7f68f8368"
+    },
+    "Mikeysem": {
+      "C": 0.1,
+      "seuil": -0.9474584829811667,
+      "validation": [
+        {
+          "pli": 0,
+          "C": 0.1,
+          "seuil": -0.9107481136750125
+        },
+        {
+          "pli": 1,
+          "C": 10.0,
+          "seuil": -0.9635775567559961
+        },
+        {
+          "pli": 2,
+          "C": 10.0,
+          "seuil": -0.9815192094697989
+        }
+      ],
+      "modele": "donnees/cache/discrimination_cible/modele_Mikeysem.joblib",
+      "sha256": "fb4af4f41d801088b9db8a539533dc0910fb777ee00178e386b157a106de5442"
+    }
+  },
+  "sources": {
+    "comparaison_verification.py": "85f9a26701b592d46b87a50dacc7445f67c1b164f58a6b643521b6ad9a0baecb",
+    "discrimination_cible.py": "cf7685746b2f8814c070d029f956a516339023a29009592af3b18da40d737c87",
+    "donnees/corpus_sans_feats.csv": "52acc78d83de4bb3c4b7ae058580b1800532653e3d51d7b92c48f5dc962ebb06",
+    "donnees/genius/corpus_balises.jsonl": "162853ae4cacf922d403a9ef9e74bd74302bfe4d72a60e5ab524bb58b74e8daf",
+    "donnees/genius/mikeysem_raw.json": "06b0a10ad0082edcb07a0ed08478336119d65a1efe14170e1c87919af6dc4b26",
+    "donnees/genius/web7_raw.json": "8affaac23987731c6bb276a2be2a57d55bce92fa46a1a5cc5a6b69986d36db95",
+    "donnees/genius/ziak_raw.json": "9bd778319345ffa1b2802e7bceebcbe7dc2434558b51a372b0da4f6160637555",
+    "donnees/transcriptions_mikeysem/affaires.txt": "d7e217dde952ba73b0ecac327c14bc5530e7da848550465ef8d504cca715d932",
+    "donnees/transcriptions_mikeysem/gang.txt": "e1b7d57cff9da010df95245078979ffeb933b27dac565daae6f3258f8e3ccc66",
+    "donnees/transcriptions_mikeysem/kandisha.txt": "d73b3c89d0d13ee955c15b0adec2924fc2b70d1ae26014e154f3c208ec56378e",
+    "donnees/transcriptions_mikeysem/la_piqure.txt": "2fb749e5d51cb48734332f86a192ba3e41f7d8e3e7e5d39c147e805bd97a9cbb",
+    "donnees/transcriptions_mikeysem/la_planque.txt": "47655a0c9717b09a987f7bc87c86c8817dcba4e48db73d11e2478e5eff1f3366",
+    "donnees/transcriptions_mikeysem/mojo.txt": "5805ddddefe2ac37383218346ee382af07c8d1ea5c70ee58278ed0abc313792b",
+    "donnees/transcriptions_mikeysem/mona_lisa.txt": "46fa2aa85625f7dc4969bab177e60343b424e91a23193e27c253bec987d3f5bb",
+    "donnees/transcriptions_mikeysem/uber.txt": "5fe5c64cece7ee3376e8b15cf68267f1d06ee2a8e6143e568d9a8353184c1a4b",
+    "validation_alias_donnees.py": "382f61a2db7dc33e3427943e99ff4ee18e181cc124814746097f04436549e46e",
+    "ziak_integrite.py": "4e4386ccf8c326b078c985b4becbb7d56e8652a414693d2164c568762a7ee4f7",
+    "ziak_stylometrie.ipynb": "3f763d4f5f8cb4aec543ccdc16316003cbd216846a6b83095872b33666d545b2"
+  },
+  "versions": {
+    "scikit-learn": "1.3.0",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1"
+  },
+  "sorties": {
+    "doublons_inter_corpus_exclus.csv": "b2874972c938c9d31f287cbab5cc5f8bc0dc6b87923a7b2505611f42a0caeb4e",
+    "nettoyage_notices_genius.csv": "8ad54e91cb5b22d1c689baa76a8958f473eec471dcbdcb096c684805163be2b0",
+    "validation_Mikeysem.csv": "de61cc94eb8dfc0c1e2957b928ad77c74e6b56cb3f4ea5af3cb9f7c20daf3a54",
+    "chansons.csv": "a2ee3e61e7bd98de691e18c935376f94ab33b57b41de31673a2750377aa10fdc",
+    "validation_web7.csv": "811322e90301a584bd1c7103957d6d8ec353c8dff5e2c99b4d9b3cb7c4efec61",
+    "mesures.csv": "514db12834e8a25c4396424e426d9e64784bbb0c8a12ffa086b36c52814c3ff4",
+    "mesures.json": "cc3a205aad1516106f62b8bc279ebaea553d50e5678235775c8a35829e507b90",
+    "verification.json": "3a2bd34fa897206634f1699a765d83acb01281e04389991cea0c4a0a229c3ce5",
+    "traits_Mikeysem.csv": "4244b2f34fa34db414ec4432133e371fe7031413481763578801e2861428cb3d",
+    "traits_web7.csv": "5289b250701495e61a3d53361f678f706b83e18cb9272b8f067988685b630af4"
+  }
+}

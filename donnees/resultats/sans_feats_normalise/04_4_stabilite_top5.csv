@@ -1,0 +1,99 @@
+features,metric,artiste,n_top5,freq_top5
+char,burrows_delta,Worms-T,29,0.9666666666666667
+char,burrows_delta,Zkr,20,0.6666666666666666
+char,burrows_delta,Sam’s,15,0.5
+char,burrows_delta,Dibson,13,0.43333333333333335
+char,burrows_delta,ISK,11,0.36666666666666664
+char,burrows_delta,Vin’s,11,0.36666666666666664
+char,burrows_delta,Deen Burbigo,5,0.16666666666666666
+char,burrows_delta,Lacrim,5,0.16666666666666666
+char,burrows_delta,S.Pri Noir,5,0.16666666666666666
+char,burrows_delta,Nahir,4,0.13333333333333333
+char,burrows_delta,Guizmo,3,0.1
+char,burrows_delta,Niro,3,0.1
+char,burrows_delta,Sadek,3,0.1
+char,burrows_delta,Lesram,2,0.06666666666666667
+char,burrows_delta,PLK,2,0.06666666666666667
+char,burrows_delta,Sofiane,2,0.06666666666666667
+char,burrows_delta,Vald,2,0.06666666666666667
+char,burrows_delta,YL,2,0.06666666666666667
+char,burrows_delta,Zola,2,0.06666666666666667
+char,burrows_delta,Beeby,1,0.03333333333333333
+char,burrows_delta,Beendo Z,1,0.03333333333333333
+char,burrows_delta,Booba,1,0.03333333333333333
+char,burrows_delta,Furax Barbarossa,1,0.03333333333333333
+char,burrows_delta,Grödash,1,0.03333333333333333
+char,burrows_delta,Hayce Lemsi,1,0.03333333333333333
+char,burrows_delta,Kaaris,1,0.03333333333333333
+char,burrows_delta,Kofs,1,0.03333333333333333
+char,burrows_delta,Rohff,1,0.03333333333333333
+char,burrows_delta,S-Crew,1,0.03333333333333333
+char,burrows_delta,Zikxo,1,0.03333333333333333
+char,cosine_delta,Zbig,30,1.0
+char,cosine_delta,Kerchak,28,0.9333333333333333
+char,cosine_delta,Beendo Z,20,0.6666666666666666
+char,cosine_delta,Werenoi,18,0.6
+char,cosine_delta,UZI (FRA),15,0.5
+char,cosine_delta,Worms-T,14,0.4666666666666667
+char,cosine_delta,Zola,5,0.16666666666666666
+char,cosine_delta,ASHE 22,4,0.13333333333333333
+char,cosine_delta,Lesram,4,0.13333333333333333
+char,cosine_delta,Fresh laDouille,3,0.1
+char,cosine_delta,GLK,3,0.1
+char,cosine_delta,Seth Gueko,2,0.06666666666666667
+char,cosine_delta,ISK,1,0.03333333333333333
+char,cosine_delta,Ninho,1,0.03333333333333333
+char,cosine_delta,Roshi,1,0.03333333333333333
+char,cosine_delta,Timal,1,0.03333333333333333
+mfw,burrows_delta,Zkr,20,0.6666666666666666
+mfw,burrows_delta,Dibson,16,0.5333333333333333
+mfw,burrows_delta,ISK,13,0.43333333333333335
+mfw,burrows_delta,Lacrim,11,0.36666666666666664
+mfw,burrows_delta,Beendo Z,10,0.3333333333333333
+mfw,burrows_delta,Lesram,8,0.26666666666666666
+mfw,burrows_delta,Sofiane,8,0.26666666666666666
+mfw,burrows_delta,Hayce Lemsi,7,0.23333333333333334
+mfw,burrows_delta,GLK,6,0.2
+mfw,burrows_delta,Guizmo,6,0.2
+mfw,burrows_delta,SCH,6,0.2
+mfw,burrows_delta,Sadek,5,0.16666666666666666
+mfw,burrows_delta,YL,5,0.16666666666666666
+mfw,burrows_delta,Soso Maness,4,0.13333333333333333
+mfw,burrows_delta,Mister You,3,0.1
+mfw,burrows_delta,Nahir,3,0.1
+mfw,burrows_delta,Vald,3,0.1
+mfw,burrows_delta,Furax Barbarossa,2,0.06666666666666667
+mfw,burrows_delta,Niro,2,0.06666666666666667
+mfw,burrows_delta,PLK,2,0.06666666666666667
+mfw,burrows_delta,Alpha Wann,1,0.03333333333333333
+mfw,burrows_delta,Deen Burbigo,1,0.03333333333333333
+mfw,burrows_delta,Despo Rutti,1,0.03333333333333333
+mfw,burrows_delta,Grödash,1,0.03333333333333333
+mfw,burrows_delta,Lartiste,1,0.03333333333333333
+mfw,burrows_delta,Rohff,1,0.03333333333333333
+mfw,burrows_delta,S.Pri Noir,1,0.03333333333333333
+mfw,burrows_delta,Swift Guad,1,0.03333333333333333
+mfw,burrows_delta,Zikxo,1,0.03333333333333333
+mfw,burrows_delta,Zola,1,0.03333333333333333
+mfw,cosine_delta,Kerchak,26,0.8666666666666667
+mfw,cosine_delta,Werenoi,20,0.6666666666666666
+mfw,cosine_delta,SCH,17,0.5666666666666667
+mfw,cosine_delta,Soso Maness,17,0.5666666666666667
+mfw,cosine_delta,Beendo Z,14,0.4666666666666667
+mfw,cosine_delta,GLK,11,0.36666666666666664
+mfw,cosine_delta,Maes,9,0.3
+mfw,cosine_delta,UZI (FRA),6,0.2
+mfw,cosine_delta,Lacrim,5,0.16666666666666666
+mfw,cosine_delta,Sofiane,5,0.16666666666666666
+mfw,cosine_delta,Lesram,3,0.1
+mfw,cosine_delta,Sefyu,3,0.1
+mfw,cosine_delta,Fresh laDouille,2,0.06666666666666667
+mfw,cosine_delta,ISK,2,0.06666666666666667
+mfw,cosine_delta,Koba LaD,2,0.06666666666666667
+mfw,cosine_delta,Mister You,2,0.06666666666666667
+mfw,cosine_delta,Naps,1,0.03333333333333333
+mfw,cosine_delta,Ninho,1,0.03333333333333333
+mfw,cosine_delta,PLK,1,0.03333333333333333
+mfw,cosine_delta,Roshi,1,0.03333333333333333
+mfw,cosine_delta,Seth Gueko,1,0.03333333333333333
+mfw,cosine_delta,Worms-T,1,0.03333333333333333

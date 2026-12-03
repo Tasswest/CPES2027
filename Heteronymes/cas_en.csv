@@ -1,0 +1,31 @@
+# Phases des cas anglophones, telles qu'elles existent dans le jeu publié (pages Genius).
+# pages : noms de pages Genius (séparés par |) ; une chanson appartient à la phase si sa page ET son année correspondent.
+# Les années non couvertes (transitions) sont écartées. type : 1 = nom seul ; 2 = persona successive ; 3 = hétéronyme simultané.
+# Absents ou non séparables dans le jeu : Black Elvis (pas de page), Mos Def/Yasiin Bey (une seule page), Kanye/Ye (co-auteurs, exclu).
+artiste,phase,nom,pages,annee_debut,annee_fin,type
+MF DOOM,MF DOOM,MF DOOM,MF DOOM,1990,2023,3
+MF DOOM,Viktor Vaughn,Viktor Vaughn,Viktor Vaughn,1990,2023,3
+Kool Keith,Kool Keith,Kool Keith,Kool Keith,1990,2023,3
+Kool Keith,Dr. Octagon,Dr. Octagon,Dr. Octagon,1990,2023,3
+Kool Keith,Dr. Dooom,Dr. Dooom,Dr. Dooom,1990,2023,3
+Del,Del the Funky Homosapien,Del the Funky Homosapien,Del The Funky Homosapien,1990,2023,3
+Del,Deltron 3030,Deltron 3030,Deltron 3030,1990,2023,3
+Mac Miller,Mac Miller,Mac Miller,Mac Miller,2007,2023,3
+Mac Miller,Delusional Thomas,Delusional Thomas,Delusional Thomas,2013,2013,3
+RZA,RZA,RZA,RZA,1990,1997,3
+RZA,RZA,RZA,RZA,2002,2007,3
+RZA,RZA,RZA,RZA,2009,2023,3
+RZA,Bobby Digital,Bobby Digital,RZA,1998,2001,3
+RZA,Bobby Digital,Bobby Digital,RZA,2008,2008,3
+Snoop Dogg,Snoop Doggy Dogg,Snoop Doggy Dogg,Snoop Dogg,1989,1997,1
+Snoop Dogg,Snoop Dogg,Snoop Dogg,Snoop Dogg,1998,2011,1
+Snoop Dogg,Snoop Lion,Snoop Lion,Snoop Lion,2012,2013,2
+Snoop Dogg,Snoop Dogg (retour),Snoop Dogg,Snoop Dogg,2014,2023,2
+Kid Cudi,Kid Cudi,Kid Cudi,Kid Cudi,2001,2023,2
+Kid Cudi,WZRD,WZRD,WZRD,2011,2023,2
+Machine Gun Kelly,Machine Gun Kelly,Machine Gun Kelly,Machine Gun Kelly,2006,2019,2
+Machine Gun Kelly,mgk,mgk,Machine Gun Kelly,2020,2023,2
+Common,Common Sense,Common Sense,Common,1990,1994,1
+Common,Common,Common,Common,1997,2023,1
+Kendrick Lamar,K.Dot,K.Dot,Kendrick Lamar,2003,2008,1
+Kendrick Lamar,Kendrick Lamar,Kendrick Lamar,Kendrick Lamar,2010,2023,1
