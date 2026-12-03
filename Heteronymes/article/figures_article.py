@@ -64,20 +64,21 @@ def figure_effets():
                 ("Hétéronymes simultanés", df[(df.type == 3) & ~df.court], AQUA, "D"),
                 ("Phases trop courtes (< 3 blocs) : non informatives", df[df.court], ENCRE2, "o")]
     hauteurs = [max(len(p[1]), 1) + 0.8 for p in panneaux]
-    fig, axes = plt.subplots(4, 1, figsize=(6.6, 7.4), sharex=True, gridspec_kw={"height_ratios": hauteurs})
+    fig, axes = plt.subplots(4, 1, figsize=(6.8, 7.8), sharex=True, gridspec_kw={"height_ratios": hauteurs})
     for ax, (titre, g, col, mk) in zip(axes, panneaux):
         g = g.sort_values("e")
         for k, x in enumerate(g.itertuples()):
-            ax.plot([x.q5, x.q95], [k, k], color=GRILLE, lw=7, solid_capstyle="butt", zorder=1)
+            ax.plot([x.q5, x.q95], [k, k], color="#d9d8d3", lw=8, solid_capstyle="butt", zorder=1)
+            ax.plot([x.q95, x.q95], [k - .32, k + .32], color=ENCRE, lw=1.3, zorder=2)     # seuil de décision
             if np.isfinite(x.lo):
                 ax.plot([x.lo, x.hi], [k, k], color=col, lw=1.4, zorder=2)
             ax.scatter([x.e], [k], s=52, marker=mk, zorder=3, color=col if x.sig else SURFACE, edgecolors=col, lw=1.6)
             if x.sig:
                 ax.annotate("significatif\n(après correction)", (x.hi, k), xytext=(5, 0), textcoords="offset points",
                             va="center", fontsize=7, color=ENCRE, style="italic")
-        ax.set_yticks(range(len(g))); ax.set_yticklabels(list(g.lib), fontsize=7.5)
+        ax.set_yticks(range(len(g))); ax.set_yticklabels(list(g.lib), fontsize=8.6)
         ax.set_ylim(-0.7, len(g) - 0.3)
-        ax.set_title(titre, fontsize=8.5, loc="left", color=ENCRE)
+        ax.set_title(titre, fontsize=9.2, loc="left", color=ENCRE)
         ax.axvline(0, color=ENCRE2, lw=.8); ax.axvline(1, color=ENCRE2, lw=.8, ls=":")
         ax.grid(axis="x", color=GRILLE, lw=.6); ax.spines[["top", "right"]].set_visible(False)
     axes[-1].set_xlim(-1.4, 4.3)
@@ -101,14 +102,18 @@ def figure_ziak():
     ax.axvline(obs, color=ENCRE, lw=1.8)
     haut = ax.get_ylim()[1]
     ax.annotate(f"web7 (avant 2020) – Ziak : {obs:.2f}".replace(".", ","), (obs, haut * .95),
-                xytext=(-6, 0), textcoords="offset points", fontsize=8, color=ENCRE, ha="right")
-    deltron = pd.read_csv(RES / "en" / "09_robustesse.csv").query("phase_b == 'Deltron 3030'").effet.iloc[0]
-    ax.axvline(deltron, color=ENCRE2, lw=1, ls=":")
-    ax.annotate(f"repère : Del / Deltron 3030 ({deltron:.2f})".replace(".", ","), (deltron, haut * .55),
-                xytext=(5, 0), textcoords="offset points", fontsize=7, color=ENCRE2)
+                xytext=(6, 0), textcoords="offset points", fontsize=8, color=ENCRE, ha="left")
+    # repères H3 : changements de nom français connus, calculés dans le même espace (même corpus, même échelle)
+    h3 = pd.read_csv(dossier / "11_reperes_H3.csv")
+    h3 = h3[~h3.changement.str.startswith("web7")]
+    for k, x in enumerate(h3.sort_values("effet").itertuples()):
+        ax.plot([x.effet], [haut * (.08 + .07 * k)], marker="v", ms=6, color=ENCRE, mfc=SURFACE, zorder=4)
+        ax.annotate(x.changement.split(" → ")[1], (x.effet, haut * (.08 + .07 * k)), xytext=(5, 0),
+                    textcoords="offset points", va="center", fontsize=6.8, color=ENCRE)
+    ax.plot([], [], "v", ms=6, color=ENCRE, mfc=SURFACE, ls="", label="changements de nom français (même espace)")
     ax.set_xlabel("écart de style (mots outils sans pronoms ; 0 = même artiste, 1 = autre artiste)")
     ax.set_ylabel("densité")
-    ax.spines[["top", "right"]].set_visible(False); ax.legend(fontsize=7.5, frameon=False, loc="upper right", bbox_to_anchor=(1, 0.88))
+    ax.spines[["top", "right"]].set_visible(False); ax.legend(fontsize=7.5, frameon=False, loc="upper right", bbox_to_anchor=(1, 0.86))
     fig.tight_layout(); fig.savefig(ICI / "figure_4_ziak_web7.png", dpi=220)
 
 

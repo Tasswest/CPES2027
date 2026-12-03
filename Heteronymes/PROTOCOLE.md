@@ -391,3 +391,19 @@ Ajouts :
    perdent l'auteur. C'est l'étalonnage avant les cas réels.
 3. **Sensibilité** : blocs de 1 000 et 3 000 tokens, n-grammes de mots, petites phases (Peter Punk, WZRD, Snoop Lion) en blocs plus courts.
 4. Passage en notebook, comme l'étude Ziak, une fois le protocole stabilisé.
+
+## Troisième relecture (décembre 2026)
+
+Scripts : `revue3.py` (graine 20261205), `ziak_validation.py` (graine 20261206), `parametres_echelle.py`.
+
+- **p max-T de Snoop Doggy Dogg (0,028 pour un effet de −0,02)** : pas une erreur. La statistique max-T teste « au moins une des quatre mesures » ; elle est portée par les trigrammes de caractères (effet 0,56). Après Holm : 0,26. Sorties : `resultats/{fr,en}/10_audit_inference.csv`.
+- **Fenêtres placebo qui se recouvrent** : avec un poids égal par témoin, et avec des placebos appariés aussi sur l'écart de registre, les conclusions ne changent pas. Deltron 3030 reste à p de Holm < 0,01. Dr. Octagon oscille autour de 0,05 selon le tirage (0,040 à 0,072).
+- **Corrélations entre mesures** (Spearman, placebos) : 0,24 à 0,91 ; `10_correlations_mesures.csv`.
+- **Pseudo-hétéronymie** (`resultats/en/11_pseudo_heteronymes.csv`) : 2 découpages thématiques sur 149 (Logic, XXXTENTACION) et 0 découpage de registre sur 150 atteignent Deltron (1,53 dans le même espace).
+- **Deltron en détail** (`12_deltron_*.csv`) : Deltron 2000 → 2013 −0,44 ; Del ~2000 → Deltron 2000 1,04 ; Del ~2013 → Deltron 2013 1,58 ; rang de Del parmi 151 candidats : médiane 12 (4 à 44).
+- **Ziak / web7** (`resultats/ziak_web7/08`–`11`) :
+  - validation séparée par artiste : AUC 0,96 sur 20 découpages ;
+  - rapport de vraisemblance de web7 : bootstrap par artiste 0,59 [0,42 ; 0,81] ;
+  - sous-ensembles de 6 blocs sur 18 : rapport > 1 dans 23 % des tirages ; avec les 18 blocs, rang 121 ;
+  - le changement de nom de Dinos donne 0,53, comme web7–Ziak (0,52).
+- **Échelle s** : la distance entre artistes ne dépasse que de 9 à 10 % la distance intra-artiste (`resultats/parametres_effet.csv`).

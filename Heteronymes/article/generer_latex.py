@@ -29,8 +29,13 @@ UNICODE = {"→": r"$\rightarrow$", "≈": r"$\approx$", "≥": r"$\geq$", "≤"
 
 def tex(texte: str) -> str:
     """Échappe le texte ; les adresses web passent par \\url (coupures autorisées)."""
-    morceaux = re.split(r"(https?://\S+)", texte)
-    return "".join(r"\url{" + m + "}" if m.startswith("http") else _tex(m) for m in morceaux)
+    out = []
+    for k, bout in enumerate(texte.split("§")):          # §...§ : formule mathématique, passée telle quelle
+        if k % 2:
+            out.append("$" + bout + "$"); continue
+        morceaux = re.split(r"(https?://\S+)", bout)
+        out.append("".join(r"\url{" + m + "}" if m.startswith("http") else _tex(m) for m in morceaux))
+    return "".join(out)
 
 
 def _tex(texte: str) -> str:
@@ -70,8 +75,9 @@ def document() -> str:
 \renewcommand{\floatpagefraction}{0.8}
 \renewcommand{\topfraction}{0.85}
 \renewcommand{\textfraction}{0.1}
-\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[a4paper,margin=2.0cm]{geometry}
 \usepackage{microtype}
+\usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{tabularx}
@@ -104,7 +110,12 @@ def document() -> str:
 \smallskip\noindent\textit{""" + tex(T.MOTS_CLES) + r"""}
 \end{abstract}
 """]
+    precedent = None
+    en_annexe = False
     for b in T.BLOCS:
+        if b[0] == "p" and precedent == "eq":
+            L.append("\\noindent ")
+        precedent = b[0]
         if b[0] == "h":
             L.append("\n\\section{" + tex(b[1]) + "}\n")
         elif b[0] == "p":
@@ -113,7 +124,7 @@ def document() -> str:
             _, entetes, lignes, note, *option = b
             n = len(entetes)
             spec = option[0] if option else ("l" + "Y" * (n - 1) if entetes[0] == "" else ">{\\raggedright\\arraybackslash}p{3.3cm}Y>{\\raggedright\\arraybackslash}p{3.1cm}")
-            taille = ("\\scriptsize\\setlength{\\tabcolsep}{3pt}" if n > 7 else
+            taille = ("\\scriptsize\\setlength{\\tabcolsep}{3pt}" if n > 7 or en_annexe else
                       "\\footnotesize\\setlength{\\tabcolsep}{3.5pt}" if n > 4 else "\\small")
             L.append("\\begin{table}[htbp]\n\\centering" + taille + "\n\\caption{" + tex(legende(note)) + "}\n"
                      "\\begin{tabularx}{\\linewidth}{" + spec + "}\n\\toprule\n"
@@ -121,15 +132,18 @@ def document() -> str:
                      + "".join(" & ".join(tex(v) for v in l) + " \\\\\n" for l in lignes)
                      + "\\bottomrule\n\\end{tabularx}\n\\end{table}\n")
         elif b[0] == "fig":
-            largeur = "0.72" if "effets" in b[1] else "0.88"
+            largeur = {"effets": "0.6", "protocole": "0.66"}.get(next((k for k in ("effets", "protocole") if k in b[1]), ""), "0.74")
             L.append("\\begin{figure}[!htbp]\n\\centering\n\\includegraphics[width=" + largeur + "\\linewidth]{"
                      + b[1] + "}\n\\caption{" + tex(legende(b[2])) + "}\n\\end{figure}\n")
+        elif b[0] == "eq":                                 # ("eq", formule LaTeX, version texte pour Word)
+            L.append("\\begin{equation}\n" + b[1] + "\n\\end{equation}\n")
         elif b[0] == "encadre":
             items = "".join("\\item " + tex(x) + "\n" for x in b[2])
             L.append("\n\\begin{center}\\fcolorbox{black!55}{black!4}{\\parbox{0.94\\linewidth}{\\small\n"
                      "\\textbf{" + tex(b[1]) + "}\n\\begin{itemize}\\setlength{\\itemsep}{1pt}\n" + items
                      + "\\end{itemize}}}\\end{center}\n")
         elif b[0] == "annexe":
+            en_annexe = True
             L.append("\n\\clearpage\n\\appendix\n\\section*{" + tex(b[1]) + "}\n"
                      "\\renewcommand{\\thetable}{A\\arabic{table}}\\setcounter{table}{0}\n")
         elif b[0] == "refs":

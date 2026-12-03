@@ -6,6 +6,7 @@ Tous les chiffres sont lus dans Heteronymes/resultats/ au moment de la générat
 """
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 RES = Path(__file__).resolve().parent.parent / "resultats"
@@ -52,6 +53,16 @@ OCT_3000 = sens("en", "Kool Keith → Dr. Octagon", 3000)
 DOO_750 = sens("en", "Kool Keith → Dr. Dooom", 750)
 RET_750 = sens("en", "Snoop Lion → Snoop Dogg (retour)", 750)
 DEL_DERIVES = [DEL.effet, DEL.derive_log, DEL.derive_propre_artiste, DEL.sans_correction]
+AUD = {c: pd.read_csv(RES / c / "10_audit_inference.csv") for c in ["fr", "en"]}
+AUD_EN = AUD["en"].set_index("phase_b")
+COR = {c: pd.read_csv(RES / c / "10_correlations_mesures.csv", index_col=[0, 1]) for c in ["fr", "en"]}
+COR_CAR_PRIN = [COR[c].loc[("cosine_delta_car3", "burrows_outils_sans_pronoms"), "mediane"] for c in ["fr", "en"]]
+COR_OUTILS = [COR[c].loc[("burrows_mots_outils", "burrows_outils_sans_pronoms"), "mediane"] for c in ["fr", "en"]]
+DTR = pd.read_csv(RES / "en" / "12_deltron_detail.csv").set_index("comparaison").effet
+DTR_ATT = pd.read_csv(RES / "en" / "12_deltron_attribution.csv")
+PSEUDO = pd.read_csv(RES / "en" / "11_pseudo_heteronymes.csv")
+PARA = pd.read_csv(RES / "parametres_effet.csv")
+PR = {c: PARA[(PARA.corpus == c) & (PARA.mesure == "burrows_outils_sans_pronoms")].iloc[0] for c in ["fr", "en"]}
 
 ZW = RES / "ziak_web7"
 Z_RANG = pd.read_csv(ZW / "02_rang_galerie.csv").set_index("mesure")
@@ -64,37 +75,49 @@ LR = Z_CAL.rapport_vraisemblance
 POS = Z_CTRL[Z_CTRL.controle.str.startswith("changement")]
 PER_M = Z_PER[Z_PER.mesure == M]
 EHX_CAR = Z_PER[Z_PER.periode.str.contains("2024") & (Z_PER.mesure == "cosine_delta_car3")].iloc[0]
+Z_INC = pd.read_csv(ZW / "08_incertitude_rapport.csv", index_col=0).iloc[:, 0]
+Z_VAL = pd.read_csv(ZW / "09_validation_par_artiste.csv")
+Z_SOUS = pd.read_csv(ZW / "10_sous_ensembles_ziak.csv")
+Z_SOUS_TIR = Z_SOUS[~Z_SOUS.tirage.isin(["0", "18 blocs"])].astype({"LR": float, "effet_web7": float, "rang_web7": int})
+Z_18 = Z_SOUS[Z_SOUS.tirage == "18 blocs"].iloc[0]
+Z_H3 = pd.read_csv(ZW / "11_reperes_H3.csv")
+DINOS = Z_H3[Z_H3.changement.str.startswith("Dinos")].iloc[0]
+
+
+def _diff(x):
+    return "oui" if x.p_holm_maxT < 0.05 else ("suggestif" if x.p_maxT < 0.01 else "non")
+
+
+def _equiv(x):
+    return "–" if pd.isna(x["p_tost_0.5"]) else ("oui" if x["p_tost_0.5"] < 0.05 else "non")
 
 
 def _tableau_complet():
     lignes = []
     for c, suffixe in [("fr", " (fr)"), ("en", "")]:
-        for x in ROB[c].itertuples():
-            sep = " / " if x.mode == "simultane" else " → "
+        for _, x in ROB[c].iterrows():
+            sep = " / " if x["mode"] == "simultane" else " → "
             ic95 = f"[{_num(x.ic95_bas)} ; {_num(x.ic95_haut)}]" if pd.notna(x.ic95_bas) else "–"
             ic90 = f"[{_num(x.ic90_bas)} ; {_num(x.ic90_haut)}]" if pd.notna(x.ic90_bas) else "–"
-            v = {"non informatif": "non informatif", "écart détecté (corrigé)": "**écart détecté**",
-                 "équivalent (|effet| < 0,5)": "équivalent à 0"}.get(x.verdict, "indéterminé")
             lignes.append((x.type, [f"{x.phase_a}{sep}{x.phase_b}{suffixe}", f"{x.n_blocs_a}/{x.n_blocs_b}",
                                     _num(x.effet), ic95, ic90, _num(x.seuil95_placebos), _p(x.p_maxT),
-                                    _p(x.p_holm_maxT), v]))
+                                    _p(x.p_holm_maxT), _diff(x), _equiv(x)]))
     lignes.sort(key=lambda t: t[0])
     return [l for _, l in lignes]
 
 
 def _synthese():
+    """Trois décisions séparées : test de différence, test d'équivalence, quantité de données."""
     r = pd.concat([ROB["fr"], ROB["en"]], ignore_index=True)
-    sugg = r[(r.verdict == "indéterminé") & (r.p_maxT < 0.01)]
-    cat = [("Écart détecté après correction", r[r.verdict.str.startswith("écart")]),
-           ("Suggestif (p max-T < 0,01, non significatif après Holm)", sugg),
-           ("Équivalent à une absence d'effet (marge 0,5)", r[r.verdict.str.startswith("équivalent")]),
-           ("Indéterminé", r[(r.verdict == "indéterminé") & ~r.index.isin(sugg.index)]),
-           ("Non informatif (phase de moins de 3 blocs)", r[r.verdict == "non informatif"])]
+    r["diff"] = [_diff(x) for _, x in r.iterrows()]
+    r["equiv"] = [_equiv(x) for _, x in r.iterrows()]
+    r["donnees"] = np.where((r.n_blocs_a < 3) | (r.n_blocs_b < 3), "< 3 blocs", "suffisantes")
+    r["nom"] = [x.phase_b if x["mode"] == "simultane" else f"{x.phase_a} → {x.phase_b}" for _, x in r.iterrows()]
+    ordre = {"oui": 0, "suggestif": 1, "non": 2}
     out = []
-    for nom, g in cat:
-        noms = ", ".join(sorted({x.phase_b if x.mode == "simultane" else f"{x.phase_a} → {x.phase_b}"
-                                 for x in g.itertuples()}))
-        out.append([nom, str(len(g)), noms])
+    for (dn, df_, eq), g in sorted(r.groupby(["donnees", "diff", "equiv"]),
+                                   key=lambda t: (t[0][0] != "suffisantes", ordre[t[0][1]], t[0][2])):
+        out.append([df_, eq, dn, str(len(g)), ", ".join(sorted(g.nom))])
     return out
 
 
@@ -104,21 +127,24 @@ SYNTHESE = _synthese()
 TITRE = "Changer de nom, changer de plume ?"
 SOUS_TITRE = "Ce que la stylométrie peut dire des pseudonymes du rap, et du cas Ziak"
 ENTETE = "PSEUDONYMES  •  STYLOMÉTRIE DU RAP"
-DATE = "Manuscrit de recherche exploratoire  •  troisième version, 4 décembre 2026"
+DATE = "Manuscrit de recherche exploratoire  •  quatrième version, décembre 2026"
 
 RESUME = (
-    "Peut-on reconnaître une plume derrière un personnage musical, et quand une transformation artistique "
-    "rend-elle cette reconnaissance impossible ? Nous partons d'une rumeur : les textes du rappeur masqué Ziak "
-    "seraient écrits par web7. Trois résultats en découlent. D'abord, une chanson seule ne suffit pas à "
-    f"reconnaître son auteur : elle le désigne au premier rang dans {_pct(att('fr', 'chronologique', 1))} à "
-    f"{_pct(att('en', 'meme_periode', 1))} des cas selon la langue et la période. Ensuite, sur dix-huit "
-    "changements de nom ou de persona, comparés à des milliers de placebos de même structure, un seul déplace "
-    "nettement l'écriture après correction des tests multiples : le projet de science-fiction Deltron 3030 de "
-    "Del the Funky Homosapien. Les simples changements de nom ne présentent aucun écart détectable, sans "
-    "qu'on puisse exclure des écarts modérés. Enfin, appliquée à Ziak, la même méthode ne place jamais web7 "
-    "parmi les candidats les plus proches, et l'écart observé est plus typique de deux auteurs différents que "
-    "d'un même auteur. Ce résultat ne réfute pas l'hypothèse : une plume peut se transformer, comme le montre "
-    "Deltron 3030. Les analyses sont exploratoires."
+    "Peut-on reconnaître une plume derrière un personnage musical ? Partant d'une rumeur selon laquelle web7 "
+    "écrirait les textes du rappeur masqué Ziak, nous menons trois expériences exploratoires sur deux corpus de rap : "
+    "français (305 artistes témoins, 5 300 blocs de textes) et américain (150 témoins, 15 367 blocs). La mesure "
+    "principale est un Delta de Burrows sur les mots outils sans pronoms, calculé entre blocs d'au moins 1 500 mots, "
+    "corrigé de la dérive temporelle et comparé à des placebos de même structure pris chez les témoins. "
+    f"(1) Une chanson seule désigne son auteur au premier rang dans {_pct(att('fr', 'chronologique', 1))} à "
+    f"{_pct(att('en', 'meme_periode', 1))} des cas. (2) Sur dix-huit changements de nom ou de persona, un seul "
+    "déplace nettement l'écriture après correction des tests multiples : Deltron 3030, de Del the Funky Homosapien, "
+    "de façon stable sur deux albums ; des découpages artificiels de carrières par thème ou par registre "
+    "n'atteignent cet écart que dans 2 cas sur 299. Les simples changements de nom ne présentent aucun écart "
+    "détectable, sans qu'on puisse exclure des écarts modérés. (3) Pour Ziak, web7 n'est jamais parmi les cinq "
+    f"candidats les plus proches, et le rapport de vraisemblance favorise faiblement deux auteurs différents "
+    f"({_num(LR[M])} ; intervalle à 90 % par artiste [{_num(Z_INC['lr_boot_artistes_q05'])} ; "
+    f"{_num(Z_INC['lr_boot_artistes_q95'])}]). Mais un changement de nom documenté, celui de Dinos, produit le même "
+    "écart : les données n'excluent pas une plume commune transformée."
 )
 MOTS_CLES = ("Mots clés : stylométrie ; attribution d'auteur ; pseudonymes ; hétéronymes ; rap ; Ziak ; "
              "tests de permutation ; rapport de vraisemblance.")
@@ -143,6 +169,13 @@ BLOCS = [
           "personas en parallèle, à la manière des hétéronymes de Pessoa. Sur Pessoa, Skorinkin et Orekhov (2023) "
           "ont montré que des hétéronymes développés peuvent tromper le Delta de Burrows, alors que de simples "
           "pseudonymes ne le trompent pas."),
+    ("p", "La question croise plusieurs littératures. L'attribution d'auteur (Stamatatos, 2009) devient fragile sur "
+          "des textes courts (Eder, 2015) et quand le thème ou le genre diffère entre les textes de référence et les "
+          "textes à attribuer (Stamatatos, 2013 ; Sapkota et al., 2014). La vérification d'auteur se demande si deux "
+          "ensembles de textes ont le même auteur, sans liste fermée de candidats (Koppel et Winter, 2014) : c'est la "
+          "question posée pour Ziak. La stylométrie adversariale montre enfin qu'un auteur peut masquer "
+          "délibérément son style (Brennan et al., 2012). Une persona cumule ces difficultés : textes courts, "
+          "changement de domaine et, parfois, volonté de se démarquer."),
     ("p", "Nous distinguons trois situations : le **changement de nom seul** (Maître Gims devient Gims), la "
           "**persona successive**, qui remplace l'ancienne identité pour un temps ou pour de bon (Disiz la Peste "
           "devient Disiz Peter Punk, puis Disiz), et l'**hétéronyme simultané**, mené en parallèle du nom habituel "
@@ -191,23 +224,51 @@ BLOCS = [
           "Cette dernière mesure, qui ignore le thème et l'adresse des chansons, est la **mesure principale**. Elle "
           "a été choisie après une première exploration : les analyses ne sont donc pas préenregistrées, et la "
           "correction porte sur les quatre mesures."),
-    ("p", "**Statistique.** Pour deux ensembles de blocs A (avant, ou nom habituel) et B (après, ou persona), avec "
-          "d la distance, y l'année d'un bloc et b la pente de dérive, on calcule base = moyenne, sur les paires de "
-          "blocs d'une même phase, de d − b·|Δy| ; l'effet est la moyenne, sur les paires qui traversent la "
-          "transition, de d − base − b·|Δy|, divisée par une échelle s. L'échelle vaut la distance médiane entre "
-          "artistes contemporains (± 2 ans) moins la distance typique au sein d'un artiste : **0** correspond à deux "
-          "blocs d'un même artiste à la même époque, **1** à deux artistes différents. La pente b vient d'une "
-          "régression de la distance sur l'écart en années chez les témoins, avec un effet fixe par artiste. Chaque "
-          "comparaison n'utilise qu'au plus six blocs de chaque côté, les plus proches de la transition."),
+    ("p", "**Statistique.** Soit A (avant, ou nom habituel) et B (après, ou persona) deux ensembles de blocs, §d_{ij}§ la "
+          "distance entre les blocs §i§ et §j§, §y_i§ l'année d'un bloc et §g_{ij} = |y_i - y_j|§. La distance corrigée de la "
+          "dérive et la distance de référence au sein d'une phase sont"),
+    ("eq", r"\tilde d_{ij} = d_{ij} - b\,g_{ij}, \qquad "
+           r"\beta = \frac{1}{|P_A| + |P_B|} \sum_{(i,j) \in P_A \cup P_B} \tilde d_{ij},",
+     "(1)  d̃ij = dij − b·gij ;  β = moyenne de d̃ij sur les paires PA ∪ PB internes à chaque phase"),
+    ("p", "où §P_A§ et §P_B§ sont les paires non ordonnées de blocs distincts au sein de A et de B (chaque paire pèse "
+          "autant : la phase la plus fournie pèse donc davantage). L'effet est"),
+    ("eq", r"E = \frac{1}{s} \cdot \frac{1}{|A|\,|B|} \sum_{i \in A} \sum_{j \in B} \bigl(\tilde d_{ij} - \beta\bigr).",
+     "(2)  E = [ moyenne sur i ∈ A, j ∈ B de (d̃ij − β) ] / s"),
+    ("p", "La pente §b§ est estimée chez les témoins par une régression intra-artiste (effet fixe par artiste) de "
+          "§d_{ij}§ sur §g_{ij}§, sur toutes les paires de blocs d'un même témoin. L'échelle vaut"),
+    ("eq", r"s = \operatorname{med}_{\,a \neq a',\ |y_i - y_j| \le 2}\, d_{ij} \;-\; "
+           r"\operatorname{med}_{a}\ \overline{\tilde d}_{a},",
+     "(3)  s = médiane des distances entre blocs de témoins différents contemporains (± 2 ans) − médiane, sur les "
+     "témoins, de leur distance intra-artiste corrigée moyenne"),
+    ("p", "si bien que §E = 0§ correspond à deux blocs d'un même artiste à la même époque et §E = 1§ à deux artistes "
+          f"différents. Pour la mesure principale, §b§ vaut {_num(PR['fr'].pente_b_par_an, 4)} par an en français et "
+          f"{_num(PR['en'].pente_b_par_an, 4)} en anglais, et §s§ vaut {_num(PR['fr'].echelle_s, 3)} et "
+          f"{_num(PR['en'].echelle_s, 3)}, pour des distances typiques d'environ 0,7 : la distance entre artistes ne "
+          "dépasse que de 9 à 10 % celle au sein d'un artiste (toutes les mesures : parametres_effet.csv). L'échelle, estimée sur des dizaines de milliers de paires, est précise, mais elle amplifie "
+          "les écarts : un effet de 1 correspond à moins de 10 % de variation de distance. §b§ et §s§ sont estimés une fois puis "
+          "tenus fixes : leur incertitude n'est pas propagée dans les intervalles, mais les placebos utilisent les "
+          "mêmes valeurs, si bien que le test reste valide conditionnellement à elles. Chaque comparaison n'utilise "
+          "qu'au plus six blocs de chaque côté : les plus proches de la transition pour un changement successif ; "
+          "pour un hétéronyme simultané, six blocs de la persona régulièrement espacés dans le temps et les six "
+          "blocs du nom habituel les plus proches de leur année moyenne."),
     ("p", "**Placebos appariés et inférence.** L'unité d'inférence est la comparaison entière ; les paires de blocs "
           "ne sont jamais traitées comme indépendantes. Pour chaque cas, on prélève chez les témoins jusqu'à 4 000 "
           "fenêtres de même structure : même nombre de blocs de part et d'autre et écart temporel voisin (à "
           "1,5 an ou 50 % près) pour un changement successif ; répartition aléatoire des blocs d'une fenêtre de "
           "carrière entre deux groupes de mêmes tailles pour un hétéronyme simultané. Tous les témoins ayant "
-          "assez de blocs sont utilisés, et les fenêtres d'une même carrière peuvent se recouvrir. Ce dispositif "
-          "suppose que, hors changement de nom, le cas se comporte comme un témoin de même structure. Une "
-          "procédure max-T (Westfall et Young, 1993) corrige pour les quatre mesures en préservant leur corrélation, "
-          "puis la méthode de Holm (1979) pour les comparaisons de chaque corpus."),
+          "assez de blocs sont utilisés. Ce dispositif suppose que, hors changement de nom, le cas se comporte comme "
+          "un témoin de même structure. Pour chaque mesure §m§, l'effet est centré et réduit par la moyenne "
+          "§\\mu_m§ et l'écart-type §\\sigma_m§ de ses placebos ; la statistique max-T (Westfall et Young, 1993) et "
+          "sa valeur p unilatérale sont"),
+    ("eq", r"T = \max_{m} \frac{E_m - \mu_m}{\sigma_m}, \qquad "
+           r"p_{\max T} = \frac{1 + \#\{k : T^{(k)} \ge T\}}{1 + K},",
+     "(4)  T = max sur les mesures m de (Em − μm)/σm ;  p max-T = (1 + nombre de placebos k avec T(k) ≥ T) / (1 + K)"),
+    ("p", "où §T^{(k)}§ est la même statistique calculée sur le placebo §k§ parmi §K§. Cette valeur p teste "
+          "l'hypothèse « au moins une des quatre mesures s'écarte » en tenant compte de leur corrélation ; la "
+          "correction de Holm (1979) est ensuite appliquée aux comparaisons de chaque corpus. Deux contrôles "
+          "s'ajoutent : une version où chaque témoin pèse autant, quel que soit le nombre de fenêtres, qui se "
+          "recouvrent, qu'il fournit ; une version où les placebos sont aussi appariés sur l'écart de registre "
+          "(part de lignes répétées, mots par ligne) entre les deux côtés."),
     ("p", "**Incertitude, équivalence, sensibilité.** Un intervalle de confiance est obtenu par bootstrap des blocs "
           "dans chaque phase, seulement si chaque phase compte au moins trois blocs. L'équivalence à une absence "
           "d'effet est testée par deux tests unilatéraux (Lakens, 2017), soit un intervalle à 90 % contenu dans la "
@@ -234,7 +295,8 @@ BLOCS = [
           "répétée 100 fois ; les intervalles sont obtenus par bootstrap des artistes."),
     ("fig", "figure_2_attribution.png",
      "Figure 2. Part des requêtes où le bon artiste est classé premier, selon le nombre de chansons (100 tirages ; "
-     "bandes : intervalles de confiance à 95 % par bootstrap des artistes)."),
+     "bandes : intervalles de confiance à 95 % par bootstrap des artistes). Les deux corpus n'ont pas le même nombre "
+     "de candidats : les taux ne sont pas directement comparables entre langues."),
     ("p", f"**Une chanson ne suffit pas.** Avec une seule chanson (environ 500 mots), le bon artiste est premier dans "
           f"{_pct(att('fr', 'chronologique', 1))} des cas en français en diachronique, "
           f"{_pct(att('fr', 'meme_periode', 1))} en contemporain ; {_pct(att('en', 'chronologique', 1))} et "
@@ -248,130 +310,188 @@ BLOCS = [
           "période, quand le témoin typique l'est au rang 4 à 5."),
 
     ("h", "Changer de nom ou de persona déplace-t-il l'écriture ?"),
-    ("table", ["Conclusion", "Nombre", "Comparaisons"], SYNTHESE,
-     "Tableau 2. Synthèse des dix-huit comparaisons (mesure principale, blocs de 1 500 mots, option 1). Le détail "
-     "figure en annexe (tableau A1).",
-     ">{\\raggedright\\arraybackslash}p{4.4cm}c>{\\raggedright\\arraybackslash}X"),
+    ("table", ["Écart détecté", "Équivalent à 0", "Données", "N", "Comparaisons"], SYNTHESE,
+     "Tableau 2. Synthèse des dix-huit comparaisons (mesure principale, blocs de 1 500 mots, option 1), selon trois "
+     "décisions distinctes. Écart détecté : max-T puis Holm < 0,05 (« suggestif » : p max-T < 0,01 sans "
+     "correction de Holm). Équivalent à 0 : test d'équivalence avec une marge de 0,5 (« – » : non testable, "
+     "phase de moins de trois blocs). Détail en annexe (tableau A1).",
+     "ccc c>{\\raggedright\\arraybackslash}X"),
     ("p", f"**Un seul écart est détecté : Deltron 3030.** Face aux blocs contemporains de Del the Funky Homosapien, "
           f"l'écriture de Deltron 3030 s'écarte de {_num(DEL.effet)} (IC 95 % [{_num(DEL.ic95_bas)} ; {_num(DEL.ic95_haut)}]), "
           f"au-delà de la distance entre deux artistes, avec une valeur p de Holm de {_num(DEL.p_holm_maxT, 3)}. Les "
           f"quatre mesures concordent (caractères {_num(DEL.effet_cosine_delta_car3)}, mots fréquents "
           f"{_num(DEL.effet_burrows_delta_mots)}, mots outils {_num(DEL.effet_burrows_mots_outils)}), comme les quatre "
           f"modèles de dérive ({_num(min(DEL_DERIVES))} à {_num(max(DEL_DERIVES))}), les trois tailles de blocs (p de Holm "
-          f"{_num(DEL_750.p_holm_maxT, 3)} à 750 mots, {_num(DEL_3000.p_holm_maxT, 3)} à 3 000) et les placebos "
-          f"appariés en variabilité ({_num(DEL.p_holm_maxT_variabilite, 3)}). Les crédits désignent Del comme parolier ; "
-          "son seul co-auteur crédité est le producteur, Dan the Automator (tableau A2). Ce que l'analyse établit est un "
-          "écart d'écriture ; qu'il soit causé par l'autonomie du personnage plutôt que par l'univers de science-fiction "
-          "ou les contraintes narratives de l'album reste une hypothèse."),
+          f"{_num(DEL_750.p_holm_maxT, 3)} à 750 mots, {_num(DEL_3000.p_holm_maxT, 3)} à 3 000), les placebos "
+          f"appariés en variabilité ({_num(DEL.p_holm_maxT_variabilite, 3)}) ou en registre "
+          f"({_num(AUD_EN.loc['Deltron 3030', 'p_holm_maxT_registre_apparie'], 3)}), et la pondération par artiste. Les "
+          "crédits désignent Del comme parolier ; son seul co-auteur crédité est le producteur, Dan the Automator "
+          "(tableau A2). Les quatre mesures ne sont pas quatre preuves indépendantes : sur les placebos, leurs "
+          f"corrélations de rang vont de {_num(min(COR_CAR_PRIN))} (caractères et mesure principale) à "
+          f"{_num(max(COR_OUTILS))} (mots outils avec et sans pronoms)."),
+    ("p", "**L'écart est propre au personnage, pas à un album.** Deltron 3030 compte deux albums, en 2000 et en 2013. "
+          "Leurs écritures sont proches l'une de l'autre (écart "
+          f"{_num(DTR.filter(like='Deltron 2000 → Deltron 2013').iloc[0])}, malgré treize ans), et chacune s'écarte de "
+          f"Del à la même époque ({_num(DTR.filter(like='autour de 2000').iloc[0])} en 2000, "
+          f"{_num(DTR.filter(like='autour de 2013').iloc[0])} en 2013). L'auteur reste néanmoins repérable : pris un par "
+          f"un parmi {int(DTR_ATT.n_candidats.iloc[0])} candidats, les blocs de Deltron placent Del au rang "
+          f"{int(DTR_ATT.rang_del.median())} en médiane (de {int(DTR_ATT.rang_del.min())} à "
+          f"{int(DTR_ATT.rang_del.max())}), jamais au premier. Le personnage a donc une écriture stable et distincte, "
+          "que l'on retrouve d'un album à l'autre."),
+    ("p", "**Pseudo-hétéronymie : un projet très différent ne suffit pas.** Pour savoir si un écart de cette taille "
+          "apparaît dès qu'un auteur sépare des projets différents, nous coupons artificiellement la carrière de chaque "
+          "témoin américain en deux « personas » qui n'existent pas : selon le thème (deux groupes de chansons formés "
+          "par k-moyennes sur les mots pleins) ou selon le registre (moitié la plus chantée, moitié la plus rappée), "
+          "puis nous calculons la même statistique. Dans ce même espace, Deltron 3030 vaut "
+          f"{_num(PSEUDO[PSEUDO.decoupage == 'thème'].effet_deltron_meme_espace.iloc[0])}. Le découpage thématique donne "
+          f"un écart médian de {_num(PSEUDO[PSEUDO.decoupage == 'thème'].effet.median())} ; "
+          f"{int((PSEUDO[PSEUDO.decoupage == 'thème'].effet >= PSEUDO[PSEUDO.decoupage == 'thème'].effet_deltron_meme_espace).sum())} "
+          f"témoins sur {int((PSEUDO.decoupage == 'thème').sum())} atteignent Deltron. Le découpage de registre donne "
+          f"{_num(PSEUDO[PSEUDO.decoupage == 'registre'].effet.median())} en médiane et au plus "
+          f"{_num(PSEUDO[PSEUDO.decoupage == 'registre'].effet.max())} ; aucun témoin n'atteint Deltron. Un écart de 1,5 "
+          "est donc rare, mais pas impossible sans persona, quand les thèmes d'un même auteur divergent fortement. Il "
+          "reste que le thème et l'univers d'un projet peuvent produire une partie de l'écart : notre résultat ne "
+          "sépare pas complètement le personnage de son univers."),
     ("fig", "figure_3_effets.png",
-     "Figure 3. Effet local de chaque comparaison (mesure principale). Point : effet ; trait : intervalle de confiance "
-     "à 95 % (au moins trois blocs par phase) ; bande grise : intervalle couvrant 90 % des placebos appariés de cette "
-     "comparaison (du 5e au 95e centile). Symbole plein : écart significatif après correction."),
+     "Figure 3. Effet local de chaque comparaison (mesure principale). Point : effet ; trait fin de couleur : "
+     "intervalle de confiance à 95 % (au moins trois blocs par phase) ; bande grise : 90 % des placebos appariés "
+     "(5e au 95e centile) ; tiret noir vertical : seuil de décision (95e centile des placebos). Symbole plein : écart "
+     "significatif après correction."),
     ("p", f"**Les changements de nom ne présentent aucun écart détectable.** Aucun des cinq changements de nom seul, "
           f"ni le passage de Joke à Ateyaba (classé comme persona successive), ne dépasse ses placebos. Avec une marge de "
           f"0,5, seul Snoop Doggy Dogg devenu Snoop Dogg est équivalent à une absence d'effet (IC 90 % "
           f"[{_num(SNOOP.ic90_bas)} ; {_num(SNOOP.ic90_haut)}]) ; aucun cas ne l'est avec une marge de 0,25 ; avec 0,75, "
           "mgk, Viktor Vaughn et Bobby Digital le deviennent aussi. Pour les autres, l'intervalle reste trop large pour "
-          "exclure un écart modéré : dans les limites de sensibilité du protocole, ils ne présentent pas d'écart "
-          "détectable au-delà de la variabilité temporelle de référence."),
+          "exclure un écart modéré. Le cas de Snoop Doggy Dogg illustre pourquoi le tableau 2 sépare les décisions : "
+          f"sa valeur p max-T ({_num(SNOOP.p_maxT, 3)}) est petite alors que la mesure principale ne bouge pas "
+          f"({_num(SNOOP.effet)}). Elle est portée par les suites de caractères ({_num(SNOOP.effet_cosine_delta_car3)}), "
+          "qui suivent aussi l'orthographe des transcriptions ; après correction de Holm, elle n'est plus "
+          f"significative ({_num(SNOOP.p_holm_maxT, 3)})."),
     ("p", f"**Trois écarts restent suggestifs.** Kool Keith face à Dr. Octagon (p max-T {_num(OCT.p_maxT, 3)}) et "
           f"Dr. Dooom ({_num(DOO.p_maxT, 3)}), et Snoop Lion face au Snoop Dogg revenu ({_num(RET.p_maxT, 3)}) ne "
           "survivent pas à la correction de Holm avec des blocs de 1 500 mots. Dr. Octagon devient significatif avec "
           f"des blocs de 3 000 mots ({_num(OCT_3000.p_holm_maxT, 3)}), Dr. Dooom et le retour de Snoop Dogg avec des "
           f"blocs de 750 mots ({_num(DOO_750.p_holm_maxT, 3)} et {_num(RET_750.p_holm_maxT, 3)}). Les phases d'un ou deux "
           "blocs (WZRD, Peter Punk, Delusional Thomas) ne sont pas informatives : leurs placebos dépassent 1,6 au "
-          "95e centile."),
+          "95e centile. Ni la pondération par artiste ni l'appariement en registre ne changent ces conclusions ; "
+          f"seul Dr. Octagon, à la limite, passe sous 0,05 après Holm dans le second tirage des placebos "
+          f"({_num(AUD_EN.loc['Dr. Octagon', 'p_holm_maxT_poids_artiste'], 3)}), ce qui confirme son statut de cas limite."),
 
     ("h", "Retour à Ziak : les textes sont-ils compatibles avec ceux de web7 ?"),
     ("p", "Nous testons trois hypothèses : **H1**, une plume commune et peu transformée ; **H2**, des auteurs "
-          "différents ; **H3**, une écriture collective, ou une plume commune transformée par le personnage, comme "
-          "pour Deltron 3030. La stylométrie ne peut pas séparer H2 de H3 ; elle peut dire si les textes sont plus "
-          "typiques de H1 ou de H2. La statistique est la même que précédemment, entre les blocs de web7 antérieurs "
-          "à 2020 et six blocs de Ziak répartis sur 2020-2025."),
+          "différents ; **H3**, une écriture collective, ou une plume commune transformée par le personnage. La "
+          "stylométrie peut dire si les textes sont plus typiques de H1 ou de H2 ; H3 n'a pas de population de "
+          "référence et ne peut être calibrée que par des repères. La statistique est celle de l'équation (2), entre "
+          "les six blocs de web7 antérieurs à 2020 les plus proches de 2020 et six des dix-huit blocs de Ziak. Ces six "
+          "blocs sont choisis régulièrement espacés dans le temps (années "
+          f"{', '.join(str(int(float(v))) for v in Z_SOUS.iloc[0].blocs.split())}), selon la règle des hétéronymes "
+          "simultanés ; cette règle n'a pas été préenregistrée, et le test 4 en mesure l'influence."),
     ("p", f"**Test 1 : web7 n'est pas le candidat le plus proche.** Parmi {int(Z_RANG.loc[M, 'n_candidats'])} artistes "
-          f"contemporains (au moins trois blocs depuis 2015, critère fixé avant le calcul), web7 se classe "
-          f"{int(Z_RANG.loc[M, 'rang_web7'])}e avec la mesure principale, et entre "
-          f"{int(Z_RANG.rang_web7.min())}e et {int(Z_RANG.rang_web7.max())}e avec les quatre mesures. En rééchantillonnant "
-          f"les blocs de Ziak, son rang varie entre {int(Z_STAB['rang_q05'])} et {int(Z_STAB['rang_q95'])} (90 % des "
-          "tirages), et il n'entre jamais dans les cinq premiers. Les premiers rangs changent d'une mesure à l'autre ; "
-          "nous ne les interprétons pas comme des auteurs possibles."),
-    ("p", f"**Test 2 : l'écart est plus typique de deux auteurs différents.** Nous comparons l'écart web7–Ziak "
-          f"({_num(Z_CAL.loc[M, 'effet_observe'])}) à deux distributions de même structure prises chez les témoins : des "
-          f"paires « même auteur » (deux périodes d'un témoin) et des paires « auteurs différents » (la seconde "
-          f"contemporaine de Ziak). Il se situe au {Z_CAL.loc[M, 'percentile_meme_auteur'] * 100:.0f}e centile des "
-          f"paires même auteur et au {Z_CAL.loc[M, 'percentile_auteurs_differents'] * 100:.0f}e des paires d'auteurs "
-          f"différents (figure 4). Le rapport de vraisemblance, estimé par densités à noyau, est inférieur à 1 pour les "
-          f"quatre mesures ({_num(LR.min())} à {_num(LR.max())}) : les données favorisent modérément H2 face à H1. Ce "
-          "rapport mesure la force de l'observation ; ce n'est pas la probabilité que web7 soit l'auteur."),
+          f"contemporains (au moins trois blocs depuis 2015), web7 se classe {int(Z_RANG.loc[M, 'rang_web7'])}e avec la "
+          f"mesure principale, et entre {int(Z_RANG.rang_web7.min())}e et {int(Z_RANG.rang_web7.max())}e avec les quatre "
+          "mesures. Ce rang dépend de la liste de candidats et de la composition du corpus : c'est un indice, pas une "
+          "preuve. Les premiers rangs changent d'une mesure à l'autre ; nous ne les interprétons pas comme des auteurs "
+          "possibles."),
+    ("p", f"**Test 2 : l'écart est un peu plus typique de deux auteurs différents.** Nous comparons l'écart web7–Ziak "
+          f"({_num(Z_CAL.loc[M, 'effet_observe'])}) à deux distributions de même structure prises chez les témoins "
+          f"français : {int(Z_INC['n_paires_meme_auteur'])} paires « même auteur » (deux périodes d'un des "
+          f"{int(Z_INC['n_artistes_meme_auteur'])} témoins assez fournis) et 4 000 paires « auteurs différents » (la "
+          f"seconde contemporaine de Ziak). Il se situe au {Z_CAL.loc[M, 'percentile_meme_auteur'] * 100:.0f}e centile des "
+          f"paires même auteur ({Z_INC['percentile_meme_auteur_poids_artiste'] * 100:.0f}e si chaque témoin pèse autant) et "
+          f"au {Z_CAL.loc[M, 'percentile_auteurs_differents'] * 100:.0f}e des paires d'auteurs différents (figure 4). Le "
+          f"rapport de vraisemblance, estimé par densités à noyau, vaut {_num(LR[M])} ; en tirant des artistes plutôt "
+          f"que des paires (bootstrap par artiste), sa médiane est de {_num(Z_INC['lr_boot_artistes_mediane'])} et son "
+          f"intervalle à 90 % "
+          f"[{_num(Z_INC['lr_boot_artistes_q05'])} ; {_num(Z_INC['lr_boot_artistes_q95'])}], et il vaut "
+          f"{_num(Z_INC['lr_chaque_artiste_pese_1'])} si chaque témoin pèse autant. Les quatre mesures donnent "
+          f"{_num(LR.min())} à {_num(LR.max())}. Un rapport de 0,6 signifie que l'observation est environ 1,7 fois plus "
+          "probable sous H2 que sous H1 : c'est une preuve faible. Ce n'est pas la probabilité que web7 soit l'auteur."),
     ("fig", "figure_4_ziak_web7.png",
      "Figure 4. Écart entre web7 (2016-2019) et Ziak (2020-2025), face aux paires « même auteur » et « auteurs "
-     "différents » de même structure prises chez les témoins français. Repère : l'écart Del / Deltron 3030, mesuré "
-     "dans le corpus américain (échelle propre à ce corpus, valeur indicative)."),
-    ("p", f"**Test 3 : la méthode distingue bien les deux situations.** À cette quantité de texte, la statistique "
-          f"sépare les paires même auteur des paires d'auteurs différents avec une AUC de {_num(Z_CAL['auc'].min())} à "
-          f"{_num(Z_CAL['auc'].max())}. Sur des paires tenues à part, le rapport dépasse 1 pour "
-          f"{_pct(Z_CTRL.iloc[0].part_LR_sup_1)} des paires même auteur et seulement {_pct(Z_CTRL.iloc[1].part_LR_sup_1)} "
-          f"des paires d'auteurs différents. Les changements de nom français connus sont reconnus dans "
-          f"{int((POS.LR > 1).sum())} cas sur {len(POS)} (rapport de {_num(POS.LR.min())} pour Dinos à "
-          f"{_num(POS.LR.max())} pour Disiz)."),
-    ("p", f"**Tests 4 et 5 : le résultat est stable, avec une exception.** Les quatre mesures donnent la même "
-          f"conclusion. Période par période, l'écart avec web7 se situe entre le {PER_M.percentile_meme_auteur.min() * 100:.0f}e "
-          f"et le {PER_M.percentile_meme_auteur.max() * 100:.0f}e centile des paires même auteur pour la mesure principale "
-          "(Akimbo, Chrome, Essonne History X). Seule exception : avec les suites de caractères, la dernière période est "
-          f"plus proche ({_num(EHX_CAR.effet)}, {EHX_CAR.percentile_meme_auteur * 100:.0f}e centile des paires même auteur). "
-          "Cette période est aussi celle où Genius annote web7 parmi les auteurs de plusieurs titres ; la coïncidence "
-          "est notable, mais elle ne repose que sur une mesure."),
+     "différents » de même structure prises chez les témoins français. Triangles : changements de nom français "
+     "connus, calculés dans le même espace et avec la même structure (repères pour H3)."),
+    ("p", f"**Test 3 : la méthode est validée sur des artistes qu'elle n'a pas vus.** Nous coupons {len(Z_VAL)} fois "
+          "les témoins en deux moitiés d'artistes disjointes ; la dérive, l'échelle et les densités sont estimées sur la "
+          "première, et les paires évaluées ne contiennent que des artistes de la seconde. L'AUC moyenne est de "
+          f"{_num(Z_VAL.auc_test.mean())} (de {_num(Z_VAL.auc_test.min())} à {_num(Z_VAL.auc_test.max())}) ; le rapport "
+          f"dépasse 1 pour {_pct(Z_VAL.meme_auteur_LR_sup_1.mean())} des paires même auteur et "
+          f"{_pct(Z_VAL.auteurs_diff_LR_sup_1.mean())} des paires d'auteurs différents. Le rapport de web7 y varie de "
+          f"{_num(Z_VAL.LR_web7.min())} à {_num(Z_VAL.LR_web7.max())} (médiane {_num(Z_VAL.LR_web7.median())}). Ces témoins "
+          "ont toutefois servi à mettre au point le protocole : la validation est séparée par artiste, mais pas "
+          "indépendante des choix de méthode."),
+    ("p", f"**Test 4 : le choix des blocs de Ziak compte.** Sur {len(Z_SOUS_TIR)} sous-ensembles de six blocs tirés au "
+          f"hasard parmi les dix-huit, l'écart varie de {_num(Z_SOUS_TIR.effet_web7.quantile(.05))} à "
+          f"{_num(Z_SOUS_TIR.effet_web7.quantile(.95))} (90 % des tirages), le rang de web7 de "
+          f"{int(Z_SOUS_TIR.rang_web7.quantile(.05))} à {int(Z_SOUS_TIR.rang_web7.quantile(.95))}, et le rapport de "
+          f"vraisemblance de {_num(Z_SOUS_TIR.LR.quantile(.05))} à {_num(Z_SOUS_TIR.LR.quantile(.95))} : il dépasse 1 "
+          f"dans {_pct((Z_SOUS_TIR.LR > 1).mean())} des tirages. web7 n'entre jamais dans les cinq premiers. Avec les "
+          f"dix-huit blocs, l'écart vaut {_num(float(Z_18.effet_web7))} et web7 se classe {int(Z_18.rang_web7)}e. Période "
+          f"par période, l'écart se situe entre le {PER_M.percentile_meme_auteur.min() * 100:.0f}e et le "
+          f"{PER_M.percentile_meme_auteur.max() * 100:.0f}e centile des paires même auteur. Seule exception : avec les "
+          f"suites de caractères, la dernière période (Essonne History X) est plus proche ({_num(EHX_CAR.effet)}, "
+          f"{EHX_CAR.percentile_meme_auteur * 100:.0f}e centile), période où Genius annote web7 parmi les auteurs de "
+          "plusieurs titres ; la coïncidence ne repose que sur une mesure."),
+    ("p", f"**Test 5 : repères pour H3.** Les changements de nom français connus, calculés dans le même espace, donnent "
+          + " ; ".join(f"{x.changement} {_num(x.effet)} (rapport {_num(x.LR)})" for x in Z_H3.itertuples()
+                      if not x.changement.startswith("web7")) +
+          f". Trois sont nettement du côté « même auteur ». Celui de Dinos, d'un même auteur par définition, donne un "
+          f"écart de {_num(DINOS.effet)}, presque identique à celui de web7 et Ziak, et un rapport inférieur à 1 : il "
+          "serait classé du mauvais côté. Ce ne sont pas des validations indépendantes (quatre cas, examinés pendant "
+          "la mise au point), mais ils montrent qu'un auteur connu peut produire l'écart observé."),
     ("p", "**Que peut-on conclure ?** Les textes de Ziak ne présentent pas la proximité attendue d'une plume commune "
-          "peu transformée avec web7 : H1 est défavorisée, sans être exclue. H3 reste ouverte : un auteur qui "
-          "invente un personnage peut s'éloigner de son écriture plus encore que ne le font Ziak et web7, comme Del "
-          "avec Deltron 3030. La stylométrie évalue la compatibilité d'une hypothèse d'écriture ; elle n'établit "
-          "l'identité de personne."),
-
-    ("h", "Analyses exploratoires"),
-    ("p", "Une première version de l'étude comparait des phases entières à des coupures placebo non appariées. Elle "
-          "faisait apparaître de forts écarts pour WZRD, Snoop Lion, Dr. Octagon et Peter Punk, que l'analyse appariée "
-          "ne confirme pas. Les résultats qui suivent portent sur cette version et restent descriptifs. Chez les "
-          "témoins, l'écart entre la moitié la plus chantée et la moitié la plus rappée d'une carrière (part de lignes "
-          "répétées, mots par ligne) n'est que faiblement associé à l'écart de style (R² ≤ 0,06 dans une régression "
-          "linéaire de l'effet sur l'écart de registre) : dans ce modèle, chanter davantage explique peu les écarts. "
-          "Par ailleurs, les blocs de Viktor Vaughn, Dr. Dooom et Bobby Digital désignent leur auteur aux tout premiers "
-          "rangs ; Delusional Thomas (voix et écriture volontairement déformées par Mac Miller ; Brennan et al., 2012), "
-          "Snoop Lion et mgk le perdent. Les crédits d'écriture (tableau A2) montrent que Snoop Lion et mgk mobilisent "
-          "d'autres auteurs."),
+          "peu transformée avec web7 : H1 est faiblement défavorisée, sans être exclue, et cette conclusion dépend "
+          "des blocs retenus. H3 reste ouverte : un auteur qui change de nom, comme Dinos, peut s'éloigner autant de "
+          "son écriture antérieure. La stylométrie évalue la compatibilité d'une hypothèse d'écriture ; elle "
+          "n'établit l'identité de personne."),
 
     ("h", "Discussion"),
-    ("p", "La stylométrie ne mesure pas directement une identité : elle mesure des régularités textuelles, qui "
-          "dépendent de l'auteur, mais aussi du projet et de ses contraintes. Nos résultats en montrent les deux faces. "
-          "La plupart des changements de nom ne déplacent pas l'écriture de façon détectable, et les personnages joués "
-          "dans l'univers habituel de l'artiste non plus. Mais un auteur peut, avec un projet conçu comme un monde à "
-          "part, écrire aussi loin de lui-même qu'un autre artiste : Deltron 3030 en est le seul exemple établi ici."),
+    ("p", "**Ce qui est établi.** Dans ces corpus et avec ce protocole : une chanson seule désigne rarement son auteur ; "
+          "aucun des changements de nom étudiés ne présente d'écart d'écriture détectable, et un seul est équivalent à "
+          "une absence d'écart ; l'écriture de Deltron 3030 s'écarte de celle de Del, de façon stable sur deux albums "
+          "et robuste aux variantes testées ; les textes de Ziak sont un peu plus typiques de deux auteurs différents "
+          "que d'une plume commune avec web7, mais faiblement, et pas pour tous les choix de blocs."),
+    ("p", "**Ce qui reste une hypothèse.** Que l'écart de Deltron vienne de l'autonomie du personnage plutôt que de son "
+          "univers de science-fiction : les découpages thématiques de témoins atteignent rarement cet écart, mais "
+          "n'imitent pas un projet conceptuel complet. Que les cas suggestifs (Dr. Octagon, Dr. Dooom, le retour de "
+          "Snoop Dogg) traduisent de vrais écarts. Que la proximité des suites de caractères sur la dernière période "
+          "de Ziak reflète une contribution de web7."),
+    ("p", "**Ce qui serait une extrapolation.** Conclure que les hétéronymes en général transforment l'écriture (un seul "
+          "cas établi), que les changements de nom ne la changent jamais (des écarts modérés restent possibles), ou "
+          "que web7 n'écrit pas pour Ziak (H3 reste ouverte, et un auteur connu, Dinos, produit le même écart)."),
     ("p", "La principale leçon est méthodologique. Une comparaison naïve faisait apparaître six écarts forts ; une "
           "comparaison appariée et corrigée n'en confirme qu'un. Pour juger d'un changement d'écriture, ou d'une plume "
           "commune, il faut des références qui reproduisent la structure des données, une correction des tests "
-          "multiples, une calibration sur des auteurs connus, et assez de texte : une ou deux chansons, ou une phase "
-          "d'un seul bloc, ne permettent pas de conclure."),
+          "multiples, une calibration sur des auteurs connus, une incertitude au niveau des artistes et assez de "
+          "texte. Une première version, non appariée, signalait ainsi de forts écarts pour WZRD, Snoop Lion, Dr. Octagon "
+          "et Peter Punk. Les crédits (tableau A2) rappellent enfin qu'une persona peut changer d'auteurs : Snoop Lion "
+          "et mgk mobilisent d'autres plumes, et Delusional Thomas déforme volontairement l'écriture de Mac Miller."),
     ("p", "**Limites.** Les cas sont peu nombreux et plusieurs phases sont trop courtes. La mesure principale a été "
-          "choisie après exploration ; seule une validation sur des données indépendantes permettrait de parler "
-          "d'analyse confirmatoire. Les marges d'équivalence sont des conventions, présentées à trois niveaux. Les "
-          "placebos d'une même carrière se recouvrent, ce qui rend leur distribution plus irrégulière ; la validité "
-          "des valeurs p repose sur l'échangeabilité entre cas et témoins de même structure. Le genre musical n'est "
-          "contrôlé qu'indirectement (mots outils, registre), faute d'étiquettes de sous-genre pour les témoins. Les "
-          "featurings ne sont pas exclus du corpus américain. Les crédits viennent de Wikipédia. Pour Ziak, la vérité "
-          "de référence est inconnue, et la référence de web7 ne compte que dix blocs."),
+          "choisie après exploration, et la validation séparée par artiste réutilise les témoins qui ont servi à mettre "
+          "au point le protocole : seule une validation sur des données neuves permettrait de parler d'analyse "
+          "confirmatoire. Les marges d'équivalence sont des conventions. La validité des valeurs p repose sur "
+          "l'échangeabilité entre cas et témoins de même structure ; les placebos sont appariés sur la structure "
+          "temporelle, la variabilité et le registre, mais pas sur le sous-genre, les producteurs ou les "
+          "collaborations, faute d'étiquettes pour les témoins. Les featurings ne sont pas exclus du corpus américain. "
+          "Les crédits viennent de Wikipédia. Pour Ziak, la vérité de référence est inconnue, la référence de web7 ne "
+          "compte que dix blocs, et H3 n'est calibrée que par des repères."),
     ("p", "**Reproductibilité.** Le code, les tableaux de résultats, les placebos et les distributions de calibration "
           "sont dans le dossier Heteronymes/ du dépôt du projet : pilote.py et noyau.py (blocs, distances), "
-          "robustesse.py (analyse principale, graine 20261203, option --tmin), ziak_web7.py (graine 20261204), "
-          "attribution_chanson.py, separation_genre.py, puis figures_article.py et generer_article.py. Chaque script "
-          "se lance avec --corpus fr, fr2 ou en ; les paramètres sont rappelés en tête de chaque fichier. "
-          "Environnement : Python 3.9, NumPy 1.26.4, pandas 2.3.3, scikit-learn 1.3.0, SciPy 1.13.1. Les paroles ne "
-          "sont pas redistribuées. Une archive pérenne du code, avec un identifiant DOI, reste à créer."),
+          "robustesse.py (analyse principale, graine 20261203), revue3.py (audit, pseudo-hétéronymie, Deltron ; "
+          "graine 20261205), ziak_web7.py et ziak_validation.py (graines 20261204 et 20261206), parametres_echelle.py, "
+          "attribution_chanson.py, separation_genre.py, puis figures_article.py et generer_latex.py. Les paroles ne sont "
+          "pas redistribuées. Le corpus américain se reconstruit à partir du jeu de données public : "
+          "collecte_anglophone.py télécharge les dix fichiers et vérifie leur empreinte SHA-256, consignée dans "
+          "provenance.json, puis applique les filtres décrits plus haut. Le corpus français dépend des archives LRFAF "
+          "et de Genius. Environnement : Python 3.9, NumPy 1.26.4, pandas 2.3.3, scikit-learn 1.3.0, SciPy 1.13.1. "
+          "Une archive pérenne du code avec un identifiant DOI, et la publication des fréquences de mots outils par "
+          "bloc (qui suffisent à refaire la mesure principale sans les paroles), restent à faire."),
 
     ("h", "Conclusion"),
     ("p", "Une chanson ne suffit pas à reconnaître son auteur, et le temps brouille la piste. Les changements de nom "
           "étudiés ne laissent pas d'écart d'écriture détectable, sans qu'on puisse exclure des écarts modérés ; un "
           "seul projet-persona, Deltron 3030, déplace nettement l'écriture de son auteur. Appliquée à Ziak, la méthode "
-          "ne trouve pas chez web7 la proximité attendue d'une plume commune, mais elle ne peut pas exclure une plume "
-          "transformée ou partagée. Derrière un masque, les textes donnent des indices, jamais une identité."),
+          "ne trouve pas chez web7 la proximité attendue d'une plume commune, mais la preuve est faible et elle ne peut "
+          "pas exclure une plume transformée ou partagée. Derrière un masque, les textes donnent des indices, jamais une identité."),
 
     ("refs", [
         "Brennan, M., Afroz, S. et Greenstadt, R. (2012). Adversarial stylometry: Circumventing authorship recognition "
@@ -380,20 +500,30 @@ BLOCS = [
         "and Linguistic Computing, 17(3), 267–287.",
         "carlosgdcj (s. d.). Genius Song Lyrics with Language Information [jeu de données]. Kaggle. "
         "https://www.kaggle.com/datasets/carlosgdcj/genius-song-lyrics-with-language-information",
+        "Eder, M. (2015). Does size matter? Authorship attribution, small samples, big problem. Digital Scholarship "
+        "in the Humanities, 30(2), 167–182.",
         "Evert, S., Proisl, T., Jannidis, F., Reger, I., Pielström, S., Schöch, C. et Vitt, T. (2017). Understanding "
         "and explaining Delta measures for authorship attribution. Digital Scholarship in the Humanities, 32(suppl. 2), ii4–ii16.",
         "Génération (2023, 4 avril). Ziak : 7 Jaws/Web 7 se cache-t-il sous le masque ? Sa réponse cash ! "
         "https://generations.fr/news/musique/72742/ziak-7-jaws-web-7-se-cache-t-il-sous-le-masque-sa-reponse-cash",
         "Holm, S. (1979). A simple sequentially rejective multiple test procedure. Scandinavian Journal of "
         "Statistics, 6(2), 65–70.",
+        "Koppel, M. et Winter, Y. (2014). Determining if two documents are written by the same author. Journal of "
+        "the Association for Information Science and Technology, 65(1), 178–187.",
         "Lakens, D. (2017). Equivalence tests: A practical primer for t tests, correlations, and meta-analyses. "
         "Social Psychological and Personality Science, 8(4), 355–362.",
         "regicid (s. d.). LRFAF : corpus de paroles de rap français [jeu de données]. Hugging Face. "
         "https://huggingface.co/datasets/regicid/LRFAF",
+        "Sapkota, U., Solorio, T., Montes-y-Gómez, M., Bethard, S. et Rosso, P. (2014). Cross-topic authorship "
+        "attribution: Will out-of-topic data help? Proceedings of COLING 2014, 1228–1237.",
         "Skorinkin, D. et Orekhov, B. (2023). Hacking stylometry with multiple voices: Imaginary writers can override "
         "authorial signal in Delta. Digital Scholarship in the Humanities, 38(3), 1247–1266.",
         "Smith, P. W. H. et Aldridge, W. (2011). Improving authorship attribution: Optimizing Burrows' Delta method. "
         "Journal of Quantitative Linguistics, 18(1), 63–88.",
+        "Stamatatos, E. (2009). A survey of modern authorship attribution methods. Journal of the American Society "
+        "for Information Science and Technology, 60(3), 538–556.",
+        "Stamatatos, E. (2013). On the robustness of authorship attribution based on character n-gram features. "
+        "Journal of Law and Policy, 21(2), 421–439.",
         "theelderemo (2026). Genius English Song Lyrics – Cleaned & Deduplicated [jeu de données, licence MIT]. "
         "Hugging Face. doi:10.57967/hf/7978. https://huggingface.co/datasets/theelderemo/genius-lyrics-cleaned",
         "Westfall, P. H. et Young, S. S. (1993). Resampling-Based Multiple Testing: Examples and Methods for p-Value "
@@ -401,12 +531,14 @@ BLOCS = [
     ]),
 
     ("annexe", "Annexe"),
-    ("table", ["Comparaison", "Blocs", "Effet", "IC 95 %", "IC 90 %", "Seuil", "p max-T", "p Holm", "Conclusion"],
+    ("table", ["Comparaison", "Blocs", "Effet", "IC 95 %", "IC 90 %", "Seuil", "p max-T", "p Holm", "Écart", "Équiv."],
      TABLEAU_COMPLET,
      "Tableau A1. Résultats détaillés (mesure principale, blocs de 1 500 mots, option 1). Seuil : 95e centile des "
-     "placebos appariés, qui indique la sensibilité de la comparaison. Classement par type : nom seul, persona "
-     "successive, hétéronyme simultané.",
-     "@{}>{\\raggedright\\arraybackslash}p{3.4cm}ccccccc>{\\raggedright\\arraybackslash}X@{}"),
+     "placebos appariés (mesure principale), qui indique la sensibilité de la comparaison. p max-T : test de « au "
+     "moins une des quatre mesures s'écarte » ; il peut être petit quand la mesure principale ne bouge pas (voir "
+     "le texte pour Snoop Doggy Dogg). Écart, Équiv. : décisions du tableau 2. Classement par type : nom seul, "
+     "persona successive, hétéronyme simultané.",
+     "@{}>{\\raggedright\\arraybackslash}p{3.3cm}ccccccccc@{}"),
     ("table", ["Persona", "Crédits d'écriture", "Lecture"],
      [["Deltron 3030 (2000, 2013)", "Del + Dan the Automator (producteur), Kid Koala en 2013 ; Del crédité « lyricist »", "paroles de Del"],
       ["Dr. Octagon (1996, 2018)", "Kool Keith + Dan the Automator (producteur)", "paroles de Kool Keith"],

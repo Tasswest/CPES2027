@@ -20,8 +20,21 @@ POLICES = Path(matplotlib.__file__).parent / "mpl-data/fonts/ttf"
 ACCENT = "#2a78d6"
 
 
+def maths_texte(texte: str) -> str:
+    """§...§ (formule LaTeX) en texte simple pour Word."""
+    def conv(m):
+        t = m.group(1)
+        for a, b_ in [(r"\tilde d", "d̃"), (r"\beta", "β"), (r"\le", "≤"), (r"\ge", "≥"), ("_{ij}", "ij"),
+                      ("_A", "A"), ("_B", "B"), ("_i", "i"), ("_j", "j"), ("_m", "m"), (r"\max", "max"), (r"\mu", "μ"), (r"\sigma", "σ"), ("^{(k)}", "(k)"),
+                      (r"\,", ""), ("{", ""), ("}", ""), ("\\", "")]:
+            t = t.replace(a, b_)
+        return t
+    return re.sub(r"§(.+?)§", conv, texte)
+
+
 def morceaux(texte: str):
     """Découpe le **gras** en segments (texte, gras)."""
+    texte = maths_texte(texte)
     for i, m in enumerate(re.split(r"\*\*", texte)):
         if m:
             yield m, i % 2 == 1
@@ -79,6 +92,8 @@ def word():
             doc.add_picture(str(ICI / b[1]), width=Cm(15.5))
             doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
             para(b[2], 8.5, italique=True)
+        elif b[0] == "eq":
+            para(b[2], 10, italique=True, align=WD_ALIGN_PARAGRAPH.CENTER)
         elif b[0] == "encadre":
             h = doc.add_paragraph(); r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(10.5)
             for x in b[2]:
