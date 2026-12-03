@@ -36,8 +36,6 @@ def word():
     doc = Document()
     for s in doc.sections:
         s.left_margin = s.right_margin = Cm(2.2); s.top_margin = s.bottom_margin = Cm(2.0)
-        s.header.paragraphs[0].text = T.ENTETE
-        s.header.paragraphs[0].runs[0].font.size = Pt(8)
     st = doc.styles["Normal"]; st.font.name = "Georgia"; st.font.size = Pt(10.5)
     st.paragraph_format.space_after = Pt(6); st.paragraph_format.line_spacing = 1.15
 
@@ -53,7 +51,7 @@ def word():
 
     t = doc.add_paragraph(); r = t.add_run(T.TITRE); r.bold = True; r.font.size = Pt(22)
     para(T.SOUS_TITRE, 13, align=WD_ALIGN_PARAGRAPH.LEFT)
-    para(T.DATE, 9, italique=True, align=WD_ALIGN_PARAGRAPH.LEFT, couleur="#52514e")
+    para(T.DATE, 9, italique=True, align=WD_ALIGN_PARAGRAPH.LEFT)
     h = doc.add_paragraph(); r = h.add_run("Résumé"); r.bold = True; r.font.size = Pt(11)
     para(T.RESUME, 9.5)
     para(T.MOTS_CLES, 9, italique=True)
@@ -61,12 +59,11 @@ def word():
         if b[0] == "h":
             h = doc.add_paragraph(); h.paragraph_format.space_before = Pt(12)
             r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(13)
-            r.font.color.rgb = RGBColor.from_string(ACCENT.strip("#"))
         elif b[0] == "p":
             para(b[1])
         elif b[0] == "table":
             _, entetes, lignes, note = b[:4]
-            tab = doc.add_table(rows=1, cols=len(entetes)); tab.style = "Light List Accent 1"
+            tab = doc.add_table(rows=1, cols=len(entetes)); tab.style = "Light List"
             for c, e in zip(tab.rows[0].cells, entetes):
                 c.text = e
             for l in lignes:
@@ -77,11 +74,11 @@ def word():
                 for c in row.cells:
                     for p in c.paragraphs:
                         for r in p.runs: r.font.size = Pt(8.5)
-            para(note, 8.5, italique=True, couleur="#52514e")
+            para(note, 8.5, italique=True)
         elif b[0] == "fig":
             doc.add_picture(str(ICI / b[1]), width=Cm(15.5))
             doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
-            para(b[2], 8.5, italique=True, couleur="#52514e")
+            para(b[2], 8.5, italique=True)
         elif b[0] == "encadre":
             h = doc.add_paragraph(); r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(10.5)
             for x in b[2]:

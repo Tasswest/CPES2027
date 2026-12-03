@@ -14,8 +14,13 @@ ICI = Path(__file__).resolve().parent
 RES = ICI.parent / "resultats"
 SURFACE, ENCRE, ENCRE2, GRILLE = "#fcfcfb", "#0b0b0b", "#52514e", "#e8e7e3"
 BLEU, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
-plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.edgecolor": ENCRE2,
-                     "axes.labelcolor": ENCRE2, "xtick.color": ENCRE2, "ytick.color": ENCRE2,
+from matplotlib import font_manager
+for _f in (ICI / "polices").glob("*.otf"):            # même police que le texte LaTeX (Latin Modern)
+    font_manager.fontManager.addfont(str(_f))
+ENCRE2 = ENCRE                                          # tous les textes en noir
+plt.rcParams.update({"font.family": "Latin Modern Roman", "font.size": 9.5, "axes.edgecolor": ENCRE,
+                     "axes.labelcolor": ENCRE, "xtick.color": ENCRE, "ytick.color": ENCRE,
+                     "axes.titlecolor": ENCRE, "text.color": ENCRE, "axes.unicode_minus": False, "mathtext.fontset": "cm",
                      "figure.facecolor": SURFACE, "axes.facecolor": SURFACE})
 
 
@@ -33,7 +38,7 @@ def figure_attribution():
                         xytext=(6, dy), textcoords="offset points", va="center", fontsize=7.5, color=ENCRE)
     ax.set_xscale("log", base=2); ax.set_xticks([1, 2, 4, 8]); ax.set_xticklabels(["1", "2", "4", "8"])
     ax.set_xlim(0.85, 30); ax.set_ylim(0, 100)
-    ax.set_xlabel("nombre de chansons comparées (≈ 500 mots chacune)")
+    ax.set_xlabel("nombre de chansons comparées ($\\approx$ 500 mots chacune)")
     ax.set_ylabel("bon artiste classé premier (%)")
     ax.grid(axis="y", color=GRILLE, lw=.8); ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout(); fig.savefig(ICI / "figure_2_attribution.png", dpi=220)
@@ -120,7 +125,7 @@ def figure_protocole():
     for k in range(6):
         boite(1 + k * 5.2, 26, 4.4, 6, "", "#d6e4f5")
         boite(37 + k * 5.2, 26, 4.4, 6, "", "#fbe0d3")
-    ax.text(16.5, 23.5, "6 blocs avant (≥ 1 500 mots)", ha="center", fontsize=7, color=ENCRE2)
+    ax.text(16.5, 23.5, "6 blocs avant ($\\geq$ 1 500 mots)", ha="center", fontsize=7, color=ENCRE2)
     ax.text(52.5, 23.5, "6 blocs après", ha="center", fontsize=7, color=ENCRE2)
     ax.plot([35, 35], [24.5, 34], color=ENCRE, lw=1.2, ls="--"); ax.text(35, 35, "changement de nom", ha="center", fontsize=7)
     boite(70, 25, 29, 9, "effet = distances avant/après\n− distances internes − dérive\n(échelle 0–1)", "#f4f4f2", 7)

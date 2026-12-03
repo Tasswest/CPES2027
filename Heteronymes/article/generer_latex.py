@@ -80,18 +80,17 @@ def document() -> str:
 \usepackage{fancyhdr}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
-\definecolor{accent}{HTML}{2A78D6}
+\urlstyle{same}
 \usepackage{titlesec}
-\titleformat{\section}{\large\sffamily\bfseries\color{accent}}{\thesection}{0.6em}{}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.6ex}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\footnotesize\sffamily """ + tex(T.ENTETE) + r"""}
 \fancyfoot[R]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \setlength{\parskip}{0.35em}
 
-\title{\sffamily\bfseries """ + tex(T.TITRE) + r"""\\[0.3em]\large\mdseries """ + tex(T.SOUS_TITRE) + r"""}
+\title{\bfseries """ + tex(T.TITRE) + r"""\\[0.3em]\large\mdseries """ + tex(T.SOUS_TITRE) + r"""}
 \author{\vspace{-2.2em}}
 \date{\small\itshape """ + tex(T.DATE) + r"""}
 
@@ -127,8 +126,8 @@ def document() -> str:
                      + b[1] + "}\n\\caption{" + tex(legende(b[2])) + "}\n\\end{figure}\n")
         elif b[0] == "encadre":
             items = "".join("\\item " + tex(x) + "\n" for x in b[2])
-            L.append("\n\\begin{center}\\fcolorbox{accent}{accent!6}{\\parbox{0.94\\linewidth}{\\small\n"
-                     "\\textbf{\\sffamily " + tex(b[1]) + "}\n\\begin{itemize}\\setlength{\\itemsep}{1pt}\n" + items
+            L.append("\n\\begin{center}\\fcolorbox{black!55}{black!4}{\\parbox{0.94\\linewidth}{\\small\n"
+                     "\\textbf{" + tex(b[1]) + "}\n\\begin{itemize}\\setlength{\\itemsep}{1pt}\n" + items
                      + "\\end{itemize}}}\\end{center}\n")
         elif b[0] == "annexe":
             L.append("\n\\clearpage\n\\appendix\n\\section*{" + tex(b[1]) + "}\n"

@@ -22,18 +22,17 @@
 \usepackage{fancyhdr}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
-\definecolor{accent}{HTML}{2A78D6}
+\urlstyle{same}
 \usepackage{titlesec}
-\titleformat{\section}{\large\sffamily\bfseries\color{accent}}{\thesection}{0.6em}{}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.6ex}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\footnotesize\sffamily PSEUDONYMES  \textbullet{}  STYLOMÉTRIE DU RAP}
 \fancyfoot[R]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0pt}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \setlength{\parskip}{0.35em}
 
-\title{\sffamily\bfseries Changer de nom, changer de plume ?\\[0.3em]\large\mdseries Ce que la stylométrie peut dire des pseudonymes du rap, et du cas Ziak}
+\title{\bfseries Changer de nom, changer de plume ?\\[0.3em]\large\mdseries Ce que la stylométrie peut dire des pseudonymes du rap, et du cas Ziak}
 \author{\vspace{-2.2em}}
 \date{\small\itshape Manuscrit de recherche exploratoire  \textbullet{}  troisième version, 4 décembre 2026}
 
@@ -97,8 +96,8 @@ Featurings & titres exclus (option 1) ou couplets d'invités retirés (option 2)
 \textbf{Incertitude, équivalence, sensibilité.} Un intervalle de confiance est obtenu par bootstrap des blocs dans chaque phase, seulement si chaque phase compte au moins trois blocs. L'équivalence à une absence d'effet est testée par deux tests unilatéraux (Lakens, 2017), soit un intervalle à 90 \% contenu dans la marge, pour trois marges : 0,25, 0,5 et 0,75. Les résultats sont recalculés avec des blocs de 750 et 3\,000 mots, avec trois autres modèles de dérive (logarithmique, pente propre à l'artiste, aucune correction), et avec des placebos appariés aussi sur la variabilité interne de l'artiste.
 
 
-\begin{center}\fcolorbox{accent}{accent!6}{\parbox{0.94\linewidth}{\small
-\textbf{\sffamily Comment lire les résultats}
+\begin{center}\fcolorbox{black!55}{black!4}{\parbox{0.94\linewidth}{\small
+\textbf{Comment lire les résultats}
 \begin{itemize}\setlength{\itemsep}{1pt}
 \item \textbf{Effet 0} : l'écart est celui de deux blocs d'un même artiste à la même époque.
 \item \textbf{Effet 1} : l'écart est celui de deux artistes différents de la même époque.
