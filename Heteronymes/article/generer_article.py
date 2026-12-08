@@ -33,11 +33,16 @@ def maths_texte(texte: str) -> str:
 
 
 def morceaux(texte: str):
-    """Découpe le **gras** en segments (texte, gras)."""
+    """Découpe le **gras** et l'*italique* en segments (texte, gras, italique)."""
     texte = maths_texte(texte)
-    for i, m in enumerate(re.split(r"\*\*", texte)):
-        if m:
-            yield m, i % 2 == 1
+    gras = ital = False
+    for m in re.split(r"(\*\*|\*)", texte):
+        if m == "**":
+            gras = not gras
+        elif m == "*":
+            ital = not ital
+        elif m:
+            yield m, gras, ital
 
 
 # ------------------------------------------------------------------ Word
@@ -54,8 +59,8 @@ def word():
 
     def para(texte, taille=None, italique=False, align=None, couleur=None):
         p = doc.add_paragraph()
-        for m, g in morceaux(texte):
-            r = p.add_run(m); r.bold = g; r.italic = italique
+        for m, g, i in morceaux(texte):
+            r = p.add_run(m); r.bold = g; r.italic = italique or i
             if taille: r.font.size = Pt(taille)
             if couleur: r.font.color.rgb = RGBColor.from_string(couleur.strip("#"))
         if align: p.alignment = align
@@ -68,6 +73,7 @@ def word():
     h = doc.add_paragraph(); r = h.add_run("Résumé"); r.bold = True; r.font.size = Pt(11)
     para(T.RESUME, 9.5)
     para(T.MOTS_CLES, 9, italique=True)
+    para(T.NOTE_IA, 8.5)
     for b in T.BLOCS:
         if b[0] == "h":
             h = doc.add_paragraph(); h.paragraph_format.space_before = Pt(12)
@@ -77,12 +83,16 @@ def word():
         elif b[0] == "table":
             _, entetes, lignes, note = b[:4]
             tab = doc.add_table(rows=1, cols=len(entetes)); tab.style = "Light List"
+            def remplir(c, v):
+                p = c.paragraphs[0]
+                for m, g, i in morceaux(v):
+                    r = p.add_run(m); r.bold = g; r.italic = i
             for c, e in zip(tab.rows[0].cells, entetes):
-                c.text = e
+                remplir(c, e)
             for l in lignes:
                 cells = tab.add_row().cells
                 for c, v in zip(cells, l):
-                    c.text = v
+                    remplir(c, v)
             for row in tab.rows:
                 for c in row.cells:
                     for p in c.paragraphs:

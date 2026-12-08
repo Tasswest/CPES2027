@@ -37,3 +37,6 @@ verification/
 
 # Étude hétéronymes : corpus nettoyé (paroles intégrales) reconstruit localement
 Heteronymes/cache/
+
+# Romans de l’étude Gary / Ajar : protégés, jamais versionnés
+Heteronymes/ajar/textes/

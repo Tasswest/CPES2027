@@ -2,52 +2,52 @@
  "ziak_titres_web7_retires": 0,
  "fichiers": {
   "blocs_fr_T750.parquet": {
-   "blocs": 9116,
+   "blocs": 9054,
    "artistes": 311,
-   "sha256": "30e3619c0e016161ad1d8a69cfe24d2ccff6e284533e9ad6f60bc0f55abcb468",
-   "octets": 9910670
+   "sha256": "89591f432a169f4f0e10d75a9fb4b2e654e101d4602f85511ed95135fdf26237",
+   "octets": 9856962
   },
   "blocs_fr_T1500.parquet": {
-   "blocs": 5300,
+   "blocs": 5262,
    "artistes": 309,
-   "sha256": "72085caf14f872b3becd899ab8b8f91446f99f14f22874f5cf7f47e3761b1349",
-   "octets": 7407351
+   "sha256": "b2f76143c4164ffe74d9446da5354629f122352887e4808c6fae46f61a807fb9",
+   "octets": 7363495
   },
   "blocs_fr_T3000.parquet": {
-   "blocs": 2827,
+   "blocs": 2803,
    "artistes": 307,
-   "sha256": "8e26d09f0ebf9465cf397ca8044050f7b3b5b182cfa4175d9a9676ae75e66953",
-   "octets": 5248511
+   "sha256": "d1c4aa5981ecc29093fe7a4e90b453f8c5c968bab8869bb3f5e88d68e06c25eb",
+   "octets": 5217002
   },
   "blocs_fr2_T750.parquet": {
-   "blocs": 11138,
+   "blocs": 11062,
    "artistes": 313,
-   "sha256": "7e0980cd0b39f4b78bfa514951b3f88406bcdf945b1f96ffdd2a812d641d6551",
-   "octets": 11818743
+   "sha256": "a21a2f884e9c8bd3965215a018b9c7b568df659b8ff542db525923f96b5dff96",
+   "octets": 11756202
   },
   "blocs_fr2_T1500.parquet": {
-   "blocs": 6434,
+   "blocs": 6382,
    "artistes": 312,
-   "sha256": "7b92b41b5f5da3adc831961aa77ff198f2ae78c988c6382f7627ad2331d62993",
-   "octets": 8591276
+   "sha256": "95ebce5c6a2885f4f88029d0c6df11a8ff94f0225dd2d23ec2c13cbe0d97f0dc",
+   "octets": 8534954
   },
   "blocs_fr2_T3000.parquet": {
-   "blocs": 3430,
+   "blocs": 3402,
    "artistes": 310,
-   "sha256": "99b8260df51b19c7c5253499493336d81b8bd17261734c9fd430ccf3074ecc97",
-   "octets": 6033288
+   "sha256": "2390ce5346f02475c975a143dfcd182ef04f00232f317d0010c6d9b388d9f38a",
+   "octets": 5997632
   },
   "blocs_en_T1500.parquet": {
-   "blocs": 15367,
+   "blocs": 15087,
    "artistes": 160,
-   "sha256": "6d4f1a046d0529077b57ad945ff7b422c3ec46ab99f84911f5d46209a268f2eb",
-   "octets": 19376716
+   "sha256": "dfe3224b824dae50c1d48de1e7d176dd32e0c2b53dfd500b093fcb977af673cd",
+   "octets": 19037856
   },
   "blocs_ziak_T1500.parquet": {
-   "blocs": 5336,
+   "blocs": 5298,
    "artistes": 311,
-   "sha256": "1587744a30dd2d581309e1c010d31de6b90b601a7c980ee3600144add67c4336",
-   "octets": 7391562
+   "sha256": "c429126a4bf2131ab07533ca1e9e4bdb99708607d120d7519f9b571fa503b576",
+   "octets": 7354155
   }
  },
  "parametres": {
@@ -55,5 +55,5 @@
   "N_MOTS": 300,
   "ECART_EPOQUE": 2
  },
- "note": "Les blocs de 750 et 3 000 mots du corpus américain se reconstruisent depuis le jeu public (README.md, niveau 3)."
+ "quasi_doublons_retires": true
 }

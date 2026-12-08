@@ -174,7 +174,8 @@ def charger_corpus_option2(recalculer: bool) -> pd.DataFrame:
 def charger_fr(corpus: str, recalculer: bool = False) -> pd.DataFrame:
     if MODE_COMPTES:
         return lire_comptes(corpus)
-    return charger_corpus_option2(recalculer) if corpus == "fr2" else charger_corpus(recalculer)
+    d = charger_corpus_option2(recalculer) if corpus == "fr2" else charger_corpus(recalculer)
+    return retirer_quasi_doublons(d) if QUASI_DOUBLONS else d
 
 
 def phase_de(row, cas_artiste: pd.DataFrame):
@@ -240,6 +241,34 @@ def masquer(t: str, noms) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
+
+# Quasi-doublons : rééditions, versions « LP » ou « clean », remasters d'une même chanson, que le
+# dédoublonnage exact laisse passer. Retirés par défaut ; HETERONYMES_QUASI_DOUBLONS=0 les garde (version
+# antérieure de l'étude, pour comparaison) :
+# au sein d'un même artiste, deux textes dont les suites de cinq mots se recouvrent à 50 % ou plus
+# (indice de Jaccard) sont une même chanson ; on garde la version la plus ancienne.
+QUASI_DOUBLONS = __import__("os").environ.get("HETERONYMES_QUASI_DOUBLONS", "1") == "1"
+SEUIL_QUASI_DOUBLON = 0.5
+
+
+def retirer_quasi_doublons(d: pd.DataFrame, colonne_texte: str = "text") -> pd.DataFrame:
+    from sklearn.feature_extraction.text import HashingVectorizer
+    hv = HashingVectorizer(analyzer="word", ngram_range=(5, 5), n_features=2 ** 22, binary=True, norm=None,
+                           alternate_sign=False)
+    retirer = []
+    for _, g in d.sort_values(["year", "title"], kind="stable").groupby("artist", sort=False):
+        X = hv.transform(g[colonne_texte]).tocsr().astype(np.float32)
+        n = np.asarray(X.sum(1)).ravel()
+        inter = (X @ X.T).toarray()
+        J = np.where(n[:, None] + n[None, :] - inter > 0, inter / np.maximum(n[:, None] + n[None, :] - inter, 1), 0)
+        garde = np.ones(len(g), bool)
+        for k in range(len(g)):
+            if garde[k]:
+                dup = np.where(J[k, k + 1:] >= SEUIL_QUASI_DOUBLON)[0] + k + 1
+                garde[dup] = False
+        retirer += list(g.index[~garde])
+    return d.drop(index=retirer)
+
 def charger_en() -> pd.DataFrame:
     if MODE_COMPTES:
         return lire_comptes("en")
@@ -286,7 +315,8 @@ def charger_en() -> pd.DataFrame:
     d = d.sort_values("taille_page").drop_duplicates(["identite", "h"])
     d = d[d.groupby("h").identite.transform("nunique") == 1]   # texte partagé entre identités : exclu
     d["year"] = d.year.astype(int)
-    return d.rename(columns={"artist": "page"}).rename(columns={"identite": "artist"})
+    d = d.rename(columns={"artist": "page"}).rename(columns={"identite": "artist"})
+    return retirer_quasi_doublons(d) if QUASI_DOUBLONS else d
 
 
 def preparer_en(d: pd.DataFrame) -> pd.DataFrame:
@@ -353,6 +383,18 @@ MOTS_OUTILS = {
         some each every both either neither am is are was were be been being have has had do does did will
         would shall should can could may might must gonna wanna gotta ain't don't can't won't i'm it's
         there here""".split(),
+    # portugais (étude Pessoa) : même logique de liste fermée ; contractions courantes incluses
+    "pt": """eu tu ele ela nós vós eles elas me te se lhe nos vos lhes mim ti si comigo contigo consigo meu minha
+        meus minhas teu tua teus tuas seu sua seus suas nosso nossa nossos nossas vosso vossa vossos vossas o a os
+        as um uma uns umas este esta estes estas isto esse essa esses essas isso aquele aquela aqueles aquelas
+        aquilo do da dos das no na nas ao aos à às pelo pela pelos pelas num numa dum duma deste desta disto
+        desse dessa disso daquele daquela daquilo neste nesta nisto nesse nessa nisso naquele naquela de em por
+        para com sem sob sobre entre até contra desde após ante e ou mas nem que porque pois como quando onde
+        enquanto embora porém logo também não sim já ainda sempre nunca jamais muito pouco mais menos tão tanto
+        bem mal só apenas aqui ali lá cá assim então todo toda todos todas tudo nada nenhum nenhuma algum
+        alguma alguém ninguém outro outra outros outras mesmo mesma cada quem qual quais cujo cuja ser é são era
+        eram foi fui sou somos estar está estão estava estou ter tem têm tinha tenho haver há havia hei vai vou
+        ir pode podem""".split(),
 }
 # Pronoms personnels et possessifs : ils suivent à qui l'on parle (« you » d'une
 # chanson d'amour) autant que qui écrit. Retirés dans la quatrième méthode.
@@ -361,6 +403,9 @@ PRONOMS = {
         tes son sa ses notre nos votre vos""".split()),
     "en": set("""i me my mine myself you your yours yourself he him his himself she her hers herself it its
         itself we us our ours they them their theirs themselves i'm it's""".split()),
+    "pt": set("""eu tu ele ela nós vós eles elas me te se lhe nos vos lhes mim ti si comigo contigo consigo meu
+        minha meus minhas teu tua teus tuas seu sua seus suas nosso nossa nossos nossas vosso vossa vossos
+        vossas""".split()),
 }
 LANGUE = "fr"
 

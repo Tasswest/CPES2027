@@ -209,6 +209,8 @@ def main():
         ["non informatif", "écart détecté (corrigé)", "équivalent (|effet| < 0,5)"], "indéterminé")
     out = ICI / "resultats" / corpus
     suffixe = "" if P.T_MIN == 1500 else f"_T{P.T_MIN}"
+    if not P.QUASI_DOUBLONS:
+        suffixe += "_avec_quasi_doublons"
     r.to_csv(out / f"09_robustesse{suffixe}.csv", index=False)
     pd.concat(nuls_export).to_csv(out / f"09_placebos_apparies{suffixe}.csv.gz", index=False)
     pd.set_option("display.width", 250)

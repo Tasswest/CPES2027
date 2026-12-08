@@ -1,0 +1,82 @@
+[
+ {
+  "fichier": "Clair_de_femme",
+  "auteur": "Romain Gary",
+  "voix": "Gary",
+  "titre": "Clair de femme",
+  "annee": 1977,
+  "mots": 32623,
+  "recollements": 366,
+  "sha256_texte": "5445034b457f7828bd6f7084c58ec13d2c19fbd2c23fa1448236d8a7bde9ed16"
+ },
+ {
+  "fichier": "Les_Cerfs-volants",
+  "auteur": "Romain Gary",
+  "voix": "Gary",
+  "titre": "Les Cerfs-volants",
+  "annee": 1980,
+  "mots": 99361,
+  "recollements": 0,
+  "sha256_texte": "e7ea0a5167d8b343ffe16f75e7df85bbba701a27e5567d905d53238c04c5d65f"
+ },
+ {
+  "fichier": "La_vie_devant_soi",
+  "auteur": "Romain Gary",
+  "voix": "Ajar",
+  "titre": "La Vie devant soi",
+  "annee": 1975,
+  "mots": 60713,
+  "recollements": 0,
+  "sha256_texte": "70e16f0e5622d2a6015b90d225c892aadb619422ed00dacb8bb6fb1d8286ee00"
+ },
+ {
+  "fichier": "LAngoisse_du_roi_Salomon",
+  "auteur": "Romain Gary",
+  "voix": "Ajar",
+  "titre": "L'Angoisse du roi Salomon",
+  "annee": 1979,
+  "mots": 84641,
+  "recollements": 958,
+  "sha256_texte": "419eca076de76f5ff7f445a97fed5c3befa6e0cb278168ad304d7dcaa5ca7abd"
+ },
+ {
+  "fichier": "Rue_des_Boutiques_Obscures",
+  "auteur": "Patrick Modiano",
+  "voix": "Patrick Modiano",
+  "titre": "Rue des Boutiques Obscures",
+  "annee": 1978,
+  "mots": 44678,
+  "recollements": 0,
+  "sha256_texte": "aaaa9222a8dac56d18988cb279657eb4c47cdac7ff5e9246b725c6a6a7bea023"
+ },
+ {
+  "fichier": "Le_Roi_des_Aulnes",
+  "auteur": "Michel Tournier",
+  "voix": "Michel Tournier",
+  "titre": "Le Roi des Aulnes",
+  "annee": 1970,
+  "mots": 127914,
+  "recollements": 0,
+  "sha256_texte": "b386a8b5efff5bd264a9a9c0c706ee601fd29ad49ccc701e085f8a3b87e73e71"
+ },
+ {
+  "fichier": "Gaspard_Melchior_et_Balthazar",
+  "auteur": "Michel Tournier",
+  "voix": "Michel Tournier",
+  "titre": "Gaspard, Melchior et Balthazar",
+  "annee": 1980,
+  "mots": 72886,
+  "recollements": 0,
+  "sha256_texte": "a5586194f61390273cb4ddb0f5db5d45d5066d47200f16b9f9631fdd9276d424"
+ },
+ {
+  "fichier": "Des_bleus_a_lame",
+  "auteur": "Françoise Sagan",
+  "voix": "Françoise Sagan",
+  "titre": "Des bleus à l'âme",
+  "annee": 1972,
+  "mots": 36344,
+  "recollements": 0,
+  "sha256_texte": "2a502eef208b75ee0e939fe7d4af9f3316864ad0681655f4cff3902aff0a1ab8"
+ }
+]

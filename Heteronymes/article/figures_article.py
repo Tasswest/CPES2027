@@ -62,9 +62,9 @@ def figure_effets():
     panneaux = [("Changements de nom", df[(df.type == 1) & ~df.court], BLEU, "o"),
                 ("Personas successives", df[(df.type == 2) & ~df.court], ORANGE, "s"),
                 ("Hétéronymes simultanés", df[(df.type == 3) & ~df.court], AQUA, "D"),
-                ("Phases trop courtes (< 3 blocs) : non informatives", df[df.court], ENCRE2, "o")]
+                ("Moins de 3 blocs : non informatif", df[df.court], ENCRE2, "o")]
     hauteurs = [max(len(p[1]), 1) + 0.8 for p in panneaux]
-    fig, axes = plt.subplots(4, 1, figsize=(6.8, 7.8), sharex=True, gridspec_kw={"height_ratios": hauteurs})
+    fig, axes = plt.subplots(4, 1, figsize=(5.0, 5.5), sharex=True, gridspec_kw={"height_ratios": hauteurs})
     for ax, (titre, g, col, mk) in zip(axes, panneaux):
         g = g.sort_values("e")
         for k, x in enumerate(g.itertuples()):
@@ -74,15 +74,15 @@ def figure_effets():
                 ax.plot([x.lo, x.hi], [k, k], color=col, lw=1.4, zorder=2)
             ax.scatter([x.e], [k], s=52, marker=mk, zorder=3, color=col if x.sig else SURFACE, edgecolors=col, lw=1.6)
             if x.sig:
-                ax.annotate("significatif\n(après correction)", (x.hi, k), xytext=(5, 0), textcoords="offset points",
-                            va="center", fontsize=7, color=ENCRE, style="italic")
+                ax.annotate("significatif", (x.hi, k), xytext=(4, 0), textcoords="offset points",
+                            va="center", ha="left", fontsize=7, color=ENCRE, style="italic")
         ax.set_yticks(range(len(g))); ax.set_yticklabels(list(g.lib), fontsize=8.6)
         ax.set_ylim(-0.7, len(g) - 0.3)
         ax.set_title(titre, fontsize=9.2, loc="left", color=ENCRE)
         ax.axvline(0, color=ENCRE2, lw=.8); ax.axvline(1, color=ENCRE2, lw=.8, ls=":")
         ax.grid(axis="x", color=GRILLE, lw=.6); ax.spines[["top", "right"]].set_visible(False)
-    axes[-1].set_xlim(-1.4, 4.3)
-    axes[-1].set_xlabel("écart local au-delà de la dérive (0 = même artiste, 1 = autre)")
+    axes[-1].set_xlim(-1.4, 4.3); axes[-1].set_xticks([-1, 0, 1, 2, 3, 4])
+    axes[-1].set_xlabel("écart (0 = même artiste, 1 = autre artiste)")
     fig.tight_layout(h_pad=0.6); fig.savefig(ICI / "figure_3_effets.png", dpi=220)
     (ICI / "figure_2_effets.png").unlink(missing_ok=True)
 

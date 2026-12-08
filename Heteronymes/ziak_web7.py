@@ -75,6 +75,8 @@ def charger():
     sup = sup[sup.phase.notna()]
     cols = ["artist", "title", "year", "text", "n_tokens", "phase", "cas"]
     d = pd.concat([base[cols], sup[cols]], ignore_index=True)
+    if P.QUASI_DOUBLONS:
+        d = P.retirer_quasi_doublons(d)
     return d, int(retire.sum())
 
 

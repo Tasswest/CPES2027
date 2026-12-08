@@ -62,6 +62,8 @@ def main():
     journal = {}
     for corpus in ["fr", "fr2", "en"]:
         for t in [750, 1500, 3000]:
+            if corpus == "en" and t != 1500:
+                continue            # trop lourds pour le dépôt : reconstruits depuis le jeu public (niveau 3)
             P.T_MIN = t
             if t == 1500 and corpus in ("fr", "en"):
                 b = revue3.blocs_avec_registre(revue3.charger(corpus))     # avec le registre de chaque bloc
@@ -76,7 +78,7 @@ def main():
     P.T_MIN = 1500
     d, n_retires = ziak_web7.charger()
     ecrire("ziak", P.blocs(d), journal)
-    meta = {"ziak_titres_web7_retires": n_retires, "fichiers": journal,
+    meta = {"ziak_titres_web7_retires": n_retires, "quasi_doublons_retires": P.QUASI_DOUBLONS, "fichiers": journal,
             "parametres": {"N_CHAR": P.N_CHAR, "N_MOTS": P.N_MOTS, "ECART_EPOQUE": P.ECART_EPOQUE}}
     (P.CARACT / "metadonnees.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False))
 

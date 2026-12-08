@@ -50,6 +50,7 @@ def _tex(texte: str) -> str:
     t = re.sub(r"«\s*", r"\\og{}", t)            # guillemets : babel ajoute les espaces
     t = re.sub(r"\s*»", r"\\fg{}", t)
     t = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", t)
+    t = re.sub(r"\*(.+?)\*", r"\\emph{\1}", t)              # *titre* : italique (titres d'œuvres)
     t = re.sub(r"(\d) (\d{3})\b", r"\1\\,\2", t)          # 5 300 -> 5\,300
     t = t.replace("theelderemo/genius-lyrics-cleaned", r"\nolinkurl{theelderemo/genius-lyrics-cleaned}")
     t = t.replace("\x00", "-{}-")
@@ -109,6 +110,8 @@ def document() -> str:
 
 \smallskip\noindent\textit{""" + tex(T.MOTS_CLES) + r"""}
 \end{abstract}
+
+\begin{center}\fcolorbox{black!40}{black!3}{\parbox{0.92\linewidth}{\footnotesize """ + tex(T.NOTE_IA) + r"""}}\end{center}
 """]
     precedent = None
     en_annexe = False
@@ -132,7 +135,7 @@ def document() -> str:
                      + "".join(" & ".join(tex(v) for v in l) + " \\\\\n" for l in lignes)
                      + "\\bottomrule\n\\end{tabularx}\n\\end{table}\n")
         elif b[0] == "fig":
-            largeur = {"effets": "0.6", "protocole": "0.66"}.get(next((k for k in ("effets", "protocole") if k in b[1]), ""), "0.74")
+            largeur = {"effets": "0.7", "protocole": "0.9"}.get(next((k for k in ("effets", "protocole") if k in b[1]), ""), "0.8")
             L.append("\\begin{figure}[!htbp]\n\\centering\n\\includegraphics[width=" + largeur + "\\linewidth]{"
                      + b[1] + "}\n\\caption{" + tex(legende(b[2])) + "}\n\\end{figure}\n")
         elif b[0] == "eq":                                 # ("eq", formule LaTeX, version texte pour Word)

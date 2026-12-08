@@ -1,0 +1,281 @@
+voix,bloc,mesure,plus_proche,propre_voix_premiere,plus_proche_hors_propre_voix,rang_orthonyme_hors_propre_voix,n_candidats
+Pessoa,80,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,80,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,80,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,80,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,81,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,81,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,81,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,81,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,82,cosine_delta_car3,Pessoa,True,Florbela Espanca,,10
+Pessoa,82,burrows_delta_mots,Pessoa,True,Augusto dos Anjos,,10
+Pessoa,82,burrows_mots_outils,Antero de Quental,False,Antero de Quental,,10
+Pessoa,82,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,83,cosine_delta_car3,Pessoa,True,Florbela Espanca,,10
+Pessoa,83,burrows_delta_mots,Pessoa,True,Antero de Quental,,10
+Pessoa,83,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,83,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,84,cosine_delta_car3,Pessoa,True,Campos,,10
+Pessoa,84,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,84,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,84,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,85,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,85,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,85,burrows_mots_outils,Pessoa,True,Olavo Bilac,,10
+Pessoa,85,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,86,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,86,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,86,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,86,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,87,cosine_delta_car3,Campos,False,Campos,,10
+Pessoa,87,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,87,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,87,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,88,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,88,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,88,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,88,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,89,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,89,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,89,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,89,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,90,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,90,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,90,burrows_mots_outils,Pessoa,True,Olavo Bilac,,10
+Pessoa,90,burrows_outils_sans_pronoms,Pessoa,True,Reis,,10
+Pessoa,91,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,91,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,91,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,91,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,92,cosine_delta_car3,Pessoa,True,Florbela Espanca,,10
+Pessoa,92,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,92,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,92,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,93,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,93,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,93,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,93,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,94,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,94,burrows_delta_mots,Pessoa,True,Antero de Quental,,10
+Pessoa,94,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,94,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,95,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,95,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,95,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,95,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,96,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,96,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,96,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,,10
+Pessoa,96,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,97,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,97,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,97,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,97,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,98,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,98,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,98,burrows_mots_outils,Pessoa,True,Olavo Bilac,,10
+Pessoa,98,burrows_outils_sans_pronoms,Pessoa,True,Caeiro,,10
+Pessoa,99,cosine_delta_car3,Pessoa,True,Reis,,10
+Pessoa,99,burrows_delta_mots,Pessoa,True,Reis,,10
+Pessoa,99,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,99,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,100,cosine_delta_car3,Pessoa,True,Reis,,10
+Pessoa,100,burrows_delta_mots,Pessoa,True,Reis,,10
+Pessoa,100,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,100,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,101,cosine_delta_car3,Pessoa,True,Reis,,10
+Pessoa,101,burrows_delta_mots,Pessoa,True,Antero de Quental,,10
+Pessoa,101,burrows_mots_outils,Pessoa,True,Olavo Bilac,,10
+Pessoa,101,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,102,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,102,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,102,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,102,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,103,cosine_delta_car3,Caeiro,False,Caeiro,,10
+Pessoa,103,burrows_delta_mots,Caeiro,False,Caeiro,,10
+Pessoa,103,burrows_mots_outils,Caeiro,False,Caeiro,,10
+Pessoa,103,burrows_outils_sans_pronoms,Caeiro,False,Caeiro,,10
+Pessoa,104,cosine_delta_car3,Caeiro,False,Caeiro,,10
+Pessoa,104,burrows_delta_mots,Pessoa,True,Campos,,10
+Pessoa,104,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,104,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Pessoa,105,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,105,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,105,burrows_mots_outils,Pessoa,True,Florbela Espanca,,10
+Pessoa,105,burrows_outils_sans_pronoms,Pessoa,True,Florbela Espanca,,10
+Pessoa,106,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,106,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,106,burrows_mots_outils,Pessoa,True,Florbela Espanca,,10
+Pessoa,106,burrows_outils_sans_pronoms,Pessoa,True,Florbela Espanca,,10
+Pessoa,107,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,107,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,107,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,107,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,108,cosine_delta_car3,Pessoa,True,Caeiro,,10
+Pessoa,108,burrows_delta_mots,Pessoa,True,Caeiro,,10
+Pessoa,108,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,108,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,109,cosine_delta_car3,Pessoa,True,Florbela Espanca,,10
+Pessoa,109,burrows_delta_mots,Pessoa,True,Florbela Espanca,,10
+Pessoa,109,burrows_mots_outils,Pessoa,True,Antero de Quental,,10
+Pessoa,109,burrows_outils_sans_pronoms,Pessoa,True,Antero de Quental,,10
+Pessoa,110,cosine_delta_car3,Reis,False,Reis,,10
+Pessoa,110,burrows_delta_mots,Pessoa,True,Reis,,10
+Pessoa,110,burrows_mots_outils,Antero de Quental,False,Antero de Quental,,10
+Pessoa,110,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,10
+Caeiro,137,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,137,burrows_delta_mots,Caeiro,True,Campos,2.0,10
+Caeiro,137,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,137,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,138,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,138,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,138,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,138,burrows_outils_sans_pronoms,Caeiro,True,Florbela Espanca,2.0,10
+Caeiro,139,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,139,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,139,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,139,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,140,cosine_delta_car3,Caeiro,True,Pessoa,1.0,10
+Caeiro,140,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,140,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,140,burrows_outils_sans_pronoms,Caeiro,True,Antero de Quental,3.0,10
+Caeiro,141,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,141,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,141,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,141,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,142,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,142,burrows_delta_mots,Caeiro,True,Campos,2.0,10
+Caeiro,142,burrows_mots_outils,Caeiro,True,Olavo Bilac,3.0,10
+Caeiro,142,burrows_outils_sans_pronoms,Caeiro,True,Olavo Bilac,2.0,10
+Caeiro,143,cosine_delta_car3,Caeiro,True,Pessoa,1.0,10
+Caeiro,143,burrows_delta_mots,Caeiro,True,Campos,3.0,10
+Caeiro,143,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,5.0,10
+Caeiro,143,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,5.0,10
+Caeiro,144,cosine_delta_car3,Caeiro,True,Pessoa,1.0,10
+Caeiro,144,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,144,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,144,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,145,cosine_delta_car3,Caeiro,True,Pessoa,1.0,10
+Caeiro,145,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,145,burrows_mots_outils,Caeiro,True,Augusto dos Anjos,3.0,10
+Caeiro,145,burrows_outils_sans_pronoms,Caeiro,True,Olavo Bilac,4.0,10
+Caeiro,146,cosine_delta_car3,Caeiro,True,Pessoa,1.0,10
+Caeiro,146,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,146,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,146,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,147,cosine_delta_car3,Caeiro,True,Campos,3.0,10
+Caeiro,147,burrows_delta_mots,Caeiro,True,Campos,2.0,10
+Caeiro,147,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,147,burrows_outils_sans_pronoms,Caeiro,True,Antero de Quental,2.0,10
+Caeiro,148,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,148,burrows_delta_mots,Caeiro,True,Campos,2.0,10
+Caeiro,148,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,148,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Caeiro,149,cosine_delta_car3,Caeiro,True,Campos,2.0,10
+Caeiro,149,burrows_delta_mots,Caeiro,True,Pessoa,1.0,10
+Caeiro,149,burrows_mots_outils,Caeiro,True,Pessoa,1.0,10
+Caeiro,149,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,10
+Reis,132,cosine_delta_car3,Reis,True,Caeiro,2.0,10
+Reis,132,burrows_delta_mots,Reis,True,Pessoa,1.0,10
+Reis,132,burrows_mots_outils,Reis,True,Antero de Quental,2.0,10
+Reis,132,burrows_outils_sans_pronoms,Reis,True,Antero de Quental,2.0,10
+Reis,133,cosine_delta_car3,Reis,True,Pessoa,1.0,10
+Reis,133,burrows_delta_mots,Reis,True,Pessoa,1.0,10
+Reis,133,burrows_mots_outils,Olavo Bilac,False,Olavo Bilac,5.0,10
+Reis,133,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,5.0,10
+Reis,134,cosine_delta_car3,Reis,True,Pessoa,1.0,10
+Reis,134,burrows_delta_mots,Reis,True,Pessoa,1.0,10
+Reis,134,burrows_mots_outils,Antero de Quental,False,Antero de Quental,3.0,10
+Reis,134,burrows_outils_sans_pronoms,Reis,True,Antero de Quental,3.0,10
+Reis,135,cosine_delta_car3,Reis,True,Pessoa,1.0,10
+Reis,135,burrows_delta_mots,Reis,True,Augusto dos Anjos,4.0,10
+Reis,135,burrows_mots_outils,Olavo Bilac,False,Olavo Bilac,6.0,10
+Reis,135,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,6.0,10
+Reis,136,cosine_delta_car3,Reis,True,Caeiro,2.0,10
+Reis,136,burrows_delta_mots,Reis,True,Pessoa,1.0,10
+Reis,136,burrows_mots_outils,Reis,True,Pessoa,1.0,10
+Reis,136,burrows_outils_sans_pronoms,Reis,True,Antero de Quental,2.0,10
+Campos,111,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,111,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,111,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,111,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,112,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,112,burrows_delta_mots,Campos,True,Augusto dos Anjos,3.0,10
+Campos,112,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,7.0,10
+Campos,112,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,8.0,10
+Campos,113,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,113,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,113,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,113,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,114,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,114,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,114,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,114,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,3.0,10
+Campos,115,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,115,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,115,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,115,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,116,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,116,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,116,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,116,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,117,cosine_delta_car3,Campos,True,Caeiro,3.0,10
+Campos,117,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,117,burrows_mots_outils,Olavo Bilac,False,Olavo Bilac,5.0,10
+Campos,117,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,5.0,10
+Campos,118,cosine_delta_car3,Campos,True,Pessoa,1.0,10
+Campos,118,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,118,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,118,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,119,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,119,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,119,burrows_mots_outils,Guerra Junqueiro,False,Guerra Junqueiro,4.0,10
+Campos,119,burrows_outils_sans_pronoms,Guerra Junqueiro,False,Guerra Junqueiro,4.0,10
+Campos,120,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,120,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,120,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,120,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,121,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,121,burrows_delta_mots,Caeiro,False,Caeiro,2.0,10
+Campos,121,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,121,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,122,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,122,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,122,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,122,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,123,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,123,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,123,burrows_mots_outils,Campos,True,Pessoa,1.0,10
+Campos,123,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,2.0,10
+Campos,124,cosine_delta_car3,Campos,True,Caeiro,7.0,10
+Campos,124,burrows_delta_mots,Augusto dos Anjos,False,Augusto dos Anjos,3.0,10
+Campos,124,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,8.0,10
+Campos,124,burrows_outils_sans_pronoms,Augusto dos Anjos,False,Augusto dos Anjos,8.0,10
+Campos,125,cosine_delta_car3,Campos,True,Augusto dos Anjos,9.0,10
+Campos,125,burrows_delta_mots,Campos,True,Augusto dos Anjos,5.0,10
+Campos,125,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,8.0,10
+Campos,125,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,8.0,10
+Campos,126,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,126,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,126,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,126,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,3.0,10
+Campos,127,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,127,burrows_delta_mots,Campos,True,Caeiro,2.0,10
+Campos,127,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,4.0,10
+Campos,127,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,5.0,10
+Campos,128,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,128,burrows_delta_mots,Campos,True,Pessoa,1.0,10
+Campos,128,burrows_mots_outils,Pessoa,False,Pessoa,1.0,10
+Campos,128,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,10
+Campos,129,cosine_delta_car3,Campos,True,Caeiro,3.0,10
+Campos,129,burrows_delta_mots,Campos,True,Augusto dos Anjos,3.0,10
+Campos,129,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,6.0,10
+Campos,129,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,6.0,10
+Campos,130,cosine_delta_car3,Campos,True,Caeiro,2.0,10
+Campos,130,burrows_delta_mots,Campos,True,Augusto dos Anjos,2.0,10
+Campos,130,burrows_mots_outils,Olavo Bilac,False,Olavo Bilac,3.0,10
+Campos,130,burrows_outils_sans_pronoms,Olavo Bilac,False,Olavo Bilac,4.0,10
+Campos,131,cosine_delta_car3,Caeiro,False,Caeiro,2.0,10
+Campos,131,burrows_delta_mots,Caeiro,False,Caeiro,2.0,10
+Campos,131,burrows_mots_outils,Caeiro,False,Caeiro,2.0,10
+Campos,131,burrows_outils_sans_pronoms,Caeiro,False,Caeiro,2.0,10

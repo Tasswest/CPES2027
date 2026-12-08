@@ -60,10 +60,10 @@ près (arrondis de calcul).
 
 | Fichier | Contenu | Blocs |
 |---|---|---|
-| `blocs_fr_T{750,1500,3000}.parquet` | corpus français, option 1 (titres avec invités exclus) | 9 116 / 5 300 / 2 827 |
-| `blocs_fr2_T{750,1500,3000}.parquet` | corpus français, option 2 (couplets d'invités retirés) | 11 138 / 6 434 / 3 430 |
-| `blocs_en_T1500.parquet` | corpus américain | 15 367 |
-| `blocs_ziak_T1500.parquet` | corpus français + Ziak (2020-2025) + web7 | 5 336 |
+| `blocs_fr_T{750,1500,3000}.parquet` | corpus français, option 1 (titres avec invités exclus) | 9 054 / 5 262 / 2 803 |
+| `blocs_fr2_T{750,1500,3000}.parquet` | corpus français, option 2 (couplets d'invités retirés) | 11 062 / 6 382 / 3 402 |
+| `blocs_en_T1500.parquet` | corpus américain | 15 087 |
+| `blocs_ziak_T1500.parquet` | corpus français + Ziak (2020-2025) + web7 | 5 298 |
 | `metadonnees.json` | empreintes SHA-256, tailles, paramètres | |
 
 Colonnes : `artist`, `phase`, `cas` (artiste étudié ou témoin), `annee` (moyenne pondérée par les mots),
@@ -85,6 +85,7 @@ HETERONYMES_COMPTES=1 python3 Heteronymes/robustesse.py --corpus fr
 | Paramètres de l'effet (b, s) | `python3 Heteronymes/parametres_echelle.py` | `resultats/parametres_effet.csv` |
 | Ziak / web7 | `python3 Heteronymes/ziak_web7.py` | `resultats/ziak_web7/01`–`07` |
 | Ziak / web7, validations | `python3 Heteronymes/ziak_validation.py` | `resultats/ziak_web7/08`–`11` |
+| Mots qui font l'écart de Deltron 3030 | `python3 Heteronymes/deltron_mots.py` | `resultats/en/13_*` |
 
 Les graines aléatoires sont fixées dans chaque script : 20261203 (`robustesse.py`), 20261204 (`ziak_web7.py`),
 20261205 (`revue3.py`), 20261206 (`ziak_validation.py`). Le corpus anglais est le plus long à traiter.
@@ -136,6 +137,27 @@ Pour régénérer les caractéristiques publiées :
 python3 Heteronymes/exporter_caracteristiques.py
 ```
 
+## Pessoa et Gary / Ajar
+
+| Étude | Commandes | Sorties |
+|---|---|---|
+| Pessoa (Wikisource, domaine public) | `python3 Heteronymes/pessoa/collecte_pessoa.py`, puis `python3 Heteronymes/pessoa/analyse_pessoa.py` (`--tmin 750 --k 4` pour la sensibilité) | `resultats/pessoa/` |
+| Gary / Ajar | `python3 Heteronymes/ajar/preparer_ajar.py --pdf DOSSIER`, puis `python3 Heteronymes/ajar/analyse_ajar.py` (`--tmin 1000`, `4000`, `--k 6`) | `resultats/ajar/` |
+
+Les romans de Gary, d'Ajar et des témoins sont protégés : ils ne sont pas dans le dépôt. Il faut ses propres
+exemplaires numériques (PDF) des huit titres listés dans `ajar/preparer_ajar.py` ; le texte extrait va dans
+`ajar/textes/`, ignoré par Git. `ajar/preparation.json` donne, pour chaque livre, le nombre de mots retenus et
+l'empreinte SHA-256 du texte, pour vérifier qu'on retrouve le même texte. Graines : 20261207 (Pessoa), 20261208 (Ajar).
+
+## Quasi-doublons
+
+Depuis la septième version, les quasi-doublons sont retirés par défaut : au sein d'un artiste, deux textes dont les
+suites de cinq mots se recouvrent à 50 % ou plus (indice de Jaccard) sont une même chanson (réédition, version
+« LP » ou « clean », remaster), dont on garde la version la plus ancienne. La liste des chansons retirées est
+dans `resultats/quasi_doublons_{fr,en}.csv` (`python3 Heteronymes/quasi_doublons.py`). Pour retrouver la version
+antérieure de l'étude, lancer les scripts avec `HETERONYMES_QUASI_DOUBLONS=0` ; les résultats principaux de cette
+version sont gardés dans `resultats/{fr,fr2,en}/09_robustesse_avec_quasi_doublons.csv`.
+
 ## Organisation du dossier
 
 | Fichier | Rôle |
@@ -149,6 +171,7 @@ python3 Heteronymes/exporter_caracteristiques.py
 | `attribution_chanson.py` | peut-on attribuer une chanson ? |
 | `separation_genre.py` | registre chanté / rappé (analyse exploratoire) |
 | `parametres_echelle.py` | pente de dérive et échelle de l'effet |
+| `quasi_doublons.py`, `deltron_mots.py` | quasi-doublons retirés ; mots qui font l'écart de Deltron 3030 |
 | `collecte_anglophone.py`, `provenance_anglophone.json` | téléchargement du corpus américain, empreintes de référence |
 | `exporter_caracteristiques.py` | export des comptes par bloc |
 | `resultats/` | tous les tableaux de résultats, placebos et distributions |

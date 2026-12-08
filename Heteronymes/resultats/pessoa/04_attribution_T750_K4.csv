@@ -1,0 +1,365 @@
+voix,bloc,mesure,plus_proche,propre_voix_premiere,plus_proche_hors_propre_voix,rang_orthonyme_hors_propre_voix,n_candidats
+Pessoa,106,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,106,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,106,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,106,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,107,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,107,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,107,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,107,burrows_outils_sans_pronoms,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,108,cosine_delta_car3,Pessoa,True,Florbela Espanca,,12
+Pessoa,108,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,108,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,108,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,109,cosine_delta_car3,Pessoa,True,Florbela Espanca,,12
+Pessoa,109,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,109,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,109,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,110,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,110,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,110,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,110,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,111,cosine_delta_car3,Pessoa,True,Florbela Espanca,,12
+Pessoa,111,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,111,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,111,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,112,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,112,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,112,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,112,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,113,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,113,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,113,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,113,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,114,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,114,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,114,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,114,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,115,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,115,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,115,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,115,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,116,cosine_delta_car3,Campos,False,Campos,,12
+Pessoa,116,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,116,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,116,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,117,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,117,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,117,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,117,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,118,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,118,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,118,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,118,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,119,cosine_delta_car3,Caeiro,False,Caeiro,,12
+Pessoa,119,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,119,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,119,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,120,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,120,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,120,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,120,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,121,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,121,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,121,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,121,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,122,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,122,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,122,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,122,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,123,cosine_delta_car3,Pessoa,True,Reis,,12
+Pessoa,123,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,123,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,123,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,124,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,124,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,124,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,124,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,125,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,125,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,125,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,125,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,126,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,126,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,126,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,126,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,127,cosine_delta_car3,Pessoa,True,Florbela Espanca,,12
+Pessoa,127,burrows_delta_mots,Pessoa,True,Augusto dos Anjos,,12
+Pessoa,127,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,127,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,12
+Pessoa,128,cosine_delta_car3,Caeiro,False,Caeiro,,12
+Pessoa,128,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,128,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,128,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,129,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,129,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,129,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,129,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,130,cosine_delta_car3,Pessoa,True,Guerra Junqueiro,,12
+Pessoa,130,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,130,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,130,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,131,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,131,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,131,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,131,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,132,cosine_delta_car3,Pessoa,True,Reis,,12
+Pessoa,132,burrows_delta_mots,Pessoa,True,Reis,,12
+Pessoa,132,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,132,burrows_outils_sans_pronoms,Reis,False,Reis,,12
+Pessoa,133,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,133,burrows_delta_mots,Pessoa,True,Reis,,12
+Pessoa,133,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,133,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,134,cosine_delta_car3,Pessoa,True,Reis,,12
+Pessoa,134,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,134,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,134,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,135,cosine_delta_car3,Pessoa,True,Guerra Junqueiro,,12
+Pessoa,135,burrows_delta_mots,Pessoa,True,Antero de Quental,,12
+Pessoa,135,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,,12
+Pessoa,135,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,136,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,136,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,136,burrows_mots_outils,Pessoa,True,Antero de Quental,,12
+Pessoa,136,burrows_outils_sans_pronoms,Pessoa,True,Camilo Pessanha,,12
+Pessoa,137,cosine_delta_car3,Caeiro,False,Caeiro,,12
+Pessoa,137,burrows_delta_mots,Caeiro,False,Caeiro,,12
+Pessoa,137,burrows_mots_outils,Caeiro,False,Caeiro,,12
+Pessoa,137,burrows_outils_sans_pronoms,Caeiro,False,Caeiro,,12
+Pessoa,138,cosine_delta_car3,Caeiro,False,Caeiro,,12
+Pessoa,138,burrows_delta_mots,Pessoa,True,Campos,,12
+Pessoa,138,burrows_mots_outils,Antero de Quental,False,Antero de Quental,,12
+Pessoa,138,burrows_outils_sans_pronoms,Antero de Quental,False,Antero de Quental,,12
+Pessoa,139,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,139,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,139,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,139,burrows_outils_sans_pronoms,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,140,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,140,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,140,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,140,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,141,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,141,burrows_delta_mots,Pessoa,True,Reis,,12
+Pessoa,141,burrows_mots_outils,Pessoa,True,Alphonsus de Guimaraens,,12
+Pessoa,141,burrows_outils_sans_pronoms,Pessoa,True,Florbela Espanca,,12
+Pessoa,142,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,142,burrows_delta_mots,Pessoa,True,Caeiro,,12
+Pessoa,142,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,142,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,143,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,143,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,143,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,143,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,144,cosine_delta_car3,Pessoa,True,Caeiro,,12
+Pessoa,144,burrows_delta_mots,Pessoa,True,Camilo Pessanha,,12
+Pessoa,144,burrows_mots_outils,Pessoa,True,Camilo Pessanha,,12
+Pessoa,144,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Pessoa,145,cosine_delta_car3,Reis,False,Reis,,12
+Pessoa,145,burrows_delta_mots,Pessoa,True,Antero de Quental,,12
+Pessoa,145,burrows_mots_outils,Antero de Quental,False,Antero de Quental,,12
+Pessoa,145,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,,12
+Caeiro,180,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,180,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,180,burrows_mots_outils,Caeiro,True,Alphonsus de Guimaraens,3.0,12
+Caeiro,180,burrows_outils_sans_pronoms,Caeiro,True,Alphonsus de Guimaraens,3.0,12
+Caeiro,181,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,181,burrows_delta_mots,Caeiro,True,Pessoa,1.0,12
+Caeiro,181,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Caeiro,181,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,12
+Caeiro,182,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,182,burrows_delta_mots,Caeiro,True,Reis,2.0,12
+Caeiro,182,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,5.0,12
+Caeiro,182,burrows_outils_sans_pronoms,Caeiro,True,Camilo Pessanha,6.0,12
+Caeiro,183,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,183,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,183,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Caeiro,183,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,12
+Caeiro,184,cosine_delta_car3,Caeiro,True,Pessoa,1.0,12
+Caeiro,184,burrows_delta_mots,Caeiro,True,Pessoa,1.0,12
+Caeiro,184,burrows_mots_outils,Caeiro,True,Camilo Pessanha,7.0,12
+Caeiro,184,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,6.0,12
+Caeiro,185,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,185,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,185,burrows_mots_outils,Caeiro,True,Alphonsus de Guimaraens,2.0,12
+Caeiro,185,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,4.0,12
+Caeiro,186,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,186,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,186,burrows_mots_outils,Caeiro,True,Camilo Pessanha,6.0,12
+Caeiro,186,burrows_outils_sans_pronoms,Caeiro,True,Camilo Pessanha,6.0,12
+Caeiro,187,cosine_delta_car3,Caeiro,True,Pessoa,1.0,12
+Caeiro,187,burrows_delta_mots,Caeiro,True,Campos,3.0,12
+Caeiro,187,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,7.0,12
+Caeiro,187,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,8.0,12
+Caeiro,188,cosine_delta_car3,Caeiro,True,Pessoa,1.0,12
+Caeiro,188,burrows_delta_mots,Caeiro,True,Pessoa,1.0,12
+Caeiro,188,burrows_mots_outils,Caeiro,True,Pessoa,1.0,12
+Caeiro,188,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,12
+Caeiro,189,cosine_delta_car3,Caeiro,True,Pessoa,1.0,12
+Caeiro,189,burrows_delta_mots,Caeiro,True,Camilo Pessanha,3.0,12
+Caeiro,189,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,6.0,12
+Caeiro,189,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,8.0,12
+Caeiro,190,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,190,burrows_delta_mots,Caeiro,True,Pessoa,1.0,12
+Caeiro,190,burrows_mots_outils,Caeiro,True,Alphonsus de Guimaraens,2.0,12
+Caeiro,190,burrows_outils_sans_pronoms,Caeiro,True,Camilo Pessanha,2.0,12
+Caeiro,191,cosine_delta_car3,Caeiro,True,Pessoa,1.0,12
+Caeiro,191,burrows_delta_mots,Caeiro,True,Pessoa,1.0,12
+Caeiro,191,burrows_mots_outils,Caeiro,True,Pessoa,1.0,12
+Caeiro,191,burrows_outils_sans_pronoms,Caeiro,True,Pessoa,1.0,12
+Caeiro,192,cosine_delta_car3,Caeiro,True,Campos,3.0,12
+Caeiro,192,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,192,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,3.0,12
+Caeiro,192,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Caeiro,193,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,193,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,193,burrows_mots_outils,Caeiro,True,Pessoa,1.0,12
+Caeiro,193,burrows_outils_sans_pronoms,Caeiro,True,Camilo Pessanha,2.0,12
+Caeiro,194,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,194,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,194,burrows_mots_outils,Caeiro,True,Pessoa,1.0,12
+Caeiro,194,burrows_outils_sans_pronoms,Caeiro,True,Camilo Pessanha,3.0,12
+Caeiro,195,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,195,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,195,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,2.0,12
+Caeiro,195,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,3.0,12
+Caeiro,196,cosine_delta_car3,Caeiro,True,Campos,2.0,12
+Caeiro,196,burrows_delta_mots,Caeiro,True,Campos,2.0,12
+Caeiro,196,burrows_mots_outils,Caeiro,True,Pessoa,1.0,12
+Caeiro,196,burrows_outils_sans_pronoms,Caeiro,True,Guerra Junqueiro,2.0,12
+Reis,173,cosine_delta_car3,Reis,True,Caeiro,2.0,12
+Reis,173,burrows_delta_mots,Reis,True,Caeiro,3.0,12
+Reis,173,burrows_mots_outils,Reis,True,Alphonsus de Guimaraens,5.0,12
+Reis,173,burrows_outils_sans_pronoms,Reis,True,Alphonsus de Guimaraens,5.0,12
+Reis,174,cosine_delta_car3,Reis,True,Camilo Pessanha,2.0,12
+Reis,174,burrows_delta_mots,Reis,True,Camilo Pessanha,5.0,12
+Reis,174,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,8.0,12
+Reis,174,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,8.0,12
+Reis,175,cosine_delta_car3,Reis,True,Pessoa,1.0,12
+Reis,175,burrows_delta_mots,Reis,True,Pessoa,1.0,12
+Reis,175,burrows_mots_outils,Antero de Quental,False,Antero de Quental,5.0,12
+Reis,175,burrows_outils_sans_pronoms,Reis,True,Camilo Pessanha,5.0,12
+Reis,176,cosine_delta_car3,Reis,True,Pessoa,1.0,12
+Reis,176,burrows_delta_mots,Reis,True,Camilo Pessanha,2.0,12
+Reis,176,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,6.0,12
+Reis,176,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,6.0,12
+Reis,177,cosine_delta_car3,Reis,True,Pessoa,1.0,12
+Reis,177,burrows_delta_mots,Reis,True,Camilo Pessanha,5.0,12
+Reis,177,burrows_mots_outils,Olavo Bilac,False,Olavo Bilac,8.0,12
+Reis,177,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,8.0,12
+Reis,178,cosine_delta_car3,Reis,True,Caeiro,2.0,12
+Reis,178,burrows_delta_mots,Reis,True,Pessoa,1.0,12
+Reis,178,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,2.0,12
+Reis,178,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,4.0,12
+Reis,179,cosine_delta_car3,Reis,True,Caeiro,2.0,12
+Reis,179,burrows_delta_mots,Reis,True,Camilo Pessanha,2.0,12
+Reis,179,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Reis,179,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Campos,146,cosine_delta_car3,Caeiro,False,Caeiro,2.0,12
+Campos,146,burrows_delta_mots,Camilo Pessanha,False,Camilo Pessanha,2.0,12
+Campos,146,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,4.0,12
+Campos,146,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,6.0,12
+Campos,147,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,147,burrows_delta_mots,Campos,True,Caeiro,3.0,12
+Campos,147,burrows_mots_outils,Caeiro,False,Caeiro,4.0,12
+Campos,147,burrows_outils_sans_pronoms,Caeiro,False,Caeiro,6.0,12
+Campos,148,cosine_delta_car3,Campos,True,Caeiro,3.0,12
+Campos,148,burrows_delta_mots,Campos,True,Augusto dos Anjos,3.0,12
+Campos,148,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,9.0,12
+Campos,148,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,9.0,12
+Campos,149,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,149,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,149,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,2.0,12
+Campos,149,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,2.0,12
+Campos,150,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,150,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,150,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,3.0,12
+Campos,150,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,5.0,12
+Campos,151,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,151,burrows_delta_mots,Pessoa,False,Pessoa,1.0,12
+Campos,151,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Campos,151,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,2.0,12
+Campos,152,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,152,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,152,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,4.0,12
+Campos,152,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,3.0,12
+Campos,153,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,153,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,153,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Campos,153,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,12
+Campos,154,cosine_delta_car3,Campos,True,Caeiro,3.0,12
+Campos,154,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,154,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,7.0,12
+Campos,154,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,8.0,12
+Campos,155,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,155,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,155,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Campos,155,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,12
+Campos,156,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,156,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,156,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,7.0,12
+Campos,156,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,6.0,12
+Campos,157,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,157,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,157,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,5.0,12
+Campos,157,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,6.0,12
+Campos,158,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,158,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,158,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Campos,158,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,7.0,12
+Campos,159,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,159,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,159,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Campos,159,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,4.0,12
+Campos,160,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,160,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,160,burrows_mots_outils,Campos,True,Pessoa,1.0,12
+Campos,160,burrows_outils_sans_pronoms,Pessoa,False,Pessoa,1.0,12
+Campos,161,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,161,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,161,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,3.0,12
+Campos,161,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,3.0,12
+Campos,162,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,162,burrows_delta_mots,Campos,True,Augusto dos Anjos,2.0,12
+Campos,162,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,5.0,12
+Campos,162,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Campos,163,cosine_delta_car3,Campos,True,Caeiro,10.0,12
+Campos,163,burrows_delta_mots,Augusto dos Anjos,False,Augusto dos Anjos,5.0,12
+Campos,163,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,9.0,12
+Campos,163,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,9.0,12
+Campos,164,cosine_delta_car3,Campos,True,Augusto dos Anjos,11.0,12
+Campos,164,burrows_delta_mots,Campos,True,Augusto dos Anjos,6.0,12
+Campos,164,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,10.0,12
+Campos,164,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,10.0,12
+Campos,165,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,165,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,165,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,5.0,12
+Campos,165,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,7.0,12
+Campos,166,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,166,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,166,burrows_mots_outils,Augusto dos Anjos,False,Augusto dos Anjos,7.0,12
+Campos,166,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,8.0,12
+Campos,167,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,167,burrows_delta_mots,Campos,True,Camilo Pessanha,2.0,12
+Campos,167,burrows_mots_outils,Camilo Pessanha,False,Camilo Pessanha,3.0,12
+Campos,167,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,4.0,12
+Campos,168,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,168,burrows_delta_mots,Campos,True,Pessoa,1.0,12
+Campos,168,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,2.0,12
+Campos,168,burrows_outils_sans_pronoms,Guerra Junqueiro,False,Guerra Junqueiro,5.0,12
+Campos,169,cosine_delta_car3,Campos,True,Caeiro,4.0,12
+Campos,169,burrows_delta_mots,Campos,True,Augusto dos Anjos,2.0,12
+Campos,169,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,8.0,12
+Campos,169,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,8.0,12
+Campos,170,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,170,burrows_delta_mots,Campos,True,Augusto dos Anjos,2.0,12
+Campos,170,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,7.0,12
+Campos,170,burrows_outils_sans_pronoms,Camilo Pessanha,False,Camilo Pessanha,9.0,12
+Campos,171,cosine_delta_car3,Caeiro,False,Caeiro,2.0,12
+Campos,171,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,171,burrows_mots_outils,Pessoa,False,Pessoa,1.0,12
+Campos,171,burrows_outils_sans_pronoms,Caeiro,False,Caeiro,2.0,12
+Campos,172,cosine_delta_car3,Campos,True,Caeiro,2.0,12
+Campos,172,burrows_delta_mots,Campos,True,Caeiro,2.0,12
+Campos,172,burrows_mots_outils,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,4.0,12
+Campos,172,burrows_outils_sans_pronoms,Alphonsus de Guimaraens,False,Alphonsus de Guimaraens,6.0,12
