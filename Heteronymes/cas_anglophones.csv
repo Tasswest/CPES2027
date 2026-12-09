@@ -1,0 +1,19 @@
+# Cas anglophones candidats. statut : verifie = nom et dates confirmés par une source ; a_verifier = connu mais non sourcé ici.
+# Aucune parole collectée : la source des textes reste à décider (voir PROTOCOLE.md, « Collecte »).
+artiste,persona_ou_nouveau_nom,type,periode_persona,oeuvres_persona,statut,source,remarque
+MF DOOM,Viktor Vaughn,3,2003-2004,Vaudeville Villain (2003) ; VV:2 (2004),verifie,Wikipedia (discographie MF DOOM),comparer aux albums MF DOOM / DOOM solo ; écarter Madvillain (Quasimoto) et KMD (groupe)
+Kool Keith,Dr. Octagon,3,1996 ; 2018,Dr. Octagonecologyst (1996) ; Moosebumps (2018),verifie,Wikipedia (Dr. Octagon) ; udiscovermusic,trois personas du même auteur : cas central
+Kool Keith,Dr. Dooom,3,1999 ; 2008,First Come First Served (1999) ; Dr. Dooom 2 (2008),verifie,Wikipedia (Dr. Octagon),
+Kool Keith,Black Elvis,3,1999,Black Elvis/Lost in Space (1999),a_verifier,,
+RZA,Bobby Digital,3,1998-2008,Bobby Digital in Stereo (1998) ; Digital Bullet (2001) ; Digi Snacks (2008),verifie (1998) / a_verifier,Wikipedia (Bobby Digital in Stereo ; Digi Snacks),
+Mac Miller,Delusional Thomas,3,2013,Delusional Thomas (mixtape 2013),verifie,Wikipedia ; Complex ; Vice,voix pitchée inspirée de Quasimoto ; ~9 titres seulement
+Del the Funky Homosapien,Deltron 3030,3,2000 ; 2013,Deltron 3030 (2000) ; Event 2 (2013),a_verifier,,projet avec producteur et DJ : vérifier que Del écrit seul les couplets
+Snoop Dogg,Snoop Lion,2,2012-2013,Reincarnated (2013),verifie,CBS News ; The Week ; Billboard,virage reggae : persona et genre confondus comme Peter Punk ; retour à Snoop Dogg non sourcé ici
+Kid Cudi,WZRD,2,2012,WZRD (2012),a_verifier,,projet rock avec Dot da Genius : parallèle direct avec Peter Punk
+Machine Gun Kelly,mgk,1-2,2020-,Tickets to My Downfall (2020),a_verifier,,raccourci du nom et virage pop-punk
+Common Sense,Common,1,1997-,One Day It'll All Make Sense (1997),verifie,The Boombox (changements de nom),nom imposé par un procès : cas cosmétique pur
+K.Dot,Kendrick Lamar,1,2009-,Kendrick Lamar EP (2009),verifie,The Boombox (changements de nom),mixtapes K.Dot 2003-2009
+Snoop Doggy Dogg,Snoop Dogg,1,1998-,Da Game Is to Be Sold (1998),a_verifier,,
+Mos Def,Yasiin Bey,1,2011-,peu de sorties,a_verifier,,probablement trop peu de textes après
+Kanye West,Ye,1,2021-,Donda (2021),a_verifier,,nombreux co-auteurs crédités : à exclure ou à signaler
+Puff Daddy,P. Diddy / Diddy,1,2001-,,exclu,,écriture par des tiers documentée : ne mesure pas le style de l'artiste

@@ -1,0 +1,59 @@
+{
+ "ziak_titres_web7_retires": 0,
+ "fichiers": {
+  "blocs_fr_T750.parquet": {
+   "blocs": 9054,
+   "artistes": 311,
+   "sha256": "89591f432a169f4f0e10d75a9fb4b2e654e101d4602f85511ed95135fdf26237",
+   "octets": 9856962
+  },
+  "blocs_fr_T1500.parquet": {
+   "blocs": 5262,
+   "artistes": 309,
+   "sha256": "b2f76143c4164ffe74d9446da5354629f122352887e4808c6fae46f61a807fb9",
+   "octets": 7363495
+  },
+  "blocs_fr_T3000.parquet": {
+   "blocs": 2803,
+   "artistes": 307,
+   "sha256": "d1c4aa5981ecc29093fe7a4e90b453f8c5c968bab8869bb3f5e88d68e06c25eb",
+   "octets": 5217002
+  },
+  "blocs_fr2_T750.parquet": {
+   "blocs": 11062,
+   "artistes": 313,
+   "sha256": "a21a2f884e9c8bd3965215a018b9c7b568df659b8ff542db525923f96b5dff96",
+   "octets": 11756202
+  },
+  "blocs_fr2_T1500.parquet": {
+   "blocs": 6382,
+   "artistes": 312,
+   "sha256": "95ebce5c6a2885f4f88029d0c6df11a8ff94f0225dd2d23ec2c13cbe0d97f0dc",
+   "octets": 8534954
+  },
+  "blocs_fr2_T3000.parquet": {
+   "blocs": 3402,
+   "artistes": 310,
+   "sha256": "2390ce5346f02475c975a143dfcd182ef04f00232f317d0010c6d9b388d9f38a",
+   "octets": 5997632
+  },
+  "blocs_en_T1500.parquet": {
+   "blocs": 15087,
+   "artistes": 160,
+   "sha256": "dfe3224b824dae50c1d48de1e7d176dd32e0c2b53dfd500b093fcb977af673cd",
+   "octets": 19037856
+  },
+  "blocs_ziak_T1500.parquet": {
+   "blocs": 5298,
+   "artistes": 311,
+   "sha256": "c429126a4bf2131ab07533ca1e9e4bdb99708607d120d7519f9b571fa503b576",
+   "octets": 7354155
+  }
+ },
+ "parametres": {
+  "N_CHAR": 2000,
+  "N_MOTS": 300,
+  "ECART_EPOQUE": 2
+ },
+ "quasi_doublons_retires": true
+}

@@ -1,0 +1,55 @@
+ENQUÊTE ZIAK — dossier principal
+23 novembre 2026
+
+À ouvrir
+1. Enquete_Ziak.ipynb : notebook principal, code, résultats et explications.
+2. Article_Ziak.pdf : manuscrit mis en page pour lecture.
+3. Article_Ziak.docx : même manuscrit modifiable.
+
+Les CSV détaillés sont dans resultats/, les deux graphiques dans figures/.
+Les archives de paroles restent dans ../donnees/. Le dossier n'est pas une
+redistribution complète des paroles, ni un paquet autonome sans ces sources.
+
+EXÉCUTION SCIENTIFIQUE
+Depuis la racine du projet :
+  python3 Ziak_recherche/executer.py
+Environnement Python 3.9 utilisé : requirements-science.txt.
+La reconstruction dure quelques minutes et réécrit les sorties de l'enquête.
+Le notebook contient les définitions nécessaires ; il n'exécute pas l'ancien
+notebook. Les cellules portent le tag science ou article.
+
+Sources requises : corpus_sans_feats.csv, archives Genius balisées,
+transcriptions_mikeysem/, tables de partition et d'albums de validation_alias.
+Le contrôle historique des modèles binaires nécessite aussi leurs fichiers
+locaux joblib et leurs manifestes d'origine. Aucune collecte implicite.
+Lexique 3.83 : donnees/cache/enquete_ziak/Lexique383.tsv
+Source publique : https://www.lexique.org/databases/Lexique383/Lexique383.tsv
+
+MANUSCRIT
+La cellule article lit les CSV. Avec le moteur documentaire Python approprié :
+  python3 Ziak_recherche/executer.py --article
+Dans cette session, création et rendu utilisent le runtime documentaire Codex.
+La conversion PDF et les images de contrôle sont effectuées avec le rendu
+LibreOffice. Les vues de contrôle restent dans ../verification/enquete_ziak/.
+
+PORTÉE
+- Corpus strict sans morceaux avec featuring ; archives limitées à 2025.
+- Les noms explicites sont retirés ; les effets d'adlibs sont examinés.
+- Recherche exploratoire, pas de préinscription ou de réplication aveugle.
+- Les méthodes testent des étiquettes d'interprètes et des ressemblances.
+  Elles n'établissent pas automatiquement qui a écrit les paroles.
+- Les voisins de la galerie ne sont pas présentés comme identités révélées.
+- Les annotations communautaires Genius et les crédits de distribution sont
+  distingués ; les reprises d'une même source ne sont pas indépendantes.
+- Une chronique TiVo diffusée sur Qobuz avance un nom sans référence
+  justificative : cette assertion est documentée comme piste non recoupée.
+- Le manuscrit est complet pour une lecture scientifique. Une soumission
+  suppose ensuite le choix d'une revue, des auteurs et de ses exigences ;
+  aucune acceptation ni conformité à une revue particulière n'est revendiquée.
+
+TRAÇABILITÉ
+resultats/provenance.json : code scientifique, sources, résultats, versions.
+resultats/verification.json : contrôles de séparation et d'intégrité.
+article_provenance.json : données ayant servi au manuscrit et empreinte Word.
+Les anciens fichiers restent conservés dans le projet. Aucun résultat ancien
+n'a été effacé pour rendre la nouvelle analyse plus favorable.

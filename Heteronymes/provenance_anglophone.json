@@ -1,0 +1,65 @@
+{
+ "depot": "theelderemo/genius-lyrics-cleaned",
+ "fichiers": [
+  {
+   "fichier": "train-00000-of-00010.parquet",
+   "sha256": "a6a573dc7640806077dea6d3fe28e8bc675c5832b71776fddcc20dbcac042fab",
+   "lignes": 317959,
+   "gardees": 117342
+  },
+  {
+   "fichier": "train-00001-of-00010.parquet",
+   "sha256": "e46820fbae4bb9d147eb53b588dacb53ccf14f260fd7f7e4fe1d2123cfd4c0ca",
+   "lignes": 317959,
+   "gardees": 89406
+  },
+  {
+   "fichier": "train-00002-of-00010.parquet",
+   "sha256": "5027958c03741ba7f79a2d04c4af9360f19c13d9800c27197d753ac7a080e4f1",
+   "lignes": 317959,
+   "gardees": 77514
+  },
+  {
+   "fichier": "train-00003-of-00010.parquet",
+   "sha256": "2f13f71bcf216b4cc67b175a3084b978a7220abd83bfb538ab79e6b763832938",
+   "lignes": 317959,
+   "gardees": 72278
+  },
+  {
+   "fichier": "train-00004-of-00010.parquet",
+   "sha256": "6bb939305655d8abb3ccc206d7e7d8c2cb84a5c94dd79d84402a57bfd7b97969",
+   "lignes": 317959,
+   "gardees": 76338
+  },
+  {
+   "fichier": "train-00005-of-00010.parquet",
+   "sha256": "d3eac2425448fb10b1f50799ebc1fed3de552ccfec29e8c8844cf3307522d3f7",
+   "lignes": 317959,
+   "gardees": 91386
+  },
+  {
+   "fichier": "train-00006-of-00010.parquet",
+   "sha256": "ce6cce8e23ae190d0439cba682aadd41f8aba09f7f236c58513841ba23f405c8",
+   "lignes": 317959,
+   "gardees": 106298
+  },
+  {
+   "fichier": "train-00007-of-00010.parquet",
+   "sha256": "b7b2fbe4d77300c1d8263fa091362804bce0bd76f6b424c0acbe788a9b08e033",
+   "lignes": 317959,
+   "gardees": 112068
+  },
+  {
+   "fichier": "train-00008-of-00010.parquet",
+   "sha256": "65956e943641125b924617a91c8dea29d293c129edb5d91749daac6be06d4991",
+   "lignes": 317958,
+   "gardees": 117502
+  },
+  {
+   "fichier": "train-00009-of-00010.parquet",
+   "sha256": "b40a358065673289daf6792a7cf6989b225f5793e84492519d41b8fefe947e6e",
+   "lignes": 317958,
+   "gardees": 102362
+  }
+ ]
+}

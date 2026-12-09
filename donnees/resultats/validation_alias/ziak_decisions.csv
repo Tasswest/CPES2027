@@ -1,0 +1,16 @@
+methode,volume,artist,usage,n_blocs,n_candidats,winner,score_stable,rang_vrai_premier_bloc,rang_vrai_median,top1_premier_bloc,mots_requete_min,mots_requete_max,scenario,p_absence,calibration_n_artistes,accepte,decision_primaire,statut,attribution_correcte
+caracteres_cosine_delta,0,Ziak,Ziak,3,247,,,,,False,250,886,Ziak,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ziak,Ziak,3,324,,,,,False,1618,1782,Ziak,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Ziak,Ziak,3,298,,,,,False,3218,3716,Ziak,1.0,28,False,True,candidats_non_concordants,False
+caracteres_cosine_delta,6000,Ziak,Ziak,3,247,,,,,False,6023,6589,Ziak,1.0,6,False,False,calibration_insuffisante,False
+caracteres_cosine_delta,12000,Ziak,Ziak,1,132,Dibson,,,,False,12687,12687,Ziak,1.0,0,False,False,moins_de_trois_blocs,False
+LUAR,0,Ziak,Ziak,3,247,,,,,False,250,886,Ziak,1.0,32,False,False,candidats_non_concordants,False
+LUAR,1500,Ziak,Ziak,3,324,,,,,False,1618,1782,Ziak,1.0,39,False,False,candidats_non_concordants,False
+LUAR,3000,Ziak,Ziak,3,298,,,,,False,3218,3716,Ziak,1.0,28,False,False,candidats_non_concordants,False
+LUAR,6000,Ziak,Ziak,3,247,,,,,False,6023,6589,Ziak,1.0,6,False,False,calibration_insuffisante,False
+LUAR,12000,Ziak,Ziak,1,132,Diddi Trix,,,,False,12687,12687,Ziak,1.0,0,False,False,moins_de_trois_blocs,False
+CISR,0,Ziak,Ziak,3,247,,,,,False,250,886,Ziak,1.0,32,False,False,candidats_non_concordants,False
+CISR,1500,Ziak,Ziak,3,324,,,,,False,1618,1782,Ziak,1.0,39,False,False,candidats_non_concordants,False
+CISR,3000,Ziak,Ziak,3,298,,,,,False,3218,3716,Ziak,1.0,28,False,False,candidats_non_concordants,False
+CISR,6000,Ziak,Ziak,3,247,,,,,False,6023,6589,Ziak,1.0,6,False,False,calibration_insuffisante,False
+CISR,12000,Ziak,Ziak,1,132,A2H,,,,False,12687,12687,Ziak,1.0,0,False,False,moins_de_trois_blocs,False

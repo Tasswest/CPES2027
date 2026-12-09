@@ -1,0 +1,481 @@
+corpus,rep,features,metric,rang,n_candidats,sep,top1
+Mikeysem,0,mfw,cosine_delta,227,334,0.4573682229560545,SCH
+Mikeysem,0,mfw,burrows_delta,211,334,0.19233834422191745,ISK
+Mikeysem,0,char,cosine_delta,161,334,-0.043330540840374826,Beendo Z
+Mikeysem,0,char,burrows_delta,305,334,1.5132243204463909,ISK
+Mikeysem,0,w2,cosine_delta,317,334,1.5050731374094877,Elh Kmer
+Mikeysem,0,w2,burrows_delta,275,334,0.9380840443030817,ISK
+Mikeysem,0,w3,cosine_delta,221,334,0.5052535860439286,Kerchak
+Mikeysem,0,w3,burrows_delta,213,334,0.3330709292423297,Lesram
+Mikeysem,1,mfw,cosine_delta,231,334,0.5101328584317649,GLK
+Mikeysem,1,mfw,burrows_delta,199,334,0.09383405932493966,Guizmo
+Mikeysem,1,char,cosine_delta,175,334,0.01945628992678582,Beendo Z
+Mikeysem,1,char,burrows_delta,300,334,1.38445962427276,Alpha Wann
+Mikeysem,1,w2,cosine_delta,302,334,1.2921903964484291,ASHE 22
+Mikeysem,1,w2,burrows_delta,284,334,0.9223583321214425,Nahir
+Mikeysem,1,w3,cosine_delta,210,334,0.4672324461381121,Sopico
+Mikeysem,1,w3,burrows_delta,197,334,0.17298126674375017,Timal
+Mikeysem,2,mfw,cosine_delta,192,334,0.2468574729714246,Rimkus
+Mikeysem,2,mfw,burrows_delta,194,334,0.10319917202664675,YL
+Mikeysem,2,char,cosine_delta,153,334,-0.12386789673030468,PRIME
+Mikeysem,2,char,burrows_delta,307,334,1.5390935118250455,Zkr
+Mikeysem,2,w2,cosine_delta,317,334,1.4846989708357552,Kerchak
+Mikeysem,2,w2,burrows_delta,291,334,1.080819699694492,Le Juiice
+Mikeysem,2,w3,cosine_delta,270,334,0.9021507430381965,Kerchak
+Mikeysem,2,w3,burrows_delta,236,334,0.535215671488925,Sneazzy
+Mikeysem,3,mfw,cosine_delta,198,334,0.3421391904782929,ISK
+Mikeysem,3,mfw,burrows_delta,205,334,0.19826518381860628,ISK
+Mikeysem,3,char,cosine_delta,134,334,-0.26411348810887975,Kerchak
+Mikeysem,3,char,burrows_delta,304,334,1.5444624123469115,ISK
+Mikeysem,3,w2,cosine_delta,315,334,1.3983472397522463,Kerchak
+Mikeysem,3,w2,burrows_delta,293,334,1.19230577913336,ASHE 22
+Mikeysem,3,w3,cosine_delta,206,334,0.4060594483410229,Kerchak
+Mikeysem,3,w3,burrows_delta,198,334,0.13256057629273693,Hatik
+Mikeysem,4,mfw,cosine_delta,217,334,0.4525590258254604,Beendo Z
+Mikeysem,4,mfw,burrows_delta,216,334,0.22950431246045272,Zkr
+Mikeysem,4,char,cosine_delta,160,334,-0.06776174442606926,Beendo Z
+Mikeysem,4,char,burrows_delta,310,334,1.5881586231523892,Zkr
+Mikeysem,4,w2,cosine_delta,302,334,1.3312302907978686,Beendo Z
+Mikeysem,4,w2,burrows_delta,285,334,1.0026291183881841,Zkr
+Mikeysem,4,w3,cosine_delta,185,334,0.24504030882520972,Nahir
+Mikeysem,4,w3,burrows_delta,198,334,0.19038173615843929,SDM
+Mikeysem,5,mfw,cosine_delta,226,334,0.5613435037008988,Kerchak
+Mikeysem,5,mfw,burrows_delta,212,334,0.16728197145070844,Zkr
+Mikeysem,5,char,cosine_delta,149,334,-0.10049197335565271,UZI (FRA)
+Mikeysem,5,char,burrows_delta,308,334,1.5264291579015516,Zkr
+Mikeysem,5,w2,cosine_delta,310,334,1.3408816630013909,Kerchak
+Mikeysem,5,w2,burrows_delta,293,334,1.1114604257354026,Zkr
+Mikeysem,5,w3,cosine_delta,237,334,0.5966718509472336,Kerchak
+Mikeysem,5,w3,burrows_delta,253,334,0.6520442666864789,Zkr
+Mikeysem,6,mfw,cosine_delta,222,334,0.4414196466366472,Kerchak
+Mikeysem,6,mfw,burrows_delta,193,334,0.07872211315826193,Sadek
+Mikeysem,6,char,cosine_delta,165,334,-0.0027608782808057238,Kerchak
+Mikeysem,6,char,burrows_delta,310,334,1.544189570530439,Worms-T
+Mikeysem,6,w2,cosine_delta,311,334,1.4061684757605455,Werenoi
+Mikeysem,6,w2,burrows_delta,284,334,0.9445290190655693,ASHE 22
+Mikeysem,6,w3,cosine_delta,172,334,0.09820243570507516,Kerchak
+Mikeysem,6,w3,burrows_delta,180,334,0.031461690567050345,SDM
+Mikeysem,7,mfw,cosine_delta,227,334,0.49767548664713684,SCH
+Mikeysem,7,mfw,burrows_delta,217,334,0.23912822999774358,Deen Burbigo
+Mikeysem,7,char,cosine_delta,137,334,-0.262579289047579,Beendo Z
+Mikeysem,7,char,burrows_delta,311,334,1.6190114495297225,Worms-T
+Mikeysem,7,w2,cosine_delta,317,334,1.4968738667712826,ASHE 22
+Mikeysem,7,w2,burrows_delta,297,334,1.1900425948147726,Nahir
+Mikeysem,7,w3,cosine_delta,219,334,0.5012733409370027,Nahir
+Mikeysem,7,w3,burrows_delta,260,334,0.7607825759462339,SDM
+Mikeysem,8,mfw,cosine_delta,223,334,0.45077655311596204,Kerchak
+Mikeysem,8,mfw,burrows_delta,201,334,0.13808298054419477,Dibson
+Mikeysem,8,char,cosine_delta,146,334,-0.14628627763412624,Kerchak
+Mikeysem,8,char,burrows_delta,309,334,1.5037405054771535,Worms-T
+Mikeysem,8,w2,cosine_delta,313,334,1.4143292686146902,Kerchak
+Mikeysem,8,w2,burrows_delta,287,334,0.9847765764278436,Beendo Z
+Mikeysem,8,w3,cosine_delta,232,334,0.6426675404293741,Kerchak
+Mikeysem,8,w3,burrows_delta,245,334,0.6081309268072541,Sefyu
+Mikeysem,9,mfw,cosine_delta,212,334,0.35169683060438356,UZI (FRA)
+Mikeysem,9,mfw,burrows_delta,218,334,0.30072586569054693,Lacrim
+Mikeysem,9,char,cosine_delta,164,334,-0.04162461485977412,UZI (FRA)
+Mikeysem,9,char,burrows_delta,306,334,1.594791677387065,Dibson
+Mikeysem,9,w2,cosine_delta,310,334,1.426207051647758,Kerchak
+Mikeysem,9,w2,burrows_delta,283,334,0.9248844335893276,ASHE 22
+Mikeysem,9,w3,cosine_delta,241,334,0.6950530358088554,Kerchak
+Mikeysem,9,w3,burrows_delta,221,334,0.35183339422873844,Lesram
+Mikeysem,10,mfw,cosine_delta,213,334,0.4022233463910919,Kerchak
+Mikeysem,10,mfw,burrows_delta,204,334,0.18849540214498078,Sadek
+Mikeysem,10,char,cosine_delta,160,334,-0.12736322413026419,Kerchak
+Mikeysem,10,char,burrows_delta,305,334,1.4929342912235077,Worms-T
+Mikeysem,10,w2,cosine_delta,314,334,1.3811148418922023,Kerchak
+Mikeysem,10,w2,burrows_delta,282,334,0.9505043569606307,Worms-T
+Mikeysem,10,w3,cosine_delta,192,334,0.3076029463729486,Kerchak
+Mikeysem,10,w3,burrows_delta,164,334,-0.11149193897067693,Jack Uzi
+Mikeysem,11,mfw,cosine_delta,210,334,0.41605330330873236,Beendo Z
+Mikeysem,11,mfw,burrows_delta,208,334,0.22837721830393293,Nahir
+Mikeysem,11,char,cosine_delta,143,334,-0.16322563377462504,Beendo Z
+Mikeysem,11,char,burrows_delta,302,334,1.4911383700369982,Worms-T
+Mikeysem,11,w2,cosine_delta,314,334,1.4694906347929921,Kerchak
+Mikeysem,11,w2,burrows_delta,282,334,0.998652921291061,Niaks
+Mikeysem,11,w3,cosine_delta,226,334,0.635379487369349,Kerchak
+Mikeysem,11,w3,burrows_delta,231,334,0.4314572737400508,Sexion d’Assaut
+Mikeysem,12,mfw,cosine_delta,230,334,0.5127329894753893,Kerchak
+Mikeysem,12,mfw,burrows_delta,215,334,0.16548213089350147,Guizmo
+Mikeysem,12,char,cosine_delta,157,334,-0.05648619045448536,Lesram
+Mikeysem,12,char,burrows_delta,308,334,1.6097871541110491,ISK
+Mikeysem,12,w2,cosine_delta,317,334,1.4815096558528513,Beeby
+Mikeysem,12,w2,burrows_delta,298,334,1.2379022730898184,Ademo
+Mikeysem,12,w3,cosine_delta,237,334,0.6502098010251006,Kerchak
+Mikeysem,12,w3,burrows_delta,212,334,0.37985771966024084,Hippocampe Fou
+Mikeysem,13,mfw,cosine_delta,204,334,0.2549691880851692,Seth Gueko
+Mikeysem,13,mfw,burrows_delta,200,334,0.16161892276723835,Maes
+Mikeysem,13,char,cosine_delta,142,334,-0.20113056600719126,Maes
+Mikeysem,13,char,burrows_delta,301,334,1.5220110847096853,Nakk Mendosa
+Mikeysem,13,w2,cosine_delta,318,334,1.434061174244591,Maes
+Mikeysem,13,w2,burrows_delta,284,334,1.081799491887368,Beendo Z
+Mikeysem,13,w3,cosine_delta,240,334,0.5747029370254869,Koba LaD
+Mikeysem,13,w3,burrows_delta,253,334,0.6443679226450585,​DA Uzi
+Mikeysem,14,mfw,cosine_delta,220,334,0.48727011312441165,SCH
+Mikeysem,14,mfw,burrows_delta,198,334,0.08433065977743276,Vald
+Mikeysem,14,char,cosine_delta,146,334,-0.22532890658776675,Beendo Z
+Mikeysem,14,char,burrows_delta,301,334,1.4028504373819273,Vald
+Mikeysem,14,w2,cosine_delta,305,334,1.3560579554193108,Kerchak
+Mikeysem,14,w2,burrows_delta,275,334,0.9445968219915143,Vald
+Mikeysem,14,w3,cosine_delta,225,334,0.45595585760456286,Kerchak
+Mikeysem,14,w3,burrows_delta,173,334,0.016334831954821716,Vald
+Mikeysem,15,mfw,cosine_delta,212,334,0.3866998551925244,SCH
+Mikeysem,15,mfw,burrows_delta,222,334,0.259172842288323,Lesram
+Mikeysem,15,char,cosine_delta,140,334,-0.21848335081108528,Nahir
+Mikeysem,15,char,burrows_delta,309,334,1.658566566956338,Dibson
+Mikeysem,15,w2,cosine_delta,318,334,1.5345355074103861,Kerchak
+Mikeysem,15,w2,burrows_delta,296,334,1.2084503991999604,Beendo Z
+Mikeysem,15,w3,cosine_delta,238,334,0.6279747669059503,Nahir
+Mikeysem,15,w3,burrows_delta,223,334,0.47192726306598337,SDM
+Mikeysem,16,mfw,cosine_delta,190,334,0.24944064681975467,Beendo Z
+Mikeysem,16,mfw,burrows_delta,204,334,0.18235567401009053,Zkr
+Mikeysem,16,char,cosine_delta,150,334,-0.19345358567100812,Beendo Z
+Mikeysem,16,char,burrows_delta,306,334,1.5498416798528498,Deen Burbigo
+Mikeysem,16,w2,cosine_delta,307,334,1.3865514054231602,Werenoi
+Mikeysem,16,w2,burrows_delta,287,334,1.1402105179847108,Zkr
+Mikeysem,16,w3,cosine_delta,250,334,0.7047884780698525,Kerchak
+Mikeysem,16,w3,burrows_delta,220,334,0.3558159820511302,SDM
+Mikeysem,17,mfw,cosine_delta,199,334,0.23944585188504375,Werenoi
+Mikeysem,17,mfw,burrows_delta,202,334,0.1378501608676224,Lacrim
+Mikeysem,17,char,cosine_delta,148,334,-0.24283406893651474,Kerchak
+Mikeysem,17,char,burrows_delta,307,334,1.5542794945646057,Lacrim
+Mikeysem,17,w2,cosine_delta,303,334,1.2747501672855095,ISK
+Mikeysem,17,w2,burrows_delta,289,334,1.1555669781085296,Lesram
+Mikeysem,17,w3,cosine_delta,247,334,0.7395162126093683,Kerchak
+Mikeysem,17,w3,burrows_delta,245,334,0.6778230198613389,SDM
+Mikeysem,18,mfw,cosine_delta,240,334,0.6139817756954692,Fresh laDouille
+Mikeysem,18,mfw,burrows_delta,208,334,0.17484943714497145,Zkr
+Mikeysem,18,char,cosine_delta,132,334,-0.3001142852149624,Maes
+Mikeysem,18,char,burrows_delta,307,334,1.5825761761602195,Nahir
+Mikeysem,18,w2,cosine_delta,311,334,1.4376372144539866,Kerchak
+Mikeysem,18,w2,burrows_delta,288,334,1.1195241818750168,Nahir
+Mikeysem,18,w3,cosine_delta,256,334,0.7790895298221667,Fresh laDouille
+Mikeysem,18,w3,burrows_delta,253,334,0.6233324404083304,Zkr
+Mikeysem,19,mfw,cosine_delta,216,334,0.4431937197782751,Rimkus
+Mikeysem,19,mfw,burrows_delta,201,334,0.18491551385232666,Zkr
+Mikeysem,19,char,cosine_delta,154,334,-0.10918535049025122,Beendo Z
+Mikeysem,19,char,burrows_delta,308,334,1.5902016293934116,Zkr
+Mikeysem,19,w2,cosine_delta,311,334,1.3991038708788122,Kerchak
+Mikeysem,19,w2,burrows_delta,289,334,1.0805837221029264,ISK
+Mikeysem,19,w3,cosine_delta,169,334,0.016757475469938995,Kerchak
+Mikeysem,19,w3,burrows_delta,233,334,0.41651360939031234,Guy2Bezbar
+Mikeysem,20,mfw,cosine_delta,223,334,0.4490919943324578,Heuss L’enfoiré
+Mikeysem,20,mfw,burrows_delta,198,334,0.10941957443400335,ISK
+Mikeysem,20,char,cosine_delta,159,334,-0.09798434768631302,ISK
+Mikeysem,20,char,burrows_delta,301,334,1.4122058168770535,Lesram
+Mikeysem,20,w2,cosine_delta,305,334,1.2957379935217268,Kerchak
+Mikeysem,20,w2,burrows_delta,277,334,0.8944426600100506,Mister V
+Mikeysem,20,w3,cosine_delta,167,334,0.13739322480483906,Koba LaD
+Mikeysem,20,w3,burrows_delta,177,334,0.06426781409779052,SDM
+Mikeysem,21,mfw,cosine_delta,211,334,0.3810684046228053,Soso Maness
+Mikeysem,21,mfw,burrows_delta,206,334,0.10963720462405685,Lacrim
+Mikeysem,21,char,cosine_delta,153,334,-0.13978598172238946,Kerchak
+Mikeysem,21,char,burrows_delta,304,334,1.4873605804303074,Hayce Lemsi
+Mikeysem,21,w2,cosine_delta,313,334,1.4491031004251649,Kerchak
+Mikeysem,21,w2,burrows_delta,294,334,1.1263711495352287,ASHE 22
+Mikeysem,21,w3,cosine_delta,228,334,0.5745210435705288,Hornet La Frappe
+Mikeysem,21,w3,burrows_delta,221,334,0.3432866543512355,SDM
+Mikeysem,22,mfw,cosine_delta,218,334,0.38794923353142896,SCH
+Mikeysem,22,mfw,burrows_delta,190,334,0.050600794279330036,Lacrim
+Mikeysem,22,char,cosine_delta,157,334,-0.10802886287121727,Beendo Z
+Mikeysem,22,char,burrows_delta,306,334,1.553119194798097,Worms-T
+Mikeysem,22,w2,cosine_delta,308,334,1.320569419723913,Kerchak
+Mikeysem,22,w2,burrows_delta,283,334,0.9672113516793361,Beendo Z
+Mikeysem,22,w3,cosine_delta,259,334,0.7787887633267909,Kerchak
+Mikeysem,22,w3,burrows_delta,212,334,0.25422283630559045,SDM
+Mikeysem,23,mfw,cosine_delta,194,334,0.2617295606622937,Werenoi
+Mikeysem,23,mfw,burrows_delta,212,334,0.13081389677860117,Seth Gueko
+Mikeysem,23,char,cosine_delta,164,334,-0.03902719053779995,Beendo Z
+Mikeysem,23,char,burrows_delta,303,334,1.5120326623633107,Seth Gueko
+Mikeysem,23,w2,cosine_delta,312,334,1.391249294937217,Kerchak
+Mikeysem,23,w2,burrows_delta,285,334,1.0007257251433408,Niaks
+Mikeysem,23,w3,cosine_delta,185,334,0.1928144805414132,Benash
+Mikeysem,23,w3,burrows_delta,231,334,0.4356276925563155,SDM
+Mikeysem,24,mfw,cosine_delta,222,334,0.450223930125182,Werenoi
+Mikeysem,24,mfw,burrows_delta,199,334,0.09847234801473018,Zkr
+Mikeysem,24,char,cosine_delta,149,334,-0.13957143008028322,Kerchak
+Mikeysem,24,char,burrows_delta,303,334,1.5408887365727177,Worms-T
+Mikeysem,24,w2,cosine_delta,310,334,1.438796528329969,Koba LaD
+Mikeysem,24,w2,burrows_delta,292,334,1.1058414483038541,Hayce Lemsi
+Mikeysem,24,w3,cosine_delta,221,334,0.537565161937747,Hornet La Frappe
+Mikeysem,24,w3,burrows_delta,219,334,0.38367390613087343,Heuss L’enfoiré
+Mikeysem,25,mfw,cosine_delta,217,334,0.403423089498809,Kerchak
+Mikeysem,25,mfw,burrows_delta,201,334,0.14624283652397868,Guizmo
+Mikeysem,25,char,cosine_delta,137,334,-0.23778436745907847,Kerchak
+Mikeysem,25,char,burrows_delta,304,334,1.4823219431656338,Nakk Mendosa
+Mikeysem,25,w2,cosine_delta,317,334,1.5091711413254791,SDM
+Mikeysem,25,w2,burrows_delta,297,334,1.2029799387659235,Zikxo
+Mikeysem,25,w3,cosine_delta,255,334,0.7348504572082082,R.E.D.K.
+Mikeysem,25,w3,burrows_delta,258,334,0.7432849486852592,Hatik
+Mikeysem,26,mfw,cosine_delta,211,334,0.35573595488856213,Sofiane
+Mikeysem,26,mfw,burrows_delta,201,334,0.11324426156348959,ISK
+Mikeysem,26,char,cosine_delta,158,334,-0.1079143329981341,Beendo Z
+Mikeysem,26,char,burrows_delta,306,334,1.4411550595575058,ISK
+Mikeysem,26,w2,cosine_delta,304,334,1.4011195796720246,Kerchak
+Mikeysem,26,w2,burrows_delta,287,334,1.0536611444335011,Beendo Z
+Mikeysem,26,w3,cosine_delta,242,334,0.5920321398313524,Kerchak
+Mikeysem,26,w3,burrows_delta,182,334,0.08950909003346355,SDM
+Mikeysem,27,mfw,cosine_delta,218,334,0.31872433970759173,SCH
+Mikeysem,27,mfw,burrows_delta,202,334,0.15765517119248862,Zkr
+Mikeysem,27,char,cosine_delta,137,334,-0.27648369325487443,Kerchak
+Mikeysem,27,char,burrows_delta,307,334,1.5824750822587736,Worms-T
+Mikeysem,27,w2,cosine_delta,309,334,1.4048754874007452,Koba LaD
+Mikeysem,27,w2,burrows_delta,288,334,1.1120999603767576,Worms-T
+Mikeysem,27,w3,cosine_delta,232,334,0.6316702137174489,Hornet La Frappe
+Mikeysem,27,w3,burrows_delta,215,334,0.3829402180496883,Souffrance
+Mikeysem,28,mfw,cosine_delta,207,334,0.2936669390524456,Rimkus
+Mikeysem,28,mfw,burrows_delta,207,334,0.1402952716440237,Zkr
+Mikeysem,28,char,cosine_delta,128,334,-0.3625526157171967,Beendo Z
+Mikeysem,28,char,burrows_delta,306,334,1.568648928241358,Worms-T
+Mikeysem,28,w2,cosine_delta,308,334,1.4790028940497963,ISK
+Mikeysem,28,w2,burrows_delta,288,334,1.1072732229812932,ISK
+Mikeysem,28,w3,cosine_delta,243,334,0.6760910696516792,Hornet La Frappe
+Mikeysem,28,w3,burrows_delta,265,334,0.7975626067929396,SDM
+Mikeysem,29,mfw,cosine_delta,231,334,0.49242905646796814,Sofiane
+Mikeysem,29,mfw,burrows_delta,192,334,0.09682646550733931,Zkr
+Mikeysem,29,char,cosine_delta,145,334,-0.2181706796032634,Kerchak
+Mikeysem,29,char,burrows_delta,310,334,1.4754134004329962,Zkr
+Mikeysem,29,w2,cosine_delta,311,334,1.3777455416599935,Kerchak
+Mikeysem,29,w2,burrows_delta,283,334,0.9349732063757733,Zkr
+Mikeysem,29,w3,cosine_delta,266,334,0.8642624628469276,Kerchak
+Mikeysem,29,w3,burrows_delta,223,334,0.4084106305992578,SDM
+web7,0,mfw,cosine_delta,216,280,0.80496923972889,Kerchak
+web7,0,mfw,burrows_delta,158,280,0.0572551412812139,Lacrim
+web7,0,char,cosine_delta,124,280,-0.07846016844447105,UZI (FRA)
+web7,0,char,burrows_delta,141,280,-0.1623177154959098,Vin’s
+web7,0,w2,cosine_delta,152,280,0.19938826420919636,Kerchak
+web7,0,w2,burrows_delta,89,280,-0.544048743648834,Beendo Z
+web7,0,w3,cosine_delta,92,280,-0.39328943860577115,Zola
+web7,0,w3,burrows_delta,135,280,-0.0923547103789247,Lesram
+web7,1,mfw,cosine_delta,152,280,0.1320812568203965,Maes
+web7,1,mfw,burrows_delta,189,280,0.33947574979966383,GLK
+web7,1,char,cosine_delta,160,280,0.2008103010691817,Kerchak
+web7,1,char,burrows_delta,157,280,-0.014167034642653707,Worms-T
+web7,1,w2,cosine_delta,99,280,-0.3800977136443511,Maes
+web7,1,w2,burrows_delta,57,280,-0.7959160807330791,YL
+web7,1,w3,cosine_delta,50,280,-0.9469355157106712,Kerchak
+web7,1,w3,burrows_delta,80,280,-0.6500327536278294,ISK
+web7,2,mfw,cosine_delta,185,280,0.5590393763532991,Lacrim
+web7,2,mfw,burrows_delta,161,280,0.0440579818965767,Lacrim
+web7,2,char,cosine_delta,125,280,-0.1764331880271601,Beendo Z
+web7,2,char,burrows_delta,78,280,-0.6173397260799709,Zkr
+web7,2,w2,cosine_delta,136,280,-0.021402182209467793,Kerchak
+web7,2,w2,burrows_delta,45,280,-0.9208979164302252,Zkr
+web7,2,w3,cosine_delta,215,280,0.776598327948509,Kerchak
+web7,2,w3,burrows_delta,107,280,-0.33564012646267316,RK
+web7,3,mfw,cosine_delta,187,280,0.4576755997765602,Maes
+web7,3,mfw,burrows_delta,100,280,-0.4088176399226314,Zkr
+web7,3,char,cosine_delta,98,280,-0.41942939072089636,Beendo Z
+web7,3,char,burrows_delta,106,280,-0.4502165670436128,Zkr
+web7,3,w2,cosine_delta,78,280,-0.6275978251212984,Maes
+web7,3,w2,burrows_delta,44,280,-0.9959371937004757,Beendo Z
+web7,3,w3,cosine_delta,40,280,-1.0810204505995298,Kerchak
+web7,3,w3,burrows_delta,43,280,-1.0810748778352015,Mister V
+web7,4,mfw,cosine_delta,165,280,0.29705708591202773,SCH
+web7,4,mfw,burrows_delta,90,280,-0.5066452775130884,Zkr
+web7,4,char,cosine_delta,114,280,-0.2790410437083747,Werenoi
+web7,4,char,burrows_delta,149,280,-0.11688648639771454,Worms-T
+web7,4,w2,cosine_delta,132,280,-0.06487237842357513,Werenoi
+web7,4,w2,burrows_delta,114,280,-0.39797643722426657,ISK
+web7,4,w3,cosine_delta,117,280,-0.15123394091574136,Kerchak
+web7,4,w3,burrows_delta,148,280,-0.11855744271861968,SDM
+web7,5,mfw,cosine_delta,200,280,0.6092450351402882,Werenoi
+web7,5,mfw,burrows_delta,137,280,-0.13488251726930114,Lacrim
+web7,5,char,cosine_delta,149,280,0.051168953542736956,Beendo Z
+web7,5,char,burrows_delta,123,280,-0.2861553806285453,Worms-T
+web7,5,w2,cosine_delta,93,280,-0.4460561328210595,Maes
+web7,5,w2,burrows_delta,83,280,-0.624033487858331,Maes
+web7,5,w3,cosine_delta,101,280,-0.33541588747350576,Kerchak
+web7,5,w3,burrows_delta,129,280,-0.2371117713697838,SDM
+web7,6,mfw,cosine_delta,187,280,0.48852068351642375,SCH
+web7,6,mfw,burrows_delta,148,280,-0.040428382894823436,SCH
+web7,6,char,cosine_delta,119,280,-0.26794274047073435,Kerchak
+web7,6,char,burrows_delta,112,280,-0.37858918341957176,Zkr
+web7,6,w2,cosine_delta,70,280,-0.6418123221650422,Kerchak
+web7,6,w2,burrows_delta,41,280,-0.989284934346392,Beendo Z
+web7,6,w3,cosine_delta,83,280,-0.5478283538945246,Kerchak
+web7,6,w3,burrows_delta,53,280,-0.8883671304532098,SDM
+web7,7,mfw,cosine_delta,157,280,0.07182501358296972,Soso Maness
+web7,7,mfw,burrows_delta,139,280,-0.1446895498824491,ISK
+web7,7,char,cosine_delta,106,280,-0.4293533624989875,Beendo Z
+web7,7,char,burrows_delta,118,280,-0.301324248002054,Zkr
+web7,7,w2,cosine_delta,93,280,-0.5171431509409813,Kerchak
+web7,7,w2,burrows_delta,43,280,-0.9039154159498866,Nahir
+web7,7,w3,cosine_delta,123,280,-0.1151949068482645,Kerchak
+web7,7,w3,burrows_delta,121,280,-0.2156017170681983,SDM
+web7,8,mfw,cosine_delta,138,280,0.07679858129013416,Maes
+web7,8,mfw,burrows_delta,80,280,-0.5946591205078451,Zkr
+web7,8,char,cosine_delta,103,280,-0.44045776115471186,Beendo Z
+web7,8,char,burrows_delta,57,280,-0.7817711121302063,Zkr
+web7,8,w2,cosine_delta,62,280,-0.8007759170925377,Kerchak
+web7,8,w2,burrows_delta,20,280,-1.1917496579135032,ASHE 22
+web7,8,w3,cosine_delta,66,280,-0.7009731271109555,Kerchak
+web7,8,w3,burrows_delta,85,280,-0.596861123193704,Jack Uzi
+web7,9,mfw,cosine_delta,187,280,0.41620482451443086,Beendo Z
+web7,9,mfw,burrows_delta,118,280,-0.2206512202492992,Zkr
+web7,9,char,cosine_delta,134,280,-0.07956645358512314,Beendo Z
+web7,9,char,burrows_delta,152,280,-0.04514603894282034,Zkr
+web7,9,w2,cosine_delta,133,280,-0.02131891267859863,Kerchak
+web7,9,w2,burrows_delta,124,280,-0.24823330898543627,Beendo Z
+web7,9,w3,cosine_delta,147,280,0.2088513526970485,Kerchak
+web7,9,w3,burrows_delta,149,280,-0.02966568999258772,Ademo
+web7,10,mfw,cosine_delta,122,280,-0.13497542095917608,Beendo Z
+web7,10,mfw,burrows_delta,146,280,-0.09166144317980288,Lacrim
+web7,10,char,cosine_delta,106,280,-0.3834767722583192,Beendo Z
+web7,10,char,burrows_delta,64,280,-0.7013419043420205,Worms-T
+web7,10,w2,cosine_delta,120,280,-0.17421626270772014,Kerchak
+web7,10,w2,burrows_delta,34,280,-1.0791528408494904,Beendo Z
+web7,10,w3,cosine_delta,106,280,-0.22468467479358556,Kerchak
+web7,10,w3,burrows_delta,51,280,-0.9706251993580916,SDM
+web7,11,mfw,cosine_delta,192,280,0.5847800417340011,Maes
+web7,11,mfw,burrows_delta,114,280,-0.4107939819305383,Sadek
+web7,11,char,cosine_delta,126,280,-0.11762241511260864,Werenoi
+web7,11,char,burrows_delta,93,280,-0.5431361153392334,Zkr
+web7,11,w2,cosine_delta,142,280,0.12290798533723674,Werenoi
+web7,11,w2,burrows_delta,106,280,-0.4807784366187992,Zkr
+web7,11,w3,cosine_delta,143,280,0.11354397355218891,Kerchak
+web7,11,w3,burrows_delta,95,280,-0.5135614626132544,SDM
+web7,12,mfw,cosine_delta,102,280,-0.4159398973115138,Kerchak
+web7,12,mfw,burrows_delta,68,280,-0.7586667010368191,S.Pri Noir
+web7,12,char,cosine_delta,117,280,-0.29558414548831835,Beendo Z
+web7,12,char,burrows_delta,80,280,-0.6159297798643012,Vald
+web7,12,w2,cosine_delta,108,280,-0.272897925446894,Kerchak
+web7,12,w2,burrows_delta,50,280,-0.9022090407357717,Worms-T
+web7,12,w3,cosine_delta,82,280,-0.5890242331886293,Kerchak
+web7,12,w3,burrows_delta,79,280,-0.6880653678250361,SDM
+web7,13,mfw,cosine_delta,169,280,0.3346890142939341,Soso Maness
+web7,13,mfw,burrows_delta,171,280,0.12658323243871536,Soso Maness
+web7,13,char,cosine_delta,127,280,-0.18575516464137784,Kerchak
+web7,13,char,burrows_delta,145,280,-0.13610299802640632,Niro
+web7,13,w2,cosine_delta,100,280,-0.3977918277978969,Maes
+web7,13,w2,burrows_delta,91,280,-0.5433332166734507,Beendo Z
+web7,13,w3,cosine_delta,154,280,0.23075144218381008,Kerchak
+web7,13,w3,burrows_delta,121,280,-0.21092799970555565,SDM
+web7,14,mfw,cosine_delta,187,280,0.4893078380879249,UZI (FRA)
+web7,14,mfw,burrows_delta,153,280,0.024095247729424257,Lacrim
+web7,14,char,cosine_delta,138,280,-0.05156132466085554,UZI (FRA)
+web7,14,char,burrows_delta,92,280,-0.4698789111572519,Niro
+web7,14,w2,cosine_delta,155,280,0.18867298856344675,Maes
+web7,14,w2,burrows_delta,71,280,-0.705632796437676,Beeby
+web7,14,w3,cosine_delta,185,280,0.4809945865219035,Lesram
+web7,14,w3,burrows_delta,150,280,-0.05399792145637134,SDM
+web7,15,mfw,cosine_delta,194,280,0.5639012104387982,Kerchak
+web7,15,mfw,burrows_delta,167,280,0.15900929495872373,ISK
+web7,15,char,cosine_delta,137,280,-0.039485134636626264,Beendo Z
+web7,15,char,burrows_delta,133,280,-0.1758354574356773,Sadek
+web7,15,w2,cosine_delta,131,280,-0.03906797595071727,Kerchak
+web7,15,w2,burrows_delta,111,280,-0.3828486698158238,ASHE 22
+web7,15,w3,cosine_delta,186,280,0.4881927125166564,Kerchak
+web7,15,w3,burrows_delta,116,280,-0.29191584898006584,Koba LaD
+web7,16,mfw,cosine_delta,129,280,-0.1570219754008592,Kerchak
+web7,16,mfw,burrows_delta,145,280,-0.04486941810368759,Zkr
+web7,16,char,cosine_delta,114,280,-0.266717549326163,Kerchak
+web7,16,char,burrows_delta,95,280,-0.4946570216229001,Worms-T
+web7,16,w2,cosine_delta,114,280,-0.20583932290594628,Kerchak
+web7,16,w2,burrows_delta,75,280,-0.6360029702447944,ASHE 22
+web7,16,w3,cosine_delta,102,280,-0.28191307026254475,Kerchak
+web7,16,w3,burrows_delta,94,280,-0.5466758597576615,SDM
+web7,17,mfw,cosine_delta,185,280,0.48263319268792965,SCH
+web7,17,mfw,burrows_delta,182,280,0.27001294041809687,Dibson
+web7,17,char,cosine_delta,160,280,0.29408748790336564,Kerchak
+web7,17,char,burrows_delta,135,280,-0.23567714680696694,Worms-T
+web7,17,w2,cosine_delta,130,280,-0.036677255431713865,Kerchak
+web7,17,w2,burrows_delta,70,280,-0.7124974398378722,Beendo Z
+web7,17,w3,cosine_delta,136,280,0.02709201014842647,Kerchak
+web7,17,w3,burrows_delta,100,280,-0.43558601381658535,Lesram
+web7,18,mfw,cosine_delta,168,280,0.24709970414820714,Beendo Z
+web7,18,mfw,burrows_delta,96,280,-0.48349516559276284,Hayce Lemsi
+web7,18,char,cosine_delta,104,280,-0.4410831259356693,Beendo Z
+web7,18,char,burrows_delta,82,280,-0.6096395319824105,Worms-T
+web7,18,w2,cosine_delta,55,280,-0.8990128640295653,Kerchak
+web7,18,w2,burrows_delta,28,280,-1.1027580735656137,Nahir
+web7,18,w3,cosine_delta,91,280,-0.48832716820151806,Hugo TSR
+web7,18,w3,burrows_delta,86,280,-0.5664303369509183,Hugo TSR
+web7,19,mfw,cosine_delta,97,280,-0.39345405920329296,Hatik
+web7,19,mfw,burrows_delta,110,280,-0.37084214821392086,Zkr
+web7,19,char,cosine_delta,100,280,-0.4113943702435701,Kerchak
+web7,19,char,burrows_delta,129,280,-0.23231256416832702,Zkr
+web7,19,w2,cosine_delta,96,280,-0.46737248994205843,Kerchak
+web7,19,w2,burrows_delta,96,280,-0.5453577326537314,Beendo Z
+web7,19,w3,cosine_delta,153,280,0.13213026595851826,Kerchak
+web7,19,w3,burrows_delta,107,280,-0.3886274145575448,SDM
+web7,20,mfw,cosine_delta,211,280,0.7090660565097501,Werenoi
+web7,20,mfw,burrows_delta,188,280,0.32591346831306306,Zkr
+web7,20,char,cosine_delta,117,280,-0.18579173269111085,Zkr
+web7,20,char,burrows_delta,187,280,0.2299833491586915,Zkr
+web7,20,w2,cosine_delta,112,280,-0.2559705038883216,ISK
+web7,20,w2,burrows_delta,142,280,-0.1220746107115245,ASHE 22
+web7,20,w3,cosine_delta,187,280,0.47837307532254203,Kerchak
+web7,20,w3,burrows_delta,219,280,0.6369979521850391,SDM
+web7,21,mfw,cosine_delta,210,280,0.7531134582625215,Kerchak
+web7,21,mfw,burrows_delta,164,280,0.1399820857865051,Zkr
+web7,21,char,cosine_delta,143,280,0.030171903670747853,Zkr
+web7,21,char,burrows_delta,158,280,0.023064809909159975,Zkr
+web7,21,w2,cosine_delta,107,280,-0.23919311865061452,Maes
+web7,21,w2,burrows_delta,55,280,-0.8495509249356806,Beendo Z
+web7,21,w3,cosine_delta,75,280,-0.5402873780998712,Kerchak
+web7,21,w3,burrows_delta,121,280,-0.2449169916587327,Nahir
+web7,22,mfw,cosine_delta,166,280,0.29473387897683295,Werenoi
+web7,22,mfw,burrows_delta,95,280,-0.4432585954067381,Zkr
+web7,22,char,cosine_delta,85,280,-0.5827979446783819,Beendo Z
+web7,22,char,burrows_delta,73,280,-0.668847746781412,Sam’s
+web7,22,w2,cosine_delta,52,280,-0.9494200430225324,Kerchak
+web7,22,w2,burrows_delta,46,280,-0.9969112800335874,Beendo Z
+web7,22,w3,cosine_delta,55,280,-0.8871633635013199,Kerchak
+web7,22,w3,burrows_delta,26,280,-1.2494219860881166,SDM
+web7,23,mfw,cosine_delta,214,280,0.7853221579860449,GLK
+web7,23,mfw,burrows_delta,147,280,-0.05408994266629062,Zkr
+web7,23,char,cosine_delta,180,280,0.3567508201900931,UZI (FRA)
+web7,23,char,burrows_delta,128,280,-0.23706094510994957,Worms-T
+web7,23,w2,cosine_delta,147,280,0.05940883539030159,UZI (FRA)
+web7,23,w2,burrows_delta,77,280,-0.6455882056236772,Nahir
+web7,23,w3,cosine_delta,190,280,0.5522586377433922,Kerchak
+web7,23,w3,burrows_delta,94,280,-0.46657778847602405,SDM
+web7,24,mfw,cosine_delta,159,280,0.23229541720616867,Kerchak
+web7,24,mfw,burrows_delta,150,280,-0.015339601238376676,ISK
+web7,24,char,cosine_delta,141,280,-0.0322512781437787,Beendo Z
+web7,24,char,burrows_delta,142,280,-0.16676292229984083,ISK
+web7,24,w2,cosine_delta,106,280,-0.27387387768027954,Kerchak
+web7,24,w2,burrows_delta,95,280,-0.5649282880051715,Beendo Z
+web7,24,w3,cosine_delta,107,280,-0.25739721455901876,​DA Uzi
+web7,24,w3,burrows_delta,184,280,0.3151640191189903,​DA Uzi
+web7,25,mfw,cosine_delta,222,280,0.8642004911515894,Lacrim
+web7,25,mfw,burrows_delta,234,280,0.8403486935847424,Lacrim
+web7,25,char,cosine_delta,199,280,0.5862083026986725,Werenoi
+web7,25,char,burrows_delta,176,280,0.20209710255340427,Worms-T
+web7,25,w2,cosine_delta,198,280,0.6095120928192226,Maes
+web7,25,w2,burrows_delta,136,280,-0.19152669547042392,ISK
+web7,25,w3,cosine_delta,170,280,0.3655273229156586,Kerchak
+web7,25,w3,burrows_delta,163,280,0.11190746648847115,Hatik
+web7,26,mfw,cosine_delta,211,280,0.7857685868920591,Kerchak
+web7,26,mfw,burrows_delta,162,280,0.08846046728415508,SCH
+web7,26,char,cosine_delta,128,280,-0.1917877668287173,Kerchak
+web7,26,char,burrows_delta,148,280,-0.08120110620743586,Worms-T
+web7,26,w2,cosine_delta,110,280,-0.3094134247362706,Maes
+web7,26,w2,burrows_delta,110,280,-0.42259957140578536,Beendo Z
+web7,26,w3,cosine_delta,107,280,-0.24209151103545135,Rohff
+web7,26,w3,burrows_delta,71,280,-0.7540274447658273,SDM
+web7,27,mfw,cosine_delta,185,280,0.4424961207934045,Lacrim
+web7,27,mfw,burrows_delta,152,280,-0.0016036497358553074,Lesram
+web7,27,char,cosine_delta,109,280,-0.31826212404440746,Zkr
+web7,27,char,burrows_delta,138,280,-0.1988299402005408,Nahir
+web7,27,w2,cosine_delta,110,280,-0.2827839840686661,Kerchak
+web7,27,w2,burrows_delta,102,280,-0.5021336685623395,Nahir
+web7,27,w3,cosine_delta,139,280,0.08308707645320532,Kerchak
+web7,27,w3,burrows_delta,165,280,0.14002539951655196,SCH
+web7,28,mfw,cosine_delta,182,280,0.43793743518308625,Beendo Z
+web7,28,mfw,burrows_delta,135,280,-0.17146996765196695,Beendo Z
+web7,28,char,cosine_delta,98,280,-0.48333709603056113,Kerchak
+web7,28,char,burrows_delta,85,280,-0.5512925810724174,Worms-T
+web7,28,w2,cosine_delta,129,280,-0.059367944781877915,Elh Kmer
+web7,28,w2,burrows_delta,80,280,-0.6709396161851777,Nahir
+web7,28,w3,cosine_delta,187,280,0.5594374210333883,Kerchak
+web7,28,w3,burrows_delta,131,280,-0.14301492070747368,SDM
+web7,29,mfw,cosine_delta,202,280,0.6396891542207085,Mister You
+web7,29,mfw,burrows_delta,112,280,-0.38279676383508465,Vald
+web7,29,char,cosine_delta,124,280,-0.23877118573521935,Beendo Z
+web7,29,char,burrows_delta,106,280,-0.43178511404773384,Zkr
+web7,29,w2,cosine_delta,112,280,-0.3075288504125454,Kerchak
+web7,29,w2,burrows_delta,38,280,-0.9996910102810291,ISK
+web7,29,w3,cosine_delta,119,280,-0.15692632275597013,Kerchak
+web7,29,w3,burrows_delta,80,280,-0.646207149537221,Zkr

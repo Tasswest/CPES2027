@@ -1,0 +1,2 @@
+# Génération Word ; le PDF utilise LibreOffice
+python-docx==1.2.0

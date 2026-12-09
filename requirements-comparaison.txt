@@ -1,0 +1,9 @@
+# Environnement séparé : Python 3.11, sans changement à requirements.txt.
+torch==2.11.0
+transformers==5.8.0
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.3
+einops==0.8.2
+huggingface-hub==1.14.0
+safetensors==0.7.0

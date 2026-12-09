@@ -1,0 +1,55 @@
+methode,volume,artist,usage,n_blocs,n_candidats,winner,score_stable,rang_vrai_premier_bloc,rang_vrai_median,top1_premier_bloc,mots_requete_min,mots_requete_max,scenario,p_absence,calibration_n_artistes,accepte,decision_primaire,statut,attribution_correcte
+caracteres_cosine_delta,0,Ateyaba,alias_documente,3,247,,,39.0,3.0,False,207,250,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Ateyaba,alias_documente,3,246,,,,,False,207,250,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Disiz,changement_genre_documente,3,247,,,209.0,155.0,False,207,373,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Disiz,changement_genre_documente,3,246,,,,,False,207,373,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gims,alias_documente,3,247,,,88.0,32.0,False,413,623,present,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,0,Gims,alias_documente,3,246,,,,,False,413,623,absent,1.0,32,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ateyaba,alias_documente,3,324,,,16.0,20.0,False,1610,1776,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Ateyaba,alias_documente,3,323,,,,,False,1610,1776,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Disiz,changement_genre_documente,1,324,Keny Arkana,,82.0,82.0,False,1700,1700,present,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Disiz,changement_genre_documente,1,323,Keny Arkana,,,,False,1700,1700,absent,1.0,39,False,False,moins_de_trois_blocs,False
+caracteres_cosine_delta,1500,Gims,alias_documente,3,324,,,219.0,190.0,False,1566,1862,present,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,1500,Gims,alias_documente,3,323,,,,,False,1566,1862,absent,1.0,39,False,False,candidats_non_concordants,False
+caracteres_cosine_delta,3000,Ateyaba,alias_documente,1,298,Freeze Corleone,,5.0,5.0,False,3092,3092,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Ateyaba,alias_documente,1,297,Freeze Corleone,,,,False,3092,3092,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Disiz,changement_genre_documente,1,298,Soolking,,89.0,89.0,False,3157,3157,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Disiz,changement_genre_documente,1,297,Soolking,,,,False,3157,3157,absent,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Gims,alias_documente,1,298,SCH,,56.0,56.0,False,3182,3182,present,1.0,28,False,True,moins_de_trois_blocs,False
+caracteres_cosine_delta,3000,Gims,alias_documente,1,297,SCH,,,,False,3182,3182,absent,1.0,28,False,True,moins_de_trois_blocs,False
+LUAR,0,Ateyaba,alias_documente,3,247,,,77.0,77.0,False,207,250,present,1.0,32,False,False,candidats_non_concordants,False
+LUAR,0,Ateyaba,alias_documente,3,246,,,,,False,207,250,absent,1.0,32,False,False,candidats_non_concordants,False
+LUAR,0,Disiz,changement_genre_documente,3,247,,,131.0,131.0,False,207,373,present,1.0,32,False,False,candidats_non_concordants,False
+LUAR,0,Disiz,changement_genre_documente,3,246,,,,,False,207,373,absent,1.0,32,False,False,candidats_non_concordants,False
+LUAR,0,Gims,alias_documente,3,247,,,11.0,11.0,False,413,623,present,1.0,32,False,False,candidats_non_concordants,False
+LUAR,0,Gims,alias_documente,3,246,,,,,False,413,623,absent,1.0,32,False,False,candidats_non_concordants,False
+LUAR,1500,Ateyaba,alias_documente,3,324,,,229.0,229.0,False,1610,1776,present,1.0,39,False,False,candidats_non_concordants,False
+LUAR,1500,Ateyaba,alias_documente,3,323,,,,,False,1610,1776,absent,1.0,39,False,False,candidats_non_concordants,False
+LUAR,1500,Disiz,changement_genre_documente,1,324,Eddy de Pretto,,282.0,282.0,False,1700,1700,present,1.0,39,False,False,moins_de_trois_blocs,False
+LUAR,1500,Disiz,changement_genre_documente,1,323,Eddy de Pretto,,,,False,1700,1700,absent,1.0,39,False,False,moins_de_trois_blocs,False
+LUAR,1500,Gims,alias_documente,3,324,,,76.0,57.0,False,1566,1862,present,1.0,39,False,False,candidats_non_concordants,False
+LUAR,1500,Gims,alias_documente,3,323,,,,,False,1566,1862,absent,1.0,39,False,False,candidats_non_concordants,False
+LUAR,3000,Ateyaba,alias_documente,1,298,ASHE 22,,113.0,113.0,False,3092,3092,present,1.0,28,False,False,moins_de_trois_blocs,False
+LUAR,3000,Ateyaba,alias_documente,1,297,ASHE 22,,,,False,3092,3092,absent,1.0,28,False,False,moins_de_trois_blocs,False
+LUAR,3000,Disiz,changement_genre_documente,1,298,KeBlack,,234.0,234.0,False,3157,3157,present,1.0,28,False,False,moins_de_trois_blocs,False
+LUAR,3000,Disiz,changement_genre_documente,1,297,KeBlack,,,,False,3157,3157,absent,1.0,28,False,False,moins_de_trois_blocs,False
+LUAR,3000,Gims,alias_documente,1,298,Lefa,,18.0,18.0,False,3182,3182,present,1.0,28,False,False,moins_de_trois_blocs,False
+LUAR,3000,Gims,alias_documente,1,297,Lefa,,,,False,3182,3182,absent,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,0,Ateyaba,alias_documente,3,247,,,202.0,36.0,False,207,250,present,1.0,32,False,False,candidats_non_concordants,False
+CISR,0,Ateyaba,alias_documente,3,246,,,,,False,207,250,absent,1.0,32,False,False,candidats_non_concordants,False
+CISR,0,Disiz,changement_genre_documente,3,247,,,146.0,138.0,False,207,373,present,1.0,32,False,False,candidats_non_concordants,False
+CISR,0,Disiz,changement_genre_documente,3,246,,,,,False,207,373,absent,1.0,32,False,False,candidats_non_concordants,False
+CISR,0,Gims,alias_documente,3,247,,,81.0,151.0,False,413,623,present,1.0,32,False,False,candidats_non_concordants,False
+CISR,0,Gims,alias_documente,3,246,,,,,False,413,623,absent,1.0,32,False,False,candidats_non_concordants,False
+CISR,1500,Ateyaba,alias_documente,3,324,,,248.0,79.0,False,1610,1776,present,1.0,39,False,False,candidats_non_concordants,False
+CISR,1500,Ateyaba,alias_documente,3,323,,,,,False,1610,1776,absent,1.0,39,False,False,candidats_non_concordants,False
+CISR,1500,Disiz,changement_genre_documente,1,324,Lartiste,,209.0,209.0,False,1700,1700,present,1.0,39,False,False,moins_de_trois_blocs,False
+CISR,1500,Disiz,changement_genre_documente,1,323,Lartiste,,,,False,1700,1700,absent,1.0,39,False,False,moins_de_trois_blocs,False
+CISR,1500,Gims,alias_documente,3,324,,,22.0,133.0,False,1566,1862,present,1.0,39,False,False,candidats_non_concordants,False
+CISR,1500,Gims,alias_documente,3,323,,,,,False,1566,1862,absent,1.0,39,False,False,candidats_non_concordants,False
+CISR,3000,Ateyaba,alias_documente,1,298,Black Kent,,31.0,31.0,False,3092,3092,present,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,3000,Ateyaba,alias_documente,1,297,Black Kent,,,,False,3092,3092,absent,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,3000,Disiz,changement_genre_documente,1,298,Dabs,,114.0,114.0,False,3157,3157,present,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,3000,Disiz,changement_genre_documente,1,297,Dabs,,,,False,3157,3157,absent,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,3000,Gims,alias_documente,1,298,Maes,,182.0,182.0,False,3182,3182,present,1.0,28,False,False,moins_de_trois_blocs,False
+CISR,3000,Gims,alias_documente,1,297,Maes,,,,False,3182,3182,absent,1.0,28,False,False,moins_de_trois_blocs,False

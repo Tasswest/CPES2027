@@ -1,0 +1,5 @@
+poete,recueil_a,recueil_b,n_blocs_a,n_blocs_b,effet_cosine_delta_car3,effet_burrows_delta_mots,effet_burrows_mots_outils,effet_burrows_outils_sans_pronoms
+Augusto dos Anjos,Eu (1912),poèmes posthumes,6,6,0.6183725128800722,0.8058823676902995,0.7960389719094707,1.127213522917871
+Cruz e Sousa,Broquéis,O Livro Derradeiro,6,6,1.1289770450103946,1.8973393469851865,2.173666739556081,2.6300899777596576
+Cruz e Sousa,Broquéis,Últimos Sonetos,6,6,1.2649953514270895,1.32792794864793,0.673558691216882,0.6784451605206336
+Cruz e Sousa,O Livro Derradeiro,Últimos Sonetos,6,6,0.6505754608218579,1.0341346051766764,1.0710015851405459,1.2280898423261029
