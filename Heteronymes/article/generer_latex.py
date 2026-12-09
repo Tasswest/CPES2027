@@ -89,8 +89,10 @@ def document() -> str:
 \usepackage{xurl}
 \urlstyle{same}
 \usepackage{titlesec}
-\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
-\titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.6ex}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{2.4ex plus .6ex}{1ex}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{1.6ex plus .4ex}{0.5ex}
 \pagestyle{fancy}\fancyhf{}
 \fancyfoot[R]{\footnotesize\thepage}
 \renewcommand{\headrulewidth}{0pt}
@@ -121,6 +123,8 @@ def document() -> str:
         precedent = b[0]
         if b[0] == "h":
             L.append("\n\\section{" + tex(b[1]) + "}\n")
+        elif b[0] == "h2":
+            L.append("\n\\subsection{" + tex(b[1]) + "}\n")
         elif b[0] == "p":
             L.append(tex(b[1]) + "\n\n")
         elif b[0] == "table":

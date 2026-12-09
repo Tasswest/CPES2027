@@ -74,10 +74,16 @@ def word():
     para(T.RESUME, 9.5)
     para(T.MOTS_CLES, 9, italique=True)
     para(T.NOTE_IA, 8.5)
+    num = [0, 0]
     for b in T.BLOCS:
         if b[0] == "h":
+            num = [num[0] + 1, 0]
             h = doc.add_paragraph(); h.paragraph_format.space_before = Pt(12)
-            r = h.add_run(b[1]); r.bold = True; r.font.size = Pt(13)
+            r = h.add_run(f"{num[0]} {b[1]}"); r.bold = True; r.font.size = Pt(13)
+        elif b[0] == "h2":
+            num[1] += 1
+            h = doc.add_paragraph(); h.paragraph_format.space_before = Pt(8)
+            r = h.add_run(f"{num[0]}.{num[1]} {b[1]}"); r.bold = True; r.font.size = Pt(11)
         elif b[0] == "p":
             para(b[1])
         elif b[0] == "table":

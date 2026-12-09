@@ -218,7 +218,8 @@ def _nonconf():
     if perdus:
         fin = (" Après le retrait des quasi-doublons, " + _liste(perdus)
                + (" n'est plus un signal." if len(perdus) == 1 else " ne sont plus des signaux."))
-    return ("Une valeur p max-T inférieure à 0,01 sans correction, mais pas après correction de Holm : "
+    n = {1: "Une comparaison a", 2: "Deux comparaisons ont", 3: "Trois comparaisons ont"}.get(len(lignes), f"{len(lignes)} comparaisons ont")
+    return (n + " une valeur p max-T inférieure à 0,01 sans correction, mais pas après correction de Holm : "
             + " ; ".join(lignes) + ". Selon la taille des blocs, ces signaux franchissent ou non le seuil ; nous ne "
             "les tenons pas pour des résultats." + fin)
 
@@ -340,6 +341,7 @@ MOTS_CLES = ("Mots clés : hétéronymie ; pseudonymes ; stylométrie ; rap fran
 #         · ("fig", chemin, légende) · ("encadre", titre, éléments) · ("annexe", titre) · ("refs", liste)
 BLOCS = [
     ("h", "Introduction"),
+    ("h2", "Le cas Ziak"),
     ("p", "En 2020, un rappeur cagoulé apparaît dans la drill française, un sous-genre du rap venu de Chicago et de "
           "Londres, au débit sec et aux thèmes de rue. Il s'appelle Ziak, vient d'Évry, dans l'Essonne, et ne dit rien "
           "de son identité. Son premier album, Akimbo (2021), est certifié disque d'or ; suivent Chrome (2023) et "
@@ -347,6 +349,7 @@ BLOCS = [
           "relaie une théorie d'internautes : web7, rappeur actif depuis le milieu des années 2010 sous le nom de "
           "7 Jaws, écrirait ses textes (Génération, 2023). Interrogé, web7 a refusé d'en parler ; rien, à notre "
           "connaissance, ne l'établit."),
+    ("h2", "Une question ancienne"),
     ("p", "Derrière l'anecdote se trouve une question ancienne : un nom nouveau s'accompagne-t-il d'une écriture "
           "nouvelle ? La littérature en offre deux cas célèbres. Fernando Pessoa a écrit sous les noms de poètes "
           "inventés, ses hétéronymes ; Romain Gary a obtenu un second prix Goncourt sous le nom d'Émile Ajar sans que "
@@ -359,10 +362,11 @@ BLOCS = [
           "que son auteur a changé de nom, de sujet, de narrateur ou simplement d'époque. Le rap offre cette "
           "référence. Les changements de nom et les personas y sont fréquents et datés, et de grands corpus permettent "
           "de comparer chaque cas à des centaines d'artistes qui n'ont pas changé de nom."),
-    ("p", "**Contributions.** Cet article examine dans quelle mesure l'adoption d'un nouveau nom ou d'une persona "
+    ("h2", "Contributions"),
+    ("p", "Cet article examine dans quelle mesure l'adoption d'un nouveau nom ou d'une persona "
           "s'accompagne d'une transformation stylistique mesurable. Son apport tient en trois points. Sur le plan théorique, "
           "nous distinguons le nom, la fiction biographique, la simultanéité et l'identité de l'auteur, et nous "
-          "définissons l'**autonomie stylistique** d'une persona comme un écart à son auteur plus grand que la "
+          "définissons l'autonomie stylistique d'une persona comme un écart à son auteur plus grand que la "
           "variation ordinaire d'un auteur, mesuré sur une échelle où 0 désigne un même auteur et 1 deux auteurs "
           "différents. Sur le plan méthodologique, nous proposons un protocole qui corrige l'évolution d'un style avec le "
           "temps et compare chaque cas à des milliers de découpages placebo de carrières d'artistes témoins. "
@@ -372,19 +376,21 @@ BLOCS = [
           "Gary, puis ses limites dans le cas Ziak, où l'auteur est inconnu. L'objectif n'est pas de tenir toute "
           "différence de style pour la preuve d'une nouvelle identité d'écriture, mais de déterminer quand une "
           "différence excède ce que l'on observe chez un même auteur."),
+    ("h2", "Plan de l'article"),
     ("p", "La section 2 définit les notions et présente les cas littéraires et les travaux antérieurs. Les "
           "sections 3 et 4 décrivent les corpus et la méthode. La section 5 donne les résultats sur le rap, la "
           "section 6 les étend à Pessoa et Gary, la section 7 les applique à Ziak. La section 8 discute ce que ces "
           "mesures permettent, et ne permettent pas, de conclure sur l'hétéronymie."),
 
     ("h", "Cadre théorique et travaux antérieurs"),
-    ("p", "**Pseudonyme, persona, hétéronyme.** Ces mots mêlent plusieurs dimensions que nous séparons (tableau 1). "
-          "Un **pseudonyme** est un autre nom, sans autre changement annoncé : Maître Gims devient Gims. Une "
-          "**persona** ajoute un personnage, une image, parfois un genre musical : Snoop Dogg devient Snoop Lion le "
-          "temps d'un album de reggae. Un **hétéronyme**, au sens de Pessoa, est un auteur fictif doté d'une "
+    ("h2", "Pseudonyme, persona, hétéronyme"),
+    ("p", "Les mots « pseudonyme », « persona » et « hétéronyme » mêlent plusieurs dimensions que nous séparons (tableau 1). "
+          "Un pseudonyme est un autre nom, sans autre changement annoncé : Maître Gims devient Gims. Une "
+          "persona ajoute un personnage, une image, parfois un genre musical : Snoop Dogg devient Snoop Lion le "
+          "temps d'un album de reggae. Un hétéronyme, au sens de Pessoa, est un auteur fictif doté d'une "
           "biographie et d'une poétique propres, qui écrit en parallèle de son créateur : Caeiro, Reis et Campos chez "
           "Pessoa, et dans le rap Deltron 3030, soldat rebelle de l'an 3030 incarné par Del the Funky Homosapien. La "
-          "**plume prêtée**, enfin, est un nom derrière lequel écrirait un autre auteur. La transformation du style "
+          "plume prêtée, enfin, est un nom derrière lequel écrirait un autre auteur. La transformation du style "
           "ne figure pas parmi ces critères : c'est ce que nous mesurons. Snoop Lion et Deltron 3030 ne sont donc pas "
           "équivalents : le premier change d'identité publique et de genre musical, le second construit un "
           "personnage dans un univers de fiction, mené en parallèle du nom habituel."),
@@ -397,12 +403,13 @@ BLOCS = [
      "Tableau 1. Les dimensions de l'hétéronymie. La transformation stylistique n'est pas un critère de "
      "définition : c'est le résultat que l'étude mesure.",
      "@{}>{\\raggedright\\arraybackslash}p{3.2cm}cccc>{\\raggedright\\arraybackslash}X@{}"),
+    ("h2", "Deux hétéronymies littéraires : Pessoa et Ajar"),
     ("p", "Fernando Pessoa (1888-1935), poète de Lisbonne qui publia peu de son vivant, a écrit sous plusieurs noms. "
-          "Il ne s'agit pas de pseudonymes mais d'**hétéronymes** : des poètes inventés, dotés d'une biographie, d'une "
+          "Il ne s'agit pas de pseudonymes mais d'hétéronymes : des poètes inventés, dotés d'une biographie, d'une "
           "pensée et d'une manière propres. Alberto Caeiro, présenté comme le « maître » des autres, écrit en vers "
           "libres simples sur la nature ; Ricardo Reis, médecin nourri de culture latine, compose des odes à la "
           "manière d'Horace ; Álvaro de Campos, ingénieur naval, écrit de longs poèmes exaltés sur la modernité. Ce "
-          "que Pessoa signe de son propre nom forme l'**orthonyme**. En janvier 1935, dans une lettre à Adolfo Casais "
+          "que Pessoa signe de son propre nom forme l'orthonyme. En janvier 1935, dans une lettre à Adolfo Casais "
           "Monteiro, il raconte la naissance de ces poètes comme celle de personnes distinctes de lui."),
     ("p", "Romain Gary (1914-1980), né Roman Kacew à Vilnius, aviateur de la France libre puis diplomate, reçoit le "
           "prix Goncourt en 1956 pour Les Racines du ciel. En 1974 paraît Gros-Câlin, premier roman d'un inconnu, "
@@ -412,7 +419,8 @@ BLOCS = [
           "et L'Angoisse du roi Salomon (1979). La supercherie n'est révélée qu'après la mort de Gary, par un texte "
           "posthume (Gary, 1981). Ajar n'est pas un hétéronyme au sens de Pessoa, puisqu'il est caché ; mais il en a "
           "les traits : une voix propre, menée en parallèle des livres signés Gary."),
-    ("p", "**Ce que la stylométrie a montré.** Comparant les mots les plus fréquents de deux romans de Gary et de "
+    ("h2", "Ce que la stylométrie a montré"),
+    ("p", "Comparant les mots les plus fréquents de deux romans de Gary et de "
           "deux romans d'Ajar, Tirvengadum (1998) conclut que Gary a adopté une autre « empreinte » pour La Vie devant "
           "soi. Skorinkin et Orekhov (2023) montrent que trois hétéronymes de Pessoa, et Ajar, présentent une "
           "« autonomie stylométrique » face au Delta de Burrows, alors que les autres pseudonymes de Gary n'en ont "
@@ -422,22 +430,24 @@ BLOCS = [
           "et al., 2014). La vérification d'auteur se demande si deux ensembles de textes ont le même auteur, sans "
           "liste fermée de candidats (Koppel et Winter, 2014), et la stylométrie adversariale montre qu'un auteur "
           "peut masquer délibérément son style (Brennan et al., 2012)."),
-    ("p", "**Une notion opérationnelle.** Ces travaux mesurent des écarts sans référence : un écart de Delta entre "
-          "Gary et Ajar est-il grand ? Nous appelons **autonomie stylistique** d'une persona le fait que ses textes "
+    ("h2", "Une définition opérationnelle"),
+    ("p", "Ces travaux mesurent des écarts sans référence : un écart de Delta entre "
+          "Gary et Ajar est-il grand ? Nous appelons autonomie stylistique d'une persona le fait que ses textes "
           "s'écartent de ceux de son auteur, à la même époque, plus que ne le font deux ensembles de textes d'un même "
           "auteur découpés de la même façon, c'est-à-dire au-delà de placebos de même structure. Cette définition ne "
           "dit pas pourquoi l'écart existe : un personnage, un thème, un genre musical ou un narrateur peuvent le "
           "produire. La section 8 revient sur cette question, qui est sans doute la plus importante."),
 
     ("h", "Corpus et préparation des données"),
-    ("p", "Le **corpus français** est le corpus strict du projet, issu des archives LRFAF (regicid, s. d.) et "
-          "Genius. Les featurings y sont traités de deux façons : l'**option 1** retire tout titre avec un invité "
-          "identifié ; l'**option 2** garde ces titres mais en retire les couplets des invités. Les deux options "
+    ("h2", "Corpus de rap"),
+    ("p", "Le corpus français est le corpus strict du projet, issu des archives LRFAF (regicid, s. d.) et "
+          "Genius. Les featurings y sont traités de deux façons : l'option 1 retire tout titre avec un invité "
+          "identifié ; l'option 2 garde ces titres mais en retire les couplets des invités. Les deux options "
           "concordent ; sauf mention, les chiffres sont ceux de l'option 1. Les notices éditoriales de Genius sont "
           "retirées, les noms et alias des artistes masqués, les élisions et la négation normalisées. Les refrains "
           "sont gardés tels qu'ils sont transcrits. Quatre artistes y ont changé de nom avec assez de textes de part "
           "et d'autre : Gims, Dinos, Ateyaba (ex-Joke) et Disiz."),
-    ("p", "Le **corpus américain** provient d'un jeu de données publié, dérivé de Genius (theelderemo, 2026). "
+    ("p", "Le corpus américain provient d'un jeu de données publié, dérivé de Genius (theelderemo, 2026). "
           "Nous en gardons le rap et les pages des cas. Cette version a perdu les crédits d'invités : les featurings "
           "n'ont pas pu être exclus. Les balises de section sont retirées, le texte mis en minuscules et la "
           "ponctuation supprimée ; les titres de remix, de versions live, d'interludes et d'interviews sont écartés. "
@@ -463,19 +473,21 @@ BLOCS = [
      "l'autre ; simultanés (Viktor Vaughn, Bobby Digital, Dr. Octagon, Deltron 3030…) : la persona coexiste avec "
      "le nom habituel.",
      "@{}>{\\raggedright\\arraybackslash}p{2.9cm}>{\\raggedright\\arraybackslash}p{5.6cm}>{\\raggedright\\arraybackslash}X@{}"),
-    ("p", "**Doublons.** Les textes identiques d'un même artiste sont dédoublonnés. Un examen du cas Deltron 3030 a "
+    ("h2", "Doublons et rééditions"),
+    ("p", "Les textes identiques d'un même artiste sont dédoublonnés. Un examen du cas Deltron 3030 a "
           "montré que cela ne suffit pas : rééditions, versions « LP » ou « clean » et remasters d'une même chanson "
           "restent, parfois datés de leur réédition (des titres de Del de 1991-1994 réapparaissent en 2015). Nous "
-          "retirons donc les **quasi-doublons** : au sein d'un artiste, deux textes dont les suites de cinq mots se "
+          "retirons donc les quasi-doublons : au sein d'un artiste, deux textes dont les suites de cinq mots se "
           "recouvrent à 50 % ou plus (indice de Jaccard) sont une même chanson, dont on garde la version la plus "
           f"ancienne. Le filtre retire {QD['en']} chansons sur {QD['en_total']} du corpus américain et {QD['fr']} sur "
           f"{QD['fr_total']} du corpus français. Les résultats avant ce filtre sont donnés en section 5 pour "
           "comparaison."),
-    ("p", "Les textes de **Ziak** (2020-2025) et de **web7** sont nettoyés par la même chaîne que le corpus "
+    ("p", "Les textes de Ziak (2020-2025) et de web7 sont nettoyés par la même chaîne que le corpus "
           "français, titres avec invités exclus. La référence principale de web7 réunit ses textes antérieurs à "
           "l'apparition de Ziak (2016-2019). Les titres de web7 rangés dans un album de Ziak devaient être retirés ; "
           "aucun ne restait après le filtre des invités."),
-    ("p", "Deux **corpus littéraires** servent de comparaison. Pour Pessoa, les poèmes de Wikisource en portugais : "
+    ("h2", "Corpus littéraires"),
+    ("p", "Deux corpus littéraires servent de comparaison. Pour Pessoa, les poèmes de Wikisource en portugais : "
           "l'orthonyme (37 000 mots), Campos (38 000), Caeiro (15 000) et Reis (5 000), face à "
           f"{PES_N_TEMOINS} poètes témoins portugais et brésiliens, en orthographe normalisée (prose, traductions et "
           "poèmes en anglais exclus). Pour Gary et Ajar, deux romans de chaque nom (Clair de femme, 1977, et Les "
@@ -492,23 +504,25 @@ BLOCS = [
       ["web7 : blocs 2016-2019 / 2020-2023", "10 / 8", "–"],
       ["Featurings", "titres exclus (option 1) ou couplets d'invités retirés (option 2)", "non exclus"]],
      "Tableau 3. Les corpus de rap."),
-    ("p", "**Limites des sources.** Genius est une transcription collaborative : l'orthographe, la notation des "
+    ("h2", "Limites des sources"),
+    ("p", "Genius est une transcription collaborative : l'orthographe, la notation des "
           "refrains et des répétitions varient d'une page à l'autre. Les dates sont celles des pages, parfois celles "
           "d'une réédition. Les crédits d'écriture ne sont pas complets ; nous les avons relevés sur Wikipédia pour "
           "les personas (tableau A2)."),
 
     ("h", "Méthodologie"),
+    ("h2", "Blocs et distances"),
     ("fig", "figure_1_protocole.png",
      "Figure 1. Le protocole. Chaque cas est comparé, près de la transition, à des fenêtres de même structure "
      "prises chez des artistes qui n'ont pas changé de nom."),
-    ("p", "**Blocs et distances.** Chaque carrière est découpée en blocs chronologiques de chansons entières, "
+    ("p", "Chaque carrière est découpée en blocs chronologiques de chansons entières, "
           "d'au moins 1 500 mots (médiane 1 770, trois chansons) ; les dernières chansons qui ne remplissent pas un "
           "bloc sont écartées, et un bloc ne traverse jamais un changement de nom. La distance entre deux blocs est "
           "mesurée de quatre façons : le Cosine Delta sur 2 000 suites de trois caractères (Smith et Aldridge, 2011 ; "
           "Evert et al., 2017), le Delta de Burrows sur les 300 mots les plus fréquents (Burrows, 2002), le même "
           "Delta restreint à une liste fermée de mots outils (articles, prépositions, auxiliaires, négation…), et ce "
-          "Delta sans pronoms personnels ni possessifs, qui est la **mesure principale**."),
-    ("p", "**Pourquoi retirer les pronoms ?** Les pronoms suivent la situation d'énonciation : à qui la chanson "
+          "Delta sans pronoms personnels ni possessifs, qui est la mesure principale."),
+    ("p", "Les pronoms suivent la situation d'énonciation : à qui la chanson "
           "s'adresse (« you » d'une chanson d'amour), qui raconte (« I » d'un récit, « we » d'un hymne). Ils peuvent "
           "donc changer avec un personnage, et c'est précisément le risque : un écart porté par les pronoms dirait "
           "qu'une persona parle autrement, pas qu'elle écrit autrement. Les mots outils restants (prépositions, "
@@ -526,7 +540,8 @@ BLOCS = [
      "Tableau 4. Les réglages de la méthode, leur raison et leur origine. « Exploration » : choisi après un premier "
      "examen des données, donc non préenregistré.",
      "@{}>{\\raggedright\\arraybackslash}p{2.4cm}>{\\raggedright\\arraybackslash}p{2.4cm}>{\\raggedright\\arraybackslash}X>{\\raggedright\\arraybackslash}p{2.0cm}>{\\raggedright\\arraybackslash}p{2.8cm}@{}"),
-    ("p", "**Statistique.** Soit A (avant, ou nom habituel) et B (après, ou persona) deux ensembles de blocs, §d_{ij}§ la "
+    ("h2", "Mesurer un écart"),
+    ("p", "Soit A (avant, ou nom habituel) et B (après, ou persona) deux ensembles de blocs, §d_{ij}§ la "
           "distance entre les blocs §i§ et §j§, §y_i§ l'année d'un bloc et §g_{ij} = |y_i - y_j|§. La distance corrigée de la "
           "dérive et la distance de référence au sein d'une phase sont"),
     ("eq", r"\tilde d_{ij} = d_{ij} - b\,g_{ij}, \qquad "
@@ -554,20 +569,21 @@ BLOCS = [
           "la transition pour un changement successif ; pour un hétéronyme simultané, six blocs de la persona "
           "régulièrement espacés dans le temps et les six blocs du nom habituel les plus proches de leur année "
           "moyenne."),
-    ("p", "**Placebos appariés.** L'unité d'inférence est la comparaison entière ; les paires de blocs ne sont "
+    ("h2", "Placebos et inférence"),
+    ("p", "L'unité d'inférence est la comparaison entière ; les paires de blocs ne sont "
           "jamais traitées comme indépendantes. Pour chaque cas, on prélève chez les témoins jusqu'à 4 000 fenêtres "
           "de même structure : même nombre de blocs de part et d'autre et écart temporel voisin (à 1,5 an ou 50 % "
           "près) pour un changement successif ; répartition aléatoire des blocs d'une fenêtre de carrière entre deux "
           "groupes de mêmes tailles pour un hétéronyme simultané. Tous les témoins ayant assez de blocs sont "
-          "utilisés. Ces placebos forment la distribution de l'effet **quand rien ne change de nom**. Les comparer "
-          "au cas suppose l'**échangeabilité** : hors changement de nom, le cas se comporte comme un témoin de même "
+          "utilisés. Ces placebos forment la distribution de l'effet quand rien ne change de nom. Les comparer "
+          "au cas suppose l'échangeabilité : hors changement de nom, le cas se comporte comme un témoin de même "
           "structure. Deux faiblesses en découlent. Les fenêtres d'un même témoin se recouvrent, et un témoin à "
           "longue carrière en fournit davantage : nous refaisons donc le test en donnant le même poids à chaque "
           "témoin. Et un cas peut différer des témoins autrement que par le nom (registre, sous-genre) : nous refaisons "
           "le test avec des placebos appariés aussi sur l'écart de registre (part de lignes répétées, mots par "
           "ligne) entre les deux côtés. La valeur p situe donc l'écart observé parmi des comparaisons artificielles ; "
           "elle n'est pas la probabilité que la persona ait un autre style."),
-    ("p", "**Quatre mesures, un test.** Pour chaque mesure §m§, l'effet est centré et réduit par la moyenne "
+    ("p", "Pour chaque mesure §m§, l'effet est centré et réduit par la moyenne "
           "§\\mu_m§ et l'écart-type §\\sigma_m§ de ses placebos ; la statistique max-T (Westfall et Young, 1993) et "
           "sa valeur p unilatérale sont"),
     ("eq", r"T = \max_{m} \frac{E_m - \mu_m}{\sigma_m}, \qquad "
@@ -577,7 +593,8 @@ BLOCS = [
           "même placebo. Comme chaque placebo fournit ses quatre effets ensemble, la corrélation entre mesures est "
           "conservée, sans hypothèse sur sa forme. Cette valeur p teste « au moins une des quatre mesures "
           "s'écarte » ; la correction de Holm (1979) est ensuite appliquée aux comparaisons de chaque corpus."),
-    ("p", "**Incertitude et équivalence.** Un intervalle de confiance est obtenu par bootstrap des blocs dans chaque "
+    ("h2", "Incertitude et équivalence"),
+    ("p", "Un intervalle de confiance est obtenu par bootstrap des blocs dans chaque "
           "phase (au moins trois blocs). Les blocs d'une même phase ne sont pas indépendants : ils viennent souvent du "
           "même album ou de la même période, et le bootstrap par blocs sous-estime alors l'incertitude ; un bootstrap "
           "par album n'est pas possible avec six blocs. Les intervalles sont donc à lire comme des bornes basses de "
@@ -598,10 +615,11 @@ BLOCS = [
     ]),
 
     ("h", "Résultats : l'autonomie stylistique dans le rap"),
-    ("p", "**Préalable : peut-on reconnaître une plume ?** Avant de mesurer si un nom déplace l'écriture, il faut "
+    ("h2", "Peut-on reconnaître une plume ?"),
+    ("p", "Avant de mesurer si un nom déplace l'écriture, il faut "
           "savoir si l'écriture d'un rappeur se reconnaît. Pour chaque artiste témoin, une moitié de ses chansons sert "
           "de référence et l'autre de réserve de tests, sans aucune chanson commune. Deux protocoles sont comparés : "
-          "**diachronique** (référence = première moitié de carrière, tests = seconde moitié) et **contemporain** "
+          "diachronique (référence = première moitié de carrière, tests = seconde moitié) et contemporain "
           "(carrière mélangée au hasard puis coupée en deux). On tire 1, 2, 4 ou 8 chansons de la réserve, réunies en "
           "un seul texte, et on classe tous les artistes par Cosine Delta ; le vocabulaire et la standardisation sont "
           "appris sur les seules références. L'expérience est répétée 100 fois ; les intervalles sont obtenus par "
@@ -610,7 +628,7 @@ BLOCS = [
      "Figure 2. Part des requêtes où le bon artiste est classé premier, selon le nombre de chansons (100 tirages ; "
      "bandes : intervalles de confiance à 95 % par bootstrap des artistes). Les deux corpus n'ont pas le même nombre "
      "de candidats : les taux ne sont pas directement comparables entre langues."),
-    ("p", f"**Une chanson ne suffit pas.** Avec une seule chanson (environ 500 mots), le bon artiste est premier dans "
+    ("p", f"Avec une seule chanson (environ 500 mots), le bon artiste est premier dans "
           f"{_pct(att('fr', 'chronologique', 1))} des cas en français en diachronique, "
           f"{_pct(att('fr', 'meme_periode', 1))} en contemporain ; {_pct(att('en', 'chronologique', 1))} et "
           f"{_pct(att('en', 'meme_periode', 1))} en anglais. Le hasard donnerait {_pct1(1 / att('fr', 'chronologique', 1, 'n_candidats'))} "
@@ -624,6 +642,7 @@ BLOCS = [
           f"{_pct(att('fr2', 'chronologique', 8))} pour huit). Ces chiffres sont optimistes : l'artiste cherché est "
           "toujours dans la liste. Une plume se reconnaît donc, mais sur plusieurs milliers de mots : c'est pourquoi "
           "la suite compare des blocs, et non des chansons."),
+    ("h2", "Dix-huit changements de nom ou de persona"),
     ("table", ["Écart détecté", "Équivalent à 0", "Données", "N", "Comparaisons"], SYNTHESE,
      "Tableau 5. Synthèse des dix-huit comparaisons (mesure principale, blocs de 1 500 mots, option 1), selon trois "
      "décisions distinctes. Écart détecté : max-T puis Holm < 0,05 (« non confirmé » : p max-T < 0,01 sans "
@@ -635,7 +654,8 @@ BLOCS = [
      "intervalle de confiance à 95 % (au moins trois blocs par phase) ; bande grise : 90 % des placebos appariés "
      "(5e au 95e centile) ; tiret noir vertical : seuil de décision (95e centile des placebos). Symbole plein : écart "
      "significatif après correction."),
-    ("p", f"**Deltron 3030 : le seul écart net et robuste.** Deltron 3030 constitue le seul cas dont la mesure "
+    ("h2", "Deltron 3030"),
+    ("p", f"Deltron 3030 constitue le seul cas dont la mesure "
           f"principale dépasse nettement ses placebos après correction pour comparaisons multiples. Face aux blocs "
           f"contemporains de Del the Funky Homosapien, son écriture s'écarte de {_num(DEL.effet)} (IC 95 % "
           f"[{_num(DEL.ic95_bas)} ; {_num(DEL.ic95_haut)}]), au-delà de la distance entre deux artistes, avec une "
@@ -651,7 +671,7 @@ BLOCS = [
           "ne sont pas quatre preuves indépendantes : sur les placebos, leurs corrélations de rang vont de "
           f"{_num(min(COR_CAR_PRIN))} (caractères et mesure principale) à {_num(max(COR_OUTILS))} (mots outils avec et "
           "sans pronoms)."),
-    ("p", "**Un profil stable d'un album à l'autre.** Deltron 3030 compte deux albums, en 2000 et en 2013. Leurs "
+    ("p", "Deltron 3030 compte deux albums, en 2000 et en 2013. Leurs "
           f"écritures sont proches l'une de l'autre (écart {_num(DTR.filter(like='Deltron 2000 → Deltron 2013').iloc[0])}, "
           f"malgré treize ans), et chacune s'écarte de Del à la même époque "
           f"({_num(DTR.filter(like='autour de 2000').iloc[0])} en 2000, {_num(DTR.filter(like='autour de 2013').iloc[0])} "
@@ -661,7 +681,7 @@ BLOCS = [
           "suggèrent un profil stylistique propre et relativement stable. Elles ne permettent pas d'attribuer cette "
           "différence à la seule construction du personnage : les contraintes narratives, thématiques et artistiques "
           "du projet peuvent aussi y contribuer."),
-    ("p", "**Quels mots font l'écart ?** Le Delta de Burrows est une somme sur les mots : on peut donc décomposer "
+    ("p", "Le Delta de Burrows est une somme sur les mots : on peut donc décomposer "
           "l'effet de Deltron mot par mot (tableau A3). Les dix premiers mots en portent "
           f"{_pct(DTR_MOTS.part_effet.head(10).sum())}. Ce sont surtout des auxiliaires et des prépositions "
           f"({_pct(DTR_CAT.get('auxiliaires et modaux', 0))} et {_pct(DTR_CAT.get('prépositions', 0))} de l'effet). "
@@ -675,7 +695,8 @@ BLOCS = [
           f"« {DTR_MF[~DTR_MF.mot_outil].mot.iloc[1]} », « {DTR_MF[~DTR_MF.mot_outil].mot.iloc[2]} ») restent "
           "génériques. L'écart n'est donc pas seulement lexical ou thématique ; il est grammatical, ce qui est "
           "compatible avec un personnage, mais aussi avec la forme du récit."),
-    ("p", "**Pseudo-hétéronymie : un projet très différent ne suffit presque jamais.** Pour savoir si un écart de "
+    ("h2", "Pseudo-hétéronymie"),
+    ("p", "Pour savoir si un écart de "
           "cette taille apparaît dès qu'un auteur sépare des projets différents, nous coupons artificiellement la "
           "carrière de chaque témoin américain en deux « personas » qui n'existent pas : selon le thème (deux "
           "groupes de chansons formés par k-moyennes sur les mots pleins) ou selon le registre (moitié la plus "
@@ -687,7 +708,8 @@ BLOCS = [
           f"{_num(PSEUDO[PSEUDO.decoupage == 'registre'].effet.median())} en médiane et au plus "
           f"{_num(PSEUDO[PSEUDO.decoupage == 'registre'].effet.max())}. Un écart de cette taille est donc rare, mais "
           "pas impossible sans persona, quand les thèmes d'un même auteur divergent fortement."),
-    ("p", f"**Les changements de nom ne présentent aucun écart détectable.** Aucun des cinq changements de nom seul, "
+    ("h2", "Changements de nom et autres personas"),
+    ("p", f"Les changements de nom ne présentent aucun écart détectable. Aucun des cinq changements de nom seul, "
           f"ni le passage de Joke à Ateyaba (classé comme persona successive), ne dépasse ses placebos. Ce n'est pas "
           f"la preuve que l'écriture ne bouge pas : avec une marge de 0,5, seul Snoop Doggy Dogg devenu Snoop Dogg est "
           f"équivalent à une absence d'effet (IC 90 % [{_num(SNOOP.ic90_bas)} ; {_num(SNOOP.ic90_haut)}]) ; aucun cas ne "
@@ -697,7 +719,7 @@ BLOCS = [
           f"mesure principale ne bouge pas ({_num(SNOOP.effet)}). Elle est portée par les suites de caractères "
           f"({_num(SNOOP.effet_cosine_delta_car3)}), qui suivent aussi l'orthographe des transcriptions ; après "
           f"correction de Holm, elle n'est plus significative ({_num(SNOOP.p_holm_maxT, 3)})."),
-    ("p", f"**Snoop Lion : un écart porté par le vocabulaire.** Le retour de Snoop Dogg après Snoop Lion dépasse ses "
+    ("p", f"Le retour de Snoop Dogg après Snoop Lion dépasse ses "
           f"placebos après correction (p de Holm {_num(RET.p_holm_maxT, 3)}), mais de justesse : avec des placebos "
           f"appariés en variabilité, la valeur passe à {_num(RET.p_holm_maxT_variabilite, 3)}. Surtout, la mesure "
           f"principale ne s'écarte que de {_num(RET.effet)} ; le test est porté par les 300 mots les plus fréquents "
@@ -707,12 +729,13 @@ BLOCS = [
           f"(p de Holm {_num(SL.p_holm_maxT, 3)}). L'album reggae de Snoop Lion change de thème, de genre et d'équipe "
           "d'écriture (cinq à quatorze auteurs par titre, tableau A2) : c'est un écart de projet et de plumes, pas un "
           "hétéronyme. Avant le retrait des quasi-doublons, ces deux comparaisons ne dépassaient pas le seuil."),
-    ("p", f"**Signaux non confirmés.** {_nonconf()} Les phases d'un ou deux blocs (WZRD, Peter Punk, Delusional "
+    ("p", f"{_nonconf()} Les phases d'un ou deux blocs (WZRD, Peter Punk, Delusional "
           "Thomas) ne sont pas informatives : leurs placebos dépassent 1,6 au 95e centile. La pondération par artiste "
           "et l'appariement en registre ne changent pas ces conclusions."),
 
     ("h", "Extension aux hétéronymes littéraires : Pessoa et Gary / Ajar"),
-    ("p", "Nous appliquons ici une **adaptation descriptive** du protocole aux deux cas qui ont posé la question. Elle "
+    ("h2", "Une adaptation descriptive"),
+    ("p", "Nous appliquons ici une adaptation descriptive du protocole aux deux cas qui ont posé la question. Elle "
           "diffère de l'analyse du rap sur trois points. Les poèmes ne sont pas datés dans la source et les romans de "
           "Gary et d'Ajar couvrent les mêmes années (1975-1980) : la dérive n'est pas corrigée (§b = 0§). Les blocs "
           "ont une autre taille : au plus six blocs de 1 000 mots par voix pour Pessoa, dix blocs de 2 000 mots par "
@@ -726,7 +749,8 @@ BLOCS = [
      "de 2 000 mots (romans). Autres réglages : blocs de 750 mots (Pessoa) ; fourchette sur quatre réglages de "
      "1 000 à 4 000 mots (romans). 0 : même auteur ; 1 : deux auteurs différents.",
      "@{}>{\\raggedright\\arraybackslash}Xcc@{}"),
-    ("p", "**Les hétéronymes de Pessoa s'écartent, mais pas plus qu'un poète d'un recueil à l'autre.** Caeiro, Reis "
+    ("h2", "Pessoa et ses hétéronymes"),
+    ("p", "Les hétéronymes de Pessoa s'écartent, mais pas plus qu'un poète d'un recueil à l'autre. Caeiro, Reis "
           f"et Campos s'éloignent tous de l'orthonyme ({_num(PES[PE].loc['Pessoa / Campos', 'effet'])} à "
           f"{_num(PES[PE].loc['Pessoa / Reis', 'effet'])}), bien au-delà de deux moitiés d'un même poète tirées au hasard "
           "(centiles 99 à 100), et deux hétéronymes s'écartent parfois davantage l'un de l'autre que deux poètes "
@@ -734,7 +758,8 @@ BLOCS = [
           f"témoin, Cruz e Sousa ou Augusto dos Anjos, s'écartent de {_num(PES_REC[PE].min())} à "
           f"{_num(PES_REC[PE].max())} : Pessoa ne s'éloigne pas plus de lui-même sous un autre nom qu'un poète qui "
           "change de recueil. Avec des blocs de 750 mots, les écarts grandissent tous, mais l'ordre reste le même."),
-    ("p", "**Ajar est une autre voix, mais Gary y reste repérable.** Les deux romans d'Ajar sont très proches "
+    ("h2", "Gary et Ajar"),
+    ("p", "Ajar est une autre voix, mais Gary y reste repérable. Les deux romans d'Ajar sont très proches "
           f"l'un de l'autre ({_num(aj('Vie/Salomon'))}), plus que les deux romans de Gary entre eux "
           f"({_num(aj('Clair/Cerfs'))}) : Ajar a une écriture cohérente. Gary et Ajar s'écartent de "
           f"{_num(aj('Clair/Salomon'))} à {_num(aj('Cerfs/Vie'))}, comme deux auteurs différents. Pourtant, chaque roman "
@@ -745,7 +770,7 @@ BLOCS = [
           f"attribués à Ajar ({_pct(aj_part('Gary', 'Ajar', 'voix écartée', 'voix')[0])} à "
           f"{_pct(aj_part('Gary', 'Ajar', 'voix écartée', 'voix')[1])}). La Vie devant soi, le plus éloigné de tout, est "
           "racontée par un enfant à la langue cassée : la voix du narrateur pèse sans doute autant que le nom."),
-    ("p", "**Un faux positif qui tempère l'attribution.** Gary attire aussi des livres qui n'ont rien à voir avec "
+    ("p", "Gary attire aussi des livres qui n'ont rien à voir avec "
           "lui : Des bleus à l'âme, de Sagan, lui est attribué dans "
           f"{_pct(aj_part('Bleus', 'Gary', 'livre écarté')[0])} à {_pct(aj_part('Bleus', 'Gary', 'livre écarté')[1])} "
           "des cas, et Rue des Boutiques Obscures, de Modiano, dans "
@@ -757,6 +782,7 @@ BLOCS = [
           f"contre {_pct(min(aj_part('Bleus', 'Gary', 'livre écarté')[0], aj_part('Boutiques', 'Gary', 'livre écarté')[0]))} à "
           f"{_pct(max(aj_part('Bleus', 'Gary', 'livre écarté')[1], aj_part('Boutiques', 'Gary', 'livre écarté')[1]))}. "
           "Avec trois témoins seulement, ce niveau de base est lui-même mal connu."),
+    ("h2", "Bilan"),
     ("p", "Ces deux cas confirment l'autonomie relevée par Skorinkin et Orekhov (2023) et l'« empreinte » distincte "
           "d'Ajar (Tirvengadum, 1998), mais la relativisent : un auteur varie beaucoup d'un livre à l'autre "
           "(Gary / Gary, recueils de Cruz e Sousa), et l'hétéronyme laisse son auteur repérable, comme Del derrière "
@@ -765,22 +791,24 @@ BLOCS = [
           "(domaine public) ; les romans, protégés, ne sont pas redistribués."),
 
     ("h", "Application exploratoire : Ziak et web7"),
+    ("h2", "Trois hypothèses"),
     ("p", "La stylométrie ne peut pas dire qui porte le masque ; elle peut au mieux dire si deux ensembles de textes "
-          "sont **compatibles** avec une même plume. Nous comparons trois hypothèses : **H1**, une plume commune et "
-          "peu transformée ; **H2**, des auteurs différents ; **H3**, une écriture collective, ou une plume commune "
+          "sont compatibles avec une même plume. Nous comparons trois hypothèses : H1, une plume commune et "
+          "peu transformée ; H2, des auteurs différents ; H3, une écriture collective, ou une plume commune "
           "transformée volontairement par le personnage. Seules H1 et H2 ont une population de référence chez les "
           "témoins : H1 ressemble à deux périodes d'un même artiste, H2 à deux artistes différents. Le rapport de "
-          "vraisemblance qui suit compare donc **deux modèles simplifiés** ; il ne dit rien de H3, qui n'est éclairée "
+          "vraisemblance qui suit compare donc deux modèles simplifiés ; il ne dit rien de H3, qui n'est éclairée "
           "que par des repères. La statistique est celle de l'équation (2), entre les six blocs de web7 antérieurs à "
           "2020 les plus proches de 2020 et six des dix-huit blocs de Ziak, choisis régulièrement espacés dans le "
           f"temps (années {', '.join(str(int(float(v))) for v in Z_SOUS.iloc[0].blocs.split())}), selon la règle des "
-          "hétéronymes simultanés ; cette règle n'a pas été préenregistrée, et le test 4 en mesure l'influence."),
-    ("p", f"**Test 1 : web7 n'est pas le candidat le plus proche.** Parmi {int(Z_RANG.loc[M, 'n_candidats'])} artistes "
+          "hétéronymes simultanés ; cette règle n'a pas été préenregistrée, et le quatrième test en mesure l'influence."),
+    ("h2", "Cinq tests"),
+    ("p", f"Le premier test montre que web7 n'est pas le candidat le plus proche. Parmi {int(Z_RANG.loc[M, 'n_candidats'])} artistes "
           f"contemporains (au moins trois blocs depuis 2015), web7 se classe {int(Z_RANG.loc[M, 'rang_web7'])}e avec la "
           f"mesure principale, et entre {int(Z_RANG.rang_web7.min())}e et {int(Z_RANG.rang_web7.max())}e avec les quatre "
           "mesures. Ce rang dépend de la liste de candidats : c'est un indice, pas une preuve, et les premiers rangs "
           "ne désignent pas des auteurs possibles."),
-    ("p", f"**Test 2 : l'écart est un peu plus typique de deux auteurs différents.** Nous comparons l'écart web7–Ziak "
+    ("p", f"Le deuxième test montre que l'écart est un peu plus typique de deux auteurs différents. Nous comparons l'écart web7–Ziak "
           f"({_num(Z_CAL.loc[M, 'effet_observe'])}) à deux distributions de même structure prises chez les témoins "
           f"français : {int(Z_INC['n_paires_meme_auteur'])} paires « même auteur » (deux périodes d'un des "
           f"{int(Z_INC['n_artistes_meme_auteur'])} témoins assez fournis) et 4 000 paires « auteurs différents » (la "
@@ -800,7 +828,7 @@ BLOCS = [
      "Figure 4. Écart entre web7 (2016-2019) et Ziak (2020-2025), face aux paires « même auteur » et « auteurs "
      "différents » de même structure prises chez les témoins français. Triangles : changements de nom français "
      "connus, calculés dans le même espace et avec la même structure (repères pour H3)."),
-    ("p", f"**Test 3 : la méthode est validée sur des artistes qu'elle n'a pas vus.** Nous coupons {len(Z_VAL)} fois "
+    ("p", f"Le troisième test valide la méthode sur des artistes qu'elle n'a pas vus. Nous coupons {len(Z_VAL)} fois "
           "les témoins en deux moitiés d'artistes disjointes ; la dérive, l'échelle et les densités sont estimées sur la "
           "première, et les paires évaluées ne contiennent que des artistes de la seconde. L'AUC moyenne est de "
           f"{_num(Z_VAL.auc_test.mean())} (de {_num(Z_VAL.auc_test.min())} à {_num(Z_VAL.auc_test.max())}) ; le rapport "
@@ -809,7 +837,7 @@ BLOCS = [
           f"{_num(Z_VAL.LR_web7.min())} à {_num(Z_VAL.LR_web7.max())} (médiane {_num(Z_VAL.LR_web7.median())}). Ces témoins "
           "ont toutefois servi à mettre au point le protocole : la validation est séparée par artiste, mais pas "
           "indépendante des choix de méthode."),
-    ("p", f"**Test 4 : le choix des blocs de Ziak peut inverser l'indice.** C'est la limite principale du cas. Sur "
+    ("p", f"Le quatrième test montre que le choix des blocs de Ziak peut inverser l'indice. C'est la limite principale du cas. Sur "
           f"{len(Z_SOUS_TIR)} sous-ensembles de six blocs tirés au hasard parmi les dix-huit, l'écart varie de "
           f"{_num(Z_SOUS_TIR.effet_web7.quantile(.05))} à {_num(Z_SOUS_TIR.effet_web7.quantile(.95))} (90 % des "
           f"tirages), le rang de web7 de {int(Z_SOUS_TIR.rang_web7.quantile(.05))} à "
@@ -822,21 +850,23 @@ BLOCS = [
           f"suites de caractères, la dernière période (Essonne History X) est plus proche ({_num(EHX_CAR.effet)}, "
           f"{EHX_CAR.percentile_meme_auteur * 100:.0f}e centile), période où Genius annote web7 parmi les auteurs de "
           "plusieurs titres ; la coïncidence ne repose que sur une mesure."),
-    ("p", f"**Test 5 : repères pour H3.** Les changements de nom français connus, calculés dans le même espace, donnent "
+    ("p", f"Le cinquième test donne des repères pour H3. Les changements de nom français connus, calculés dans le même espace, donnent "
           + " ; ".join(f"{x.changement} {_num(x.effet)} (rapport {_num(x.LR)})" for x in Z_H3.itertuples()
                       if not x.changement.startswith("web7")) +
           f". Celui de Dinos, d'un même auteur par définition, donne un écart de {_num(DINOS.effet)}, proche de "
           "celui de web7 et Ziak, et un rapport inférieur à 1 : il serait classé du mauvais côté. Ce ne sont pas des "
           "validations indépendantes (quatre cas, examinés pendant la mise au point), mais ils montrent qu'un auteur "
           "connu peut produire l'écart observé."),
-    ("p", "**Que peut-on conclure ?** Les textes de Ziak ne présentent pas la proximité attendue d'une plume commune "
+    ("h2", "Ce que l'on peut conclure"),
+    ("p", "En somme, les textes de Ziak ne présentent pas la proximité attendue d'une plume commune "
           "peu transformée avec web7 : H1 est faiblement défavorisée, sans être exclue, et cette conclusion dépend "
           "des blocs retenus. H3 reste ouverte : un auteur qui change de nom, comme Dinos, peut s'éloigner autant de "
           "son écriture antérieure, et une écriture collective n'a pas de référence. La stylométrie évalue la "
           "compatibilité d'une hypothèse d'écriture ; elle n'établit l'identité de personne."),
 
     ("h", "Discussion générale"),
-    ("p", "**Persona ou projet ?** La question la plus importante que laissent ces résultats est celle de la cause. "
+    ("h2", "Persona ou projet ?"),
+    ("p", "La question la plus importante que laissent ces résultats est celle de la cause. "
           "Quand Deltron 3030 s'écarte de Del, est-ce parce que Del se fait un autre auteur, ou parce que l'album "
           "concept impose ses contraintes : un récit suivi, un monde de science-fiction, un registre ? Notre protocole "
           "ne peut pas séparer complètement ces deux explications, mais quatre indices vont dans le même sens. "
@@ -848,7 +878,7 @@ BLOCS = [
           "écrite, celle d'un récit. Chez Pessoa, deux recueils d'un même poète s'écartent autant que l'orthonyme de "
           "ses hétéronymes. Et chez Ajar, le roman le plus éloigné de Gary est celui dont le narrateur est un enfant. "
           "Ces indices suggèrent que ce que la stylométrie mesure n'est pas un nom ni même un personnage, mais un "
-          "**régime d'écriture** : une manière de raconter, un registre, une forme, que le personnage peut imposer "
+          "régime d'écriture : une manière de raconter, un registre, une forme, que le personnage peut imposer "
           "mais qu'un projet, un genre ou un narrateur imposent aussi. L'hétéronymie, vue par les mots outils, serait "
           "l'autonomie durable d'un régime d'écriture attaché à un nom."),
     ("p", "Cette lecture a une conséquence. Un nom nouveau n'a d'effet mesurable que s'il s'accompagne d'un projet "
@@ -858,18 +888,20 @@ BLOCS = [
           "s'écarter sans être des hétéronymes ; et un hétéronyme comme Deltron, qui combine un personnage, un monde "
           "et une forme, s'écarte le plus. Pour séparer le personnage du projet, il faudrait comparer des albums "
           "concepts sans changement de nom à des personas sans album concept : c'est la principale piste ouverte."),
-    ("p", "**Un continuum, mesuré.** Nos résultats donnent une échelle au continuum proposé par Skorinkin et Orekhov "
-          "(2023). À une extrémité, le **nom-étiquette** : Maître Gims devenu Gims, Snoop Doggy Dogg devenu Snoop Dogg, "
+    ("h2", "Un continuum de l'hétéronymie"),
+    ("p", "Nos résultats donnent une échelle au continuum proposé par Skorinkin et Orekhov "
+          "(2023). À une extrémité, le nom-étiquette : Maître Gims devenu Gims, Snoop Doggy Dogg devenu Snoop Dogg, "
           "K.Dot devenu Kendrick Lamar ; aucun écart n'est détecté, comme pour les pseudonymes ordinaires de Gary. Au "
-          "milieu, la **persona jouée dans l'univers habituel** de l'artiste : Viktor Vaughn, Bobby Digital, Dr. Dooom "
+          "milieu, la persona jouée dans l'univers habituel de l'artiste : Viktor Vaughn, Bobby Digital, Dr. Dooom "
           "ou Dr. Octagon s'écartent peu de leur auteur, sans que l'écart soit établi. À l'autre extrémité, "
-          "l'**hétéronyme autonome** : Deltron 3030 écrit aussi loin de Del qu'un autre artiste, de façon stable d'un "
+          "l'hétéronyme autonome : Deltron 3030 écrit aussi loin de Del qu'un autre artiste, de façon stable d'un "
           "album à l'autre, comme Ajar se détache de Gary et Caeiro ou Reis de Pessoa. Même là, l'auteur reste "
           "repérable : Del derrière Deltron, Gary derrière Ajar. La plume prêtée échappe à ce continuum, puisque le "
           "masque peut cacher un autre auteur ; le cas de Dinos montre qu'un même auteur peut produire l'écart observé "
           "entre web7 et Ziak, si bien que les deux lectures restent ouvertes."),
-    ("p", "**Établi, hypothétique, extrapolé.** Sont établis, dans ces corpus et avec ce protocole : la faible "
-          "reconnaissance d'une chanson seule ; l'absence d'écart **détectable** pour les changements de nom, ce qui "
+    ("h2", "Établi, hypothétique, extrapolé"),
+    ("p", "Il faut séparer ce qui est établi de ce qui ne l'est pas. Sont établis, dans ces corpus et avec ce protocole : la faible "
+          "reconnaissance d'une chanson seule ; l'absence d'écart détectable pour les changements de nom, ce qui "
           "n'équivaut à une absence d'écart que pour Snoop Doggy Dogg devenu Snoop Dogg ; l'écart robuste de "
           "Deltron 3030 ; et une préférence faible, dépendante des blocs retenus, pour deux auteurs dans le cas Ziak. "
           "Restent des hypothèses : que l'écart de Deltron tienne au personnage plutôt qu'à son projet narratif ; "
@@ -877,7 +909,8 @@ BLOCS = [
           "dernière période de Ziak reflète une contribution de web7. Seraient des extrapolations : conclure que les "
           "hétéronymes transforment toujours l'écriture (un seul cas établi dans le rap), que les changements de nom "
           "ne la changent jamais (des écarts modérés restent possibles), ou que web7 n'écrit pas pour Ziak."),
-    ("p", "**Leçons de méthode.** Une comparaison naïve, sans placebos ni correction, faisait apparaître six écarts "
+    ("h2", "Leçons de méthode"),
+    ("p", "Une comparaison naïve, sans placebos ni correction, faisait apparaître six écarts "
           "forts (dont WZRD, Snoop Lion et Peter Punk) ; une comparaison appariée et corrigée n'en confirme qu'un "
           "nettement, Deltron 3030, et un autre de justesse, porté par le vocabulaire (le retour de Snoop Dogg). La qualité des données compte autant : les quasi-doublons du corpus américain (rééditions "
           "datées de leur réédition) modifiaient l'âge de certains textes et la distance entre blocs ; leur retrait "
@@ -885,7 +918,8 @@ BLOCS = [
           "placebos de même structure, une correction des tests multiples, une calibration sur des auteurs connus, "
           "assez de texte, et un corpus vérifié. Les crédits rappellent enfin qu'une persona peut changer d'auteurs : "
           "Snoop Lion et mgk mobilisent d'autres plumes (tableau A2)."),
-    ("p", "**Limites.** Les cas sont peu nombreux et plusieurs phases sont trop courtes. La mesure principale a été "
+    ("h2", "Limites"),
+    ("p", "Cette étude a plusieurs limites. Les cas sont peu nombreux et plusieurs phases sont trop courtes. La mesure principale a été "
           "choisie après exploration, et la validation séparée par artiste réutilise les témoins qui ont servi à "
           "mettre au point le protocole : seule une validation sur des données neuves permettrait de parler d'analyse "
           "confirmatoire. Les marges d'équivalence sont des conventions. La validité des valeurs p repose sur "
@@ -895,12 +929,14 @@ BLOCS = [
           "entre blocs d'un même album. Les featurings ne sont pas exclus du corpus américain, et les transcriptions "
           "de Genius varient. Pour Ziak, la vérité de référence est inconnue et H3 n'est calibrée que par des "
           "repères ; pour Pessoa et Gary, les témoins sont trop peu nombreux pour des placebos."),
-    ("p", "**Perspectives.** Quatre extensions renforceraient ces résultats : une validation sur un corpus neuf, "
+    ("h2", "Perspectives"),
+    ("p", "Quatre extensions renforceraient ces résultats : une validation sur un corpus neuf, "
           "collecté après la mise au point du protocole ; davantage de témoins littéraires, en particulier plusieurs "
           "romans par auteur ; la prise en compte des albums et des collaborations, par un bootstrap par album et des "
           "crédits complets ; et, pour le rap français, un recensement des personas documentées, encore rares dans "
           "notre corpus."),
-    ("p", "**Reproductibilité.** Le code, les résultats, les placebos et les distributions de calibration sont dans le "
+    ("h2", "Reproductibilité"),
+    ("p", "Le code, les résultats, les placebos et les distributions de calibration sont dans le "
           "dossier Heteronymes/ du dépôt public du projet (https://github.com/Tasswest/CPES2027), avec un guide "
           "(README.md) et les graines aléatoires. Les paroles et les romans ne sont pas redistribués, mais les comptes "
           "par bloc (suites de caractères, mots fréquents, mots outils) le sont : ils redonnent les résultats des "
